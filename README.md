@@ -4,7 +4,7 @@
 
 Semantic Search es un proyecto en Python para encontrar documentos por su **significado**, incluso cuando la consulta no utiliza las mismas palabras que aparecen en los archivos. Está diseñado como una herramienta de línea de comandos (CLI) que procesa documentos locales, genera embeddings y mantiene un índice vectorial persistente.
 
-> **Estado del proyecto:** en desarrollo. Este README describe el comportamiento previsto en la especificación; las funcionalidades y comandos todavía deben implementarse y validarse.
+> **Estado del proyecto:** implementación y validación automatizada técnica completadas. El cierre definitivo permanece pendiente de una prueba manual posterior con archivos PDF y de la conformidad del usuario.
 
 ## Objetivos
 
