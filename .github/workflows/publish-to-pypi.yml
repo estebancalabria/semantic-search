@@ -1,0 +1,466 @@
+name: Publish Semantic Search to PyPI
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version to build and publish
+        required: true
+        type: string
+        default: 0.0.1
+      confirm_publish:
+        description: Confirm preparation for the protected PyPI publication
+        required: true
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: semantic-search-pypi-${{ inputs.version }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Build and validate distributions
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      wheel_name: ${{ steps.artifacts.outputs.wheel_name }}
+      wheel_sha256: ${{ steps.artifacts.outputs.wheel_sha256 }}
+      sdist_name: ${{ steps.artifacts.outputs.sdist_name }}
+      sdist_sha256: ${{ steps.artifacts.outputs.sdist_sha256 }}
+    steps:
+      - name: Confirm manual publication request
+        env:
+          EXPECTED_REF: refs/heads/main
+          EXPECTED_VERSION: 0.0.1
+          REQUESTED_VERSION: ${{ inputs.version }}
+          CONFIRM_PUBLISH: ${{ inputs.confirm_publish }}
+        run: |
+          if [ "$GITHUB_REF" != "$EXPECTED_REF" ]; then
+            echo "Publication must be dispatched from main." >&2
+            exit 1
+          fi
+          if [ "$CONFIRM_PUBLISH" != "true" ]; then
+            echo "confirm_publish must be explicitly enabled." >&2
+            exit 1
+          fi
+          if [ "$REQUESTED_VERSION" != "$EXPECTED_VERSION" ]; then
+            echo "Only version $EXPECTED_VERSION is authorized." >&2
+            exit 1
+          fi
+
+      - name: Check out selected revision
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Verify package version and metadata source
+        run: |
+          python - <<'PY'
+          import tomllib
+          from pathlib import Path
+
+          project = tomllib.loads(Path("pyproject.toml").read_text(encoding="utf-8"))["project"]
+          expected = "0.0.1"
+          if project["name"] != "semantic-search-cli":
+              raise SystemExit(f"Unexpected distribution name: {project['name']}")
+          if project["version"] != expected:
+              raise SystemExit(f"Unexpected package version: {project['version']}")
+          if project["scripts"].get("semantic-search") != "app:main":
+              raise SystemExit("Unexpected semantic-search entry point.")
+          if project["readme"] != "README.md":
+              raise SystemExit("Unexpected README metadata source.")
+          if project["license"] != "MIT":
+              raise SystemExit("Unexpected project license.")
+          print(f"Validated metadata for semantic-search-cli=={expected}.")
+          PY
+
+      - name: Install build validation tools
+        run: |
+          python -m pip install --disable-pip-version-check \
+            "build>=1,<2" \
+            "twine>=5,<7"
+
+      - name: Build wheel and source distribution
+        run: python -m build --outdir dist
+
+      - name: Validate distribution metadata
+        run: python -m twine check dist/*
+
+      - name: Inspect artifacts
+        id: artifacts
+        run: |
+          python - <<'PY'
+          import hashlib
+          import os
+          import re
+          import tarfile
+          import zipfile
+          from email.parser import Parser
+          from pathlib import Path, PurePosixPath
+
+          dist = Path("dist")
+          wheels = sorted(dist.glob("*.whl"))
+          sdists = sorted(dist.glob("*.tar.gz"))
+          if len(wheels) != 1 or len(sdists) != 1:
+              raise SystemExit(
+                  f"Expected exactly one wheel and one sdist, got {wheels=} {sdists=}"
+              )
+
+          wheel = wheels[0]
+          sdist = sdists[0]
+          if not re.fullmatch(
+              r"semantic_search_cli-0\.0\.1-[A-Za-z0-9_.]+-[A-Za-z0-9_.]+-[A-Za-z0-9_.]+\.whl",
+              wheel.name,
+          ):
+              raise SystemExit(f"Unexpected wheel filename: {wheel.name}")
+          if sdist.name != "semantic_search_cli-0.0.1.tar.gz":
+              raise SystemExit(f"Unexpected sdist filename: {sdist.name}")
+
+          forbidden_parts = {
+              ".git",
+              ".pytest_cache",
+              ".venv",
+              "__pycache__",
+              "experiments",
+              "tests",
+          }
+          forbidden_suffixes = {
+              ".db",
+              ".onnx",
+              ".pt",
+              ".pth",
+              ".pyc",
+              ".safetensors",
+              ".sqlite",
+              ".sqlite3",
+          }
+
+          def validate_name(name: str) -> None:
+              path = PurePosixPath(name)
+              lowered = tuple(part.lower() for part in path.parts)
+              if path.is_absolute() or ".." in path.parts:
+                  raise SystemExit(f"Unsafe archive path: {name}")
+              if forbidden_parts.intersection(lowered):
+                  raise SystemExit(f"Forbidden path in distribution: {name}")
+              if path.suffix.lower() in forbidden_suffixes:
+                  raise SystemExit(f"Forbidden generated file in distribution: {name}")
+
+          with zipfile.ZipFile(wheel) as archive:
+              names = archive.namelist()
+              for name in names:
+                  validate_name(name)
+              metadata_names = [name for name in names if name.endswith(".dist-info/METADATA")]
+              entry_point_names = [
+                  name for name in names if name.endswith(".dist-info/entry_points.txt")
+              ]
+              if len(metadata_names) != 1 or len(entry_point_names) != 1:
+                  raise SystemExit("Wheel metadata or entry points are missing or duplicated.")
+              metadata = Parser().parsestr(
+                  archive.read(metadata_names[0]).decode("utf-8")
+              )
+              if metadata["Name"] != "semantic-search-cli":
+                  raise SystemExit(f"Unexpected wheel metadata name: {metadata['Name']}")
+              if metadata["Version"] != "0.0.1":
+                  raise SystemExit(
+                      f"Unexpected wheel metadata version: {metadata['Version']}"
+                  )
+              if metadata["License-Expression"] != "MIT":
+                  raise SystemExit("Wheel does not declare the MIT license expression.")
+              entry_points = archive.read(entry_point_names[0]).decode("utf-8")
+              if "semantic-search = app:main" not in entry_points:
+                  raise SystemExit("semantic-search console entry point is missing.")
+              required = (
+                  "app.py",
+                  "cli/commands.py",
+                  "catalog/",
+                  "document_processing/",
+                  "models/",
+              )
+              for item in required:
+                  if not any(name == item or name.startswith(item) for name in names):
+                      raise SystemExit(f"Required wheel content is missing: {item}")
+
+          with tarfile.open(sdist, mode="r:gz") as archive:
+              names = archive.getnames()
+              for member in archive.getmembers():
+                  validate_name(member.name)
+                  if member.issym() or member.islnk():
+                      raise SystemExit(f"Archive link is not allowed: {member.name}")
+              required_files = ("README.md", "LICENSE", "CHANGELOG.md", "pyproject.toml")
+              for required_file in required_files:
+                  if not any(name.endswith(f"/{required_file}") for name in names):
+                      raise SystemExit(f"Required sdist file is missing: {required_file}")
+
+          def sha256(path: Path) -> str:
+              digest = hashlib.sha256()
+              with path.open("rb") as stream:
+                  for block in iter(lambda: stream.read(1024 * 1024), b""):
+                      digest.update(block)
+              return digest.hexdigest()
+
+          output = Path(os.environ["GITHUB_OUTPUT"])
+          with output.open("a", encoding="utf-8") as stream:
+              stream.write(f"wheel_name={wheel.name}\n")
+              stream.write(f"wheel_sha256={sha256(wheel)}\n")
+              stream.write(f"sdist_name={sdist.name}\n")
+              stream.write(f"sdist_sha256={sha256(sdist)}\n")
+          print(f"Validated {wheel.name}")
+          print(f"Validated {sdist.name}")
+          PY
+
+          sha256sum dist/* | tee artifact-sha256s.txt
+          {
+            echo "## Validated distributions"
+            echo
+            echo '```text'
+            cat artifact-sha256s.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Store validated distributions
+        uses: actions/upload-artifact@v5
+        with:
+          name: python-package-distributions
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
+          overwrite: false
+
+  publish-to-pypi:
+    name: Publish approved distributions to PyPI
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/semantic-search-cli
+    permissions:
+      id-token: write
+    steps:
+      - name: Download validated distributions
+        uses: actions/download-artifact@v6
+        with:
+          name: python-package-distributions
+          path: dist/
+
+      - name: Verify downloaded artifact identities
+        env:
+          EXPECTED_WHEEL_NAME: ${{ needs.build.outputs.wheel_name }}
+          EXPECTED_WHEEL_SHA256: ${{ needs.build.outputs.wheel_sha256 }}
+          EXPECTED_SDIST_NAME: ${{ needs.build.outputs.sdist_name }}
+          EXPECTED_SDIST_SHA256: ${{ needs.build.outputs.sdist_sha256 }}
+        run: |
+          files="$(find dist -maxdepth 1 -type f -printf '%f\n' | sort)"
+          expected="$(printf '%s\n%s\n' "$EXPECTED_WHEEL_NAME" "$EXPECTED_SDIST_NAME" | sort)"
+          if [ "$files" != "$expected" ]; then
+            echo "Downloaded artifact set does not match the validated build." >&2
+            printf 'Expected:\n%s\nActual:\n%s\n' "$expected" "$files" >&2
+            exit 1
+          fi
+          echo "$EXPECTED_WHEEL_SHA256  dist/$EXPECTED_WHEEL_NAME" | sha256sum --check -
+          echo "$EXPECTED_SDIST_SHA256  dist/$EXPECTED_SDIST_NAME" | sha256sum --check -
+
+      - name: Publish distributions to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          packages-dir: dist/
+
+  validate-from-pypi:
+    name: Validate published package as an end user
+    needs: publish-to-pypi
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions: {}
+    env:
+      PIP_INDEX_URL: https://pypi.org/simple
+      PIP_NO_CACHE_DIR: "1"
+    steps:
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Prepare isolated validation paths
+        shell: bash
+        run: |
+          echo "VALIDATION_ROOT=$RUNNER_TEMP/pypi-validation" >> "$GITHUB_ENV"
+          echo "XDG_DATA_HOME=$RUNNER_TEMP/pypi-validation/data" >> "$GITHUB_ENV"
+          echo "HF_HOME=$RUNNER_TEMP/pypi-validation/huggingface" >> "$GITHUB_ENV"
+          echo "HF_HUB_CACHE=$RUNNER_TEMP/pypi-validation/huggingface/hub" >> "$GITHUB_ENV"
+
+      - name: Create clean environment and install from PyPI
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$VALIDATION_ROOT/evidence"
+          python -m venv "$VALIDATION_ROOT/venv"
+          source "$VALIDATION_ROOT/venv/bin/activate"
+          python -m pip install --upgrade pip
+          installed=false
+          for attempt in 1 2 3 4 5 6; do
+            if python -m pip install \
+              --index-url https://pypi.org/simple \
+              --no-cache-dir \
+              "semantic-search-cli==0.0.1"; then
+              installed=true
+              break
+            fi
+            if [ "$attempt" -eq 6 ]; then
+              break
+            fi
+            echo "PyPI propagation retry $attempt; waiting 20 seconds."
+            sleep 20
+          done
+          if [ "$installed" != "true" ]; then
+            echo "semantic-search-cli==0.0.1 did not become installable from PyPI." >&2
+            exit 1
+          fi
+          python -m pip check
+          python -m pip freeze > "$VALIDATION_ROOT/evidence/pip-freeze.txt"
+          python - <<'PY' | tee "$VALIDATION_ROOT/evidence/environment.txt"
+          import importlib.metadata as metadata
+          import platform
+          import sys
+          from pathlib import Path
+
+          distribution = metadata.distribution("semantic-search-cli")
+          if distribution.metadata["Version"] != "0.0.1":
+              raise SystemExit("Installed version is not 0.0.1.")
+          if any(
+              Path(str(path)).name == "direct_url.json"
+              for path in (distribution.files or ())
+          ):
+              raise SystemExit("Installation unexpectedly contains direct_url.json.")
+          forbidden = {"build", "pytest", "reportlab", "twine"}
+          installed = {
+              dist.metadata["Name"].lower()
+              for dist in metadata.distributions()
+              if dist.metadata["Name"]
+          }
+          leaked = sorted(forbidden.intersection(installed))
+          if leaked:
+              raise SystemExit(f"Development-only dependencies leaked: {leaked}")
+          print(f"Python={sys.version}")
+          print(f"Platform={platform.platform()}")
+          print("Distribution=semantic-search-cli")
+          print(f"Version={distribution.version}")
+          print(f"LeakedDevelopmentDependencies={leaked}")
+          PY
+          command_path="$(command -v semantic-search)"
+          case "$command_path" in
+            "$VALIDATION_ROOT/venv/"*) ;;
+            *)
+              echo "semantic-search is outside the clean virtualenv: $command_path" >&2
+              exit 1
+              ;;
+          esac
+
+      - name: Verify informational commands
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          source "$VALIDATION_ROOT/venv/bin/activate"
+          test ! -e "$XDG_DATA_HOME/semantic-search"
+          semantic-search --version | tee "$VALIDATION_ROOT/evidence/version.txt"
+          semantic-search about | tee "$VALIDATION_ROOT/evidence/about.txt"
+          semantic-search --help > "$VALIDATION_ROOT/evidence/help.txt"
+          semantic-search > "$VALIDATION_ROOT/evidence/no-arguments.txt"
+          grep -Fq "Semantic Search 0.0.1" "$VALIDATION_ROOT/evidence/version.txt"
+          grep -Fq "Esteban Calabria" "$VALIDATION_ROOT/evidence/about.txt"
+          grep -Fq "intfloat/multilingual-e5-small" "$VALIDATION_ROOT/evidence/about.txt"
+          test ! -e "$XDG_DATA_HOME/semantic-search"
+
+      - name: Validate indexing, relevance, persistence, and reuse
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          set -euo pipefail
+          source "$VALIDATION_ROOT/venv/bin/activate"
+          corpus="$VALIDATION_ROOT/corpus"
+          evidence="$VALIDATION_ROOT/evidence"
+          mkdir -p "$corpus" "$evidence"
+          printf '%s\n' \
+            "La autenticación multifactor protege las cuentas y requiere una verificación adicional." \
+            > "$corpus/seguridad.txt"
+          printf '%s\n' \
+            "# Redes" \
+            "" \
+            "Los routers encaminan paquetes entre redes y consultan tablas de enrutamiento." \
+            > "$corpus/redes.md"
+          printf '%s\n' \
+            "Las bases de datos relacionales organizan información mediante tablas y consultas." \
+            > "$corpus/modelado.txt"
+
+          before="$(sha256sum "$corpus"/* | sort)"
+          semantic-search \
+            "¿Cómo se protegen las cuentas con una verificación adicional?" \
+            --path "$corpus" \
+            --top 3 \
+            --show-chunks 2>&1 | tee "$evidence/first-search.txt"
+          grep -Fq "seguridad.txt" "$evidence/first-search.txt"
+          test -d "$XDG_DATA_HOME/semantic-search"
+          test ! -e "$corpus/catalog.sqlite3"
+          test ! -e "$corpus/chroma"
+
+          (
+            cd "$VALIDATION_ROOT"
+            semantic-search \
+              "protección de cuentas" \
+              --path "$corpus" \
+              --top 3 2>&1 | tee "$evidence/reuse-search.txt"
+          )
+          grep -Fq "seguridad.txt" "$evidence/reuse-search.txt"
+          grep -Fq "Sin cambios" "$evidence/reuse-search.txt"
+
+          semantic-search \
+            "encaminamiento de paquetes entre redes" \
+            --path "$corpus" \
+            --top 3 \
+            --fast 2>&1 | tee "$evidence/fast-search.txt"
+          grep -Fq "redes.md" "$evidence/fast-search.txt"
+
+          after="$(sha256sum "$corpus"/* | sort)"
+          if [ "$before" != "$after" ]; then
+            echo "The original validation documents changed." >&2
+            exit 1
+          fi
+
+      - name: Record validation summary
+        if: always()
+        shell: bash
+        env:
+          VALIDATION_SNAPSHOT: ${{ runner.temp }}/pypi-validation/evidence
+        run: |
+          set -euo pipefail
+          mkdir -p "$VALIDATION_SNAPSHOT"
+          {
+            echo "## PyPI validation"
+            echo
+            echo "- Distribution: \`semantic-search-cli==0.0.1\`"
+            echo "- Source: \`https://pypi.org/simple\`"
+            echo "- Clean virtualenv: yes"
+            echo "- Checkout used: no"
+            echo "- Local distribution used: no"
+            echo "- GitHub run: \`${GITHUB_RUN_ID}\`"
+            echo "- Workflow ref: \`${GITHUB_REF}\`"
+            echo "- Commit: \`${GITHUB_SHA}\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Store publication validation evidence
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: pypi-user-validation
+          path: ${{ runner.temp }}/pypi-validation/evidence/
+          if-no-files-found: warn
+          retention-days: 14
+          overwrite: false
