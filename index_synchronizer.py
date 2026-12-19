@@ -45,6 +45,7 @@ class IndexSynchronizer:
         chunk_size: int,
         chunk_overlap: int,
         config: Config | None = None,
+        embedding_model: EmbeddingModel | None = None,
     ) -> None:
         if not isinstance(model, str) or not model.strip():
             raise ValueError("model must be a non-empty string")
@@ -56,8 +57,20 @@ class IndexSynchronizer:
         )
         self._config = config or Config()
         self._file_system = FileSystem(self._config)
-        self._embedding_model = EmbeddingModel(self._model)
+        self._embedding_model = (
+            embedding_model
+            if embedding_model is not None
+            else EmbeddingModel(self._model)
+        )
+        self._validate_embedding_model()
         self._vector_store = VectorStore(self._model, self._config)
+
+    def _validate_embedding_model(self) -> None:
+        get_name = getattr(self._embedding_model, "get_model_name", None)
+        if callable(get_name) and get_name() != self._model:
+            raise ValueError(
+                "Embedding model does not match the synchronizer model"
+            )
 
     def synchronize(
         self,

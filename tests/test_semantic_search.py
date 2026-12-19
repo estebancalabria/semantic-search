@@ -95,6 +95,24 @@ class DeterministicVectorStore:
             if not allowed or result[0].file_path in allowed
         ]
 
+    @staticmethod
+    def retrieval_diagnostics(
+        filters: dict[str, object],
+        returned_ids: Sequence[str],
+    ) -> dict[str, object]:
+        expected = {
+            chunk.id for chunk, _ in DeterministicVectorStore.results
+        }
+        returned = set(returned_ids)
+        return {
+            "filtered_chunk_count": len(expected),
+            "unique_returned_count": len(returned),
+            "duplicate_returned_count": len(returned_ids) - len(returned),
+            "missing_count": len(expected - returned),
+            "missing_ids": sorted(expected - returned),
+            "stored_by_file": {},
+        }
+
 
 @pytest.fixture
 def deterministic_search(
@@ -298,7 +316,10 @@ def test_sea_plan_006_exact_retrieval_preserves_other_documents(
     ]
 
     DeterministicVectorStore.results.pop()
-    with pytest.raises(RuntimeError, match="incomplete search result"):
+    with pytest.raises(
+        RuntimeError,
+        match="incomplete search result.*Diagnostics.*filtered=2.*missing=0",
+    ):
         _search(search, root, top=2)
 
 

@@ -96,6 +96,35 @@ class VectorStore:
         )
         return len(result.get("ids", []))
 
+    def retrieval_diagnostics(
+        self,
+        filters: Mapping[str, str | Sequence[str]] | None,
+        returned_ids: Sequence[str],
+    ) -> dict[str, object]:
+        where = self._build_where(filters)
+        stored = self._collection.get(
+            where=where,
+            include=["metadatas"],
+        )
+        stored_ids = list(stored.get("ids", []))
+        returned = list(dict.fromkeys(returned_ids))
+        stored_id_set = set(stored_ids)
+        returned_id_set = set(returned)
+        stored_by_file = self._counts_by_file(stored.get("metadatas", []))
+        missing_ids = sorted(stored_id_set - returned_id_set)
+        unexpected_ids = sorted(returned_id_set - stored_id_set)
+        return {
+            "filtered_chunk_count": len(stored_ids),
+            "unique_returned_count": len(returned),
+            "duplicate_returned_count": len(returned_ids) - len(returned),
+            "stored_by_file": stored_by_file,
+            "missing_count": len(missing_ids),
+            "missing_ids": missing_ids[:20],
+            "missing_ids_omitted": max(0, len(missing_ids) - 20),
+            "unexpected_ids": unexpected_ids[:20],
+            "unexpected_ids_omitted": max(0, len(unexpected_ids) - 20),
+        }
+
     def clear(self) -> None:
         self._client.delete_collection(self._COLLECTION_NAME)
         self._collection = self._create_collection()
@@ -296,3 +325,16 @@ class VectorStore:
     ) -> str | None:
         value = metadata.get(key)
         return None if value is None else str(value)
+
+    @staticmethod
+    def _counts_by_file(metadatas: object) -> dict[str, int]:
+        if not isinstance(metadatas, list):
+            return {}
+        counts: dict[str, int] = {}
+        for metadata in metadatas:
+            if not isinstance(metadata, Mapping):
+                continue
+            file_path = metadata.get("file_path")
+            if isinstance(file_path, str):
+                counts[file_path] = counts.get(file_path, 0) + 1
+        return counts

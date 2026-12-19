@@ -35,6 +35,7 @@ class SemanticSearch:
         self,
         model: str,
         config: Config | None = None,
+        embedding_model: EmbeddingModel | None = None,
     ) -> None:
         if not isinstance(model, str) or not model.strip():
             raise ValueError("model must be a non-empty string")
@@ -42,8 +43,20 @@ class SemanticSearch:
         self._model = model.strip()
         self._config = config or Config()
         self._file_system = FileSystem(self._config)
-        self._embedding_model = EmbeddingModel(self._model)
+        self._embedding_model = (
+            embedding_model
+            if embedding_model is not None
+            else EmbeddingModel(self._model)
+        )
+        self._validate_embedding_model()
         self._vector_store = VectorStore(self._model, self._config)
+
+    def _validate_embedding_model(self) -> None:
+        get_name = getattr(self._embedding_model, "get_model_name", None)
+        if callable(get_name) and get_name() != self._model:
+            raise ValueError(
+                "Embedding model does not match the semantic search model"
+            )
 
     def search(
         self,
@@ -95,6 +108,7 @@ class SemanticSearch:
                     ranked_chunks,
                     eligible,
                     expected_chunks,
+                    filters,
                 )
                 return self._build_results(
                     ranked_chunks,
@@ -217,18 +231,54 @@ class SemanticSearch:
             filters["format"] = next(iter(extensions)).lstrip(".")
         return filters
 
-    @staticmethod
     def _verify_exact_retrieval(
+        self,
         ranked_chunks: Sequence[tuple[ChunkModel, float]],
         eligible: Sequence[FileModel],
         expected_chunks: int,
+        filters: dict[str, str | list[str]],
     ) -> None:
         if len(ranked_chunks) != expected_chunks:
-            raise RuntimeError(
+            message = (
                 "Vector store returned an incomplete search result: "
                 f"expected {expected_chunks} chunks, "
                 f"received {len(ranked_chunks)}"
             )
+            diagnose = getattr(
+                self._vector_store,
+                "retrieval_diagnostics",
+                None,
+            )
+            if callable(diagnose):
+                diagnostics = diagnose(
+                    filters,
+                    [chunk.id for chunk, _ in ranked_chunks],
+                )
+                expected_by_file = {
+                    file.path: file.chunk_count for file in eligible
+                }
+                stored_by_file = diagnostics["stored_by_file"]
+                inconsistent_files = []
+                if isinstance(stored_by_file, dict):
+                    inconsistent_files = [
+                        {
+                            "path": path,
+                            "expected": expected,
+                            "stored": stored_by_file.get(path, 0),
+                        }
+                        for path, expected in expected_by_file.items()
+                        if stored_by_file.get(path, 0) != expected
+                    ][:10]
+                message = (
+                    f"{message}. Diagnostics: "
+                    f"filtered={diagnostics['filtered_chunk_count']}, "
+                    f"unique={diagnostics['unique_returned_count']}, "
+                    f"duplicates={diagnostics['duplicate_returned_count']}, "
+                    f"missing={diagnostics['missing_count']}, "
+                    f"missing_ids={diagnostics['missing_ids']}, "
+                    f"inconsistent_files={inconsistent_files}"
+                )
+            raise RuntimeError(message)
 
         expected_by_path = {file.path: file.chunk_count for file in eligible}
         actual_by_path = {path: 0 for path in expected_by_path}

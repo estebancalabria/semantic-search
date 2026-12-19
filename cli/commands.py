@@ -16,6 +16,7 @@ from cli.output import (
     write_warning,
 )
 from config import Config
+from embedding_model import EmbeddingModel
 from file_system import FileSystem
 from index_synchronizer import IndexSynchronizer
 from semantic_search import SemanticSearch
@@ -136,6 +137,8 @@ def cli(
                     f"max_depth={max_depth}, formatos={normalized_types or 'todos'}"
                 )
 
+            embedding_model = EmbeddingModel(selected_model)
+
             if not fast:
                 if verbose:
                     write_verbose("Inicializando la sincronización.")
@@ -145,6 +148,7 @@ def cli(
                     config.get_chunk_size(),
                     config.get_chunk_overlap(),
                     config,
+                    embedding_model,
                 )
                 if verbose:
                     write_verbose(
@@ -170,7 +174,7 @@ def cli(
             if verbose:
                 write_verbose("Inicializando la búsqueda semántica.")
             started = time.perf_counter()
-            search = SemanticSearch(selected_model, config)
+            search = SemanticSearch(selected_model, config, embedding_model)
             if verbose:
                 write_verbose(
                     "Búsqueda semántica inicializada en "

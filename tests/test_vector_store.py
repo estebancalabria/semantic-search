@@ -259,6 +259,37 @@ def test_clear_only_rebuilds_current_model_collection(
     assert first.count_by_file(first_chunk.file_path) == 1
 
 
+def test_retrieval_diagnostics_identify_missing_ids(
+    embedding_model: EmbeddingModel,
+    tmp_path: Path,
+) -> None:
+    store = VectorStore(
+        Config.DEFAULT_MODEL,
+        Config(storage_path=tmp_path / "storage"),
+    )
+    first = tmp_path / "first.txt"
+    second = tmp_path / "second.txt"
+    chunks = [
+        _chunk(embedding_model, first, "primero", 0),
+        _chunk(embedding_model, second, "segundo", 0),
+    ]
+    store.add_chunks(chunks)
+
+    diagnostics = store.retrieval_diagnostics(
+        {"file_paths": [str(first.resolve()), str(second.resolve())]},
+        [chunks[0].id],
+    )
+
+    assert diagnostics["filtered_chunk_count"] == 2
+    assert diagnostics["unique_returned_count"] == 1
+    assert diagnostics["missing_count"] == 1
+    assert diagnostics["missing_ids"] == [chunks[1].id]
+    assert diagnostics["stored_by_file"] == {
+        str(first.resolve()): 1,
+        str(second.resolve()): 1,
+    }
+
+
 def test_semantic_search_sea_001(
     embedding_model: EmbeddingModel,
     tmp_path: Path,

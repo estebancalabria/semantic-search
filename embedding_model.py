@@ -1,7 +1,10 @@
 import math
+import os
 from collections.abc import Sequence
+from pathlib import Path
 from typing import Literal
 
+from huggingface_hub import snapshot_download
 from sentence_transformers import SentenceTransformer
 
 from config import Config
@@ -16,11 +19,12 @@ class EmbeddingModel:
 
         self._model_name = model_name.strip()
         try:
-            self._model = SentenceTransformer(self._model_name)
+            snapshot_path, self._model = self._load_model()
         except Exception as error:
             raise RuntimeError(
-                f"Could not load embedding model '{self._model_name}'"
+                f"Could not load embedding model '{self._model_name}': {error}"
             ) from error
+        self._snapshot_path = Path(snapshot_path).resolve()
 
         self._tokenizer = self._model.tokenizer
         dimension_getter = getattr(
@@ -108,6 +112,46 @@ class EmbeddingModel:
     def get_max_tokens(self) -> int:
         return self._max_tokens
 
+    def get_model_name(self) -> str:
+        return self._model_name
+
+    def get_snapshot_path(self) -> Path:
+        return self._snapshot_path
+
+    def _load_model(self) -> tuple[str, SentenceTransformer]:
+        local_error: Exception | None = None
+        try:
+            snapshot_path = snapshot_download(
+                repo_id=self._model_name,
+                local_files_only=True,
+            )
+            return (
+                snapshot_path,
+                SentenceTransformer(snapshot_path, local_files_only=True),
+            )
+        except Exception as error:
+            local_error = error
+
+        if self._offline_mode_enabled():
+            raise RuntimeError(
+                "the local snapshot is absent, incomplete, or could not be loaded "
+                "while offline"
+            ) from local_error
+
+        try:
+            snapshot_path = snapshot_download(
+                repo_id=self._model_name,
+                force_download=True,
+            )
+            return (
+                snapshot_path,
+                SentenceTransformer(snapshot_path, local_files_only=True),
+            )
+        except Exception as download_error:
+            raise RuntimeError(
+                "the model is not cached and the initial download failed"
+            ) from download_error
+
     def _resolve_max_tokens(self) -> int:
         candidates = (
             getattr(self._tokenizer, "model_max_length", None),
@@ -176,4 +220,12 @@ class EmbeddingModel:
     @staticmethod
     def _prepare_text(text: str, input_type: InputType) -> str:
         return f"{input_type}: {text}"
+
+    @staticmethod
+    def _offline_mode_enabled() -> bool:
+        return any(
+            os.environ.get(name, "").strip().lower()
+            in {"1", "true", "yes", "on"}
+            for name in ("HF_HUB_OFFLINE", "TRANSFORMERS_OFFLINE")
+        )
 

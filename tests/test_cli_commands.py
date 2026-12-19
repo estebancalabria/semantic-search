@@ -60,11 +60,13 @@ class FakeSynchronizer:
         chunk_size: int,
         chunk_overlap: int,
         config: Config | None = None,
+        embedding_model: object | None = None,
     ) -> None:
         self.model = model
         self.chunk_size = chunk_size
         self.chunk_overlap = chunk_overlap
         self.config = config
+        self.embedding_model = embedding_model
         self.synchronize_calls: list[tuple[object, bool, int | None, object]] = []
         self.reindex_calls: list[tuple[object, bool, int | None, object]] = []
         type(self).instances.append(self)
@@ -99,9 +101,15 @@ class FakeSearch:
     results: list[SearchResult] = []
     error: BaseException | None = None
 
-    def __init__(self, model: str, config: Config | None = None) -> None:
+    def __init__(
+        self,
+        model: str,
+        config: Config | None = None,
+        embedding_model: object | None = None,
+    ) -> None:
         self.model = model
         self.config = config
+        self.embedding_model = embedding_model
         self.calls: list[dict[str, object]] = []
         type(self).instances.append(self)
 
@@ -129,6 +137,17 @@ class FakeSearch:
         if type(self).error is not None:
             raise type(self).error
         return list(type(self).results)
+
+
+class FakeEmbeddingModel:
+    instances: list["FakeEmbeddingModel"] = []
+
+    def __init__(self, model_name: str) -> None:
+        self.model_name = model_name
+        type(self).instances.append(self)
+
+    def get_model_name(self) -> str:
+        return self.model_name
 
 
 @pytest.fixture(autouse=True)
@@ -165,8 +184,10 @@ def fake_components(
         )
     ]
     FakeSearch.error = None
+    FakeEmbeddingModel.instances = []
     monkeypatch.setattr(commands, "Config", FakeConfig)
     monkeypatch.setattr(commands, "FileSystem", FakeFileSystem)
+    monkeypatch.setattr(commands, "EmbeddingModel", FakeEmbeddingModel)
     monkeypatch.setattr(commands, "IndexSynchronizer", FakeSynchronizer)
     monkeypatch.setattr(commands, "SemanticSearch", FakeSearch)
     yield
@@ -213,6 +234,9 @@ def test_cli_003_basic_search_uses_defaults_and_shared_config() -> None:
     search = FakeSearch.instances[0]
     assert synchronizer.config is FakeConfig.instances[0]
     assert search.config is FakeConfig.instances[0]
+    assert len(FakeEmbeddingModel.instances) == 1
+    assert synchronizer.embedding_model is FakeEmbeddingModel.instances[0]
+    assert search.embedding_model is FakeEmbeddingModel.instances[0]
     assert synchronizer.synchronize_calls == [(".", False, None, None)]
     assert search.calls[0] == {
         "prompt": "consulta exacta",
