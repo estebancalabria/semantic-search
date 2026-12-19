@@ -165,7 +165,7 @@ def test_progress_output_updates_during_synchronization() -> None:
 
     rendered = stream.getvalue()
     assert handler.saw_event
-    assert "Iniciando sincronización" in rendered
+    assert "Archivos detectados" in rendered
     assert "[1/2]" in rendered
     assert "[2/2]" in rendered
     assert "Nuevos" in rendered

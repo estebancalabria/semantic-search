@@ -1,8 +1,8 @@
 import os
-import sqlite3
 import subprocess
+import sys
 import sysconfig
-from importlib.metadata import entry_points, version
+from importlib.metadata import entry_points, metadata, version
 from pathlib import Path
 
 
@@ -10,7 +10,7 @@ def test_console_script_is_registered() -> None:
     scripts = {
         entry.name: entry.value
         for entry in entry_points(group="console_scripts")
-        if entry.dist and entry.dist.name == "semantic-search"
+        if entry.dist and entry.dist.name == "semantic-search-cli"
     }
 
     assert scripts == {"semantic-search": "app:main"}
@@ -58,11 +58,60 @@ def test_console_script_version_is_real_and_side_effect_free(
     )
 
     assert result.returncode == 0, result.stderr
-    assert "SEMANTIC SEARCH" in result.stdout
-    assert version("semantic-search") == "1.0.0.0"
-    assert "1.0.0.0" in result.stdout
-    assert sqlite3.sqlite_version in result.stdout
-    assert version("chromadb") in result.stdout
-    assert "catalog.sqlite3" in result.stdout
-    assert "chroma" in result.stdout
+    assert result.stdout.strip() == "Semantic Search 0.0.1"
+    assert version("semantic-search-cli") == "0.0.1"
     assert not storage.exists()
+
+
+def test_help_and_version_do_not_import_heavy_modules(tmp_path: Path) -> None:
+    script = """
+import sys
+from typer.testing import CliRunner
+from cli.commands import app
+
+runner = CliRunner()
+version = runner.invoke(app, ["--version"])
+help_result = runner.invoke(app, ["--help"])
+intro = runner.invoke(app, [])
+about = runner.invoke(app, ["about"])
+forbidden = {
+    "chromadb",
+    "embedding_model",
+    "index_synchronizer",
+    "semantic_search",
+    "sentence_transformers",
+    "torch",
+    "transformers",
+}.intersection(sys.modules)
+assert version.exit_code == 0
+assert help_result.exit_code == 0
+assert intro.exit_code == 0
+assert about.exit_code == 0
+assert not forbidden, sorted(forbidden)
+"""
+    result = subprocess.run(
+        [sys.executable, "-c", script],
+        cwd=tmp_path,
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+
+    assert result.returncode == 0, result.stderr
+
+
+def test_package_metadata_is_complete() -> None:
+    package = metadata("semantic-search-cli")
+
+    assert package["Version"] == "0.0.1"
+    assert package["Summary"] == (
+        "Local semantic document search from the command line"
+    )
+    assert package["Author"] == "Esteban Calabria"
+    assert package["License-Expression"] == "MIT"
+    urls = package.get_all("Project-URL") or []
+    assert "Repository, https://github.com/estebancalabria/semantic-search" in urls
+    assert (
+        "Issues, https://github.com/estebancalabria/semantic-search/issues"
+        in urls
+    )

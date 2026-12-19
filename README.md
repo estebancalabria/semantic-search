@@ -2,28 +2,58 @@
 
 **Búsqueda semántica local de documentos desde la terminal.**
 
-Semantic Search es un proyecto en Python para encontrar documentos por su **significado**, incluso cuando la consulta no utiliza las mismas palabras que aparecen en los archivos. Está diseñado como una herramienta de línea de comandos (CLI) que procesa documentos locales, genera embeddings y mantiene un índice vectorial persistente.
+Semantic Search encuentra documentos por significado, incluso cuando la consulta no
+contiene las mismas palabras que los archivos. Procesa documentos locales, genera
+embeddings y mantiene un índice persistente reutilizable con SQLite y ChromaDB.
 
-> **Estado del proyecto:** implementación y validación automatizada técnica completadas. El cierre definitivo permanece pendiente de una prueba manual posterior con archivos PDF y de la conformidad del usuario.
+## Características
 
-## Objetivos
+- Búsqueda semántica desde una CLI mediante `semantic-search`.
+- Formatos admitidos: **PDF, DOCX, PPTX, Markdown y TXT**.
+- Indexación automática antes de una búsqueda.
+- Sincronización incremental de archivos nuevos, modificados y eliminados.
+- Reutilización de embeddings para documentos sin cambios.
+- Búsqueda acotada por carpeta, profundidad y formato.
+- Índices separados por modelo de embeddings.
+- Resultados agrupados por documento, con puntaje y procedencia opcional.
+- Almacenamiento local separado de las carpetas examinadas.
+- Comandos informativos que no cargan el modelo de embeddings.
 
-- Buscar documentos utilizando consultas en lenguaje natural.
-- Admitir archivos **PDF, DOCX, PPTX, Markdown y TXT**.
-- Mostrar los documentos más relevantes con sus fragmentos coincidentes y, cuando corresponda, la página o diapositiva.
-- Mantener un índice local reutilizable, con **sincronización incremental** de archivos nuevos, modificados o eliminados.
-- Ejecutarse desde cualquier directorio sin crear bases de datos en las carpetas examinadas.
-- Permitir seleccionar modelos de embeddings y conservar índices separados por modelo.
+## Requisitos
 
-## Uso previsto
+- Python 3.11 o posterior.
+- Acceso inicial al modelo predeterminado y a sus dependencias si todavía no están
+  disponibles en la caché local. Después de la descarga, el procesamiento y la
+  búsqueda se ejecutan localmente.
 
-El comando proyectado es `semantic-search`:
+## Instalación
+
+El nombre de distribución en PyPI es `semantic-search-cli` y el comando instalado es
+`semantic-search`.
+
+Una vez publicada la versión:
+
+```bash
+python -m pip install semantic-search-cli
+semantic-search --help
+```
+
+Para desarrollo desde un checkout del repositorio:
+
+```bash
+python -m pip install -e ".[dev]"
+```
+
+## Uso
+
+Una búsqueda básica usa el directorio actual:
 
 ```bash
 semantic-search "documentos sobre inteligencia artificial"
 ```
 
-Por defecto, buscará en el directorio de trabajo actual, sincronizará los archivos admitidos y mostrará hasta **5 documentos**, ordenados por similitud semántica.
+La primera ejecución sincroniza los documentos admitidos y la búsquedas posteriores
+reutilizan embeddings cuando el contenido no cambió.
 
 ### Ejemplos
 
@@ -31,13 +61,13 @@ Por defecto, buscará en el directorio de trabajo actual, sincronizará los arch
 # Incluir subcarpetas
 semantic-search "arquitectura RAG" --recursive
 
-# Buscar en otra carpeta
+# Buscar dentro de otra carpeta
 semantic-search "automatización" --path "./documentos"
 
 # Limitar formatos y cantidad de resultados
 semantic-search "modelos de machine learning" --type pdf,docx --top 10
 
-# Limitar la profundidad
+# Limitar la profundidad; prevalece sobre --recursive
 semantic-search "seguridad informática" --max-depth 2
 
 # Consultar el índice existente sin sincronizar
@@ -46,139 +76,129 @@ semantic-search "bases de datos vectoriales" --fast
 # Establecer similitud mínima
 semantic-search "embeddings" --min-score 0.7
 
-# Reconstruir el índice
+# Mostrar los fragmentos recuperados y su procedencia
+semantic-search "autenticación multifactor" --show-chunks
+
+# Mostrar diagnóstico y tiempos
+semantic-search "embeddings" --verbose
+
+# Reconstruir el índice antes de buscar
 semantic-search "procesamiento de lenguaje natural" --reindex
 ```
 
-### Opciones previstas
+La palabra `about` está reservada para mostrar información del programa.
 
-| Opción | Función |
-|---|---|
-| `--path DIR` | Carpeta raíz; por defecto, el directorio actual. |
-| `--recursive` | Incluye subcarpetas. |
-| `--max-depth N` | Limita niveles de subcarpetas; prevalece sobre `--recursive`. |
-| `--type TIPO` | Filtra por `pdf`, `docx`, `pptx`, `md` o `txt`; admite varios tipos. |
-| `--model NOMBRE` | Selecciona el modelo de embeddings. |
-| `--top N` | Máximo de archivos mostrados; predeterminado: `5`. |
-| `--min-score N` | Umbral de similitud de `0` a `1`. |
-| `--fast` | Busca sin sincronizar el índice. |
-| `--reindex` | Reconstruye el índice según la política definida en la especificación. |
-| `--help` | Muestra la ayuda. |
-
-## Funcionamiento previsto
-
-1. **Descubrimiento:** recorre la carpeta indicada respetando profundidad y formatos.
-2. **Sincronización:** compara los archivos con el catálogo mediante tamaño, fecha de modificación y hash cuando corresponde.
-3. **Extracción:** obtiene texto de cada formato y conserva referencias de origen.
-4. **Preparación:** normaliza el texto y lo divide en chunks con solapamiento.
-5. **Indexación:** genera embeddings por lotes y los guarda en ChromaDB.
-6. **Búsqueda:** convierte la consulta en un embedding, recupera fragmentos similares y los agrupa por archivo.
-7. **Presentación:** muestra rutas, puntajes y fragmentos relevantes.
-
-La sincronización se limita al alcance solicitado: buscar en otra carpeta **no debe borrar ni reconstruir** los documentos indexados en ubicaciones ajenas.
-
-## Tecnologías y configuración inicial
-
-| Componente | Tecnología o valor previsto |
-|---|---|
-| Lenguaje | Python |
-| CLI | Typer |
-| Embeddings | Sentence Transformers |
-| Modelo predeterminado | `intfloat/multilingual-e5-small` |
-| Dimensiones del modelo predeterminado | 384 |
-| Chunk size | 1.000 caracteres |
-| Chunk overlap | 150 caracteres |
-| Índice vectorial | ChromaDB |
-| Catálogo e historial | SQLite |
-| Pruebas | pytest |
-
-El modelo E5 requiere los prefijos `query: ` para consultas y `passage: ` para documentos. La aplicación deberá aplicarlos internamente. El tamaño de cada fragmento también deberá respetar el límite de tokens del modelo.
-
-Los valores de chunking son **parámetros iniciales sujetos a evaluación**, no valores universalmente óptimos.
-
-## Instalación prevista
-
-El proyecto se instalará como paquete Python mediante `pyproject.toml`, exponiendo el comando `semantic-search` a través de un punto de entrada de consola (`console_scripts`). **No se requiere un ejecutable `.exe` independiente** en la primera versión.
-
-Una vez implementado el empaquetado, el flujo de desarrollo previsto será:
+### Comandos informativos
 
 ```bash
-python -m pip install -e .
+semantic-search
+semantic-search --version
+semantic-search about
 semantic-search --help
 ```
 
-El comando estará disponible desde cualquier directorio siempre que el directorio de scripts del entorno de Python esté en el `PATH`.
+Estos comandos no inician una búsqueda, no sincronizan archivos y no cargan el modelo
+de embeddings.
 
-### Almacenamiento
+### Parámetros
 
-La ubicación de instalación, la carpeta examinada y el almacenamiento del índice son independientes. En Windows, la ubicación persistente prevista es:
+| Opción | Función |
+|---|---|
+| `CONSULTA` | Texto de la búsqueda; se debe proporcionar para buscar. |
+| `--path DIR` | Carpeta raíz; por defecto, el directorio actual. |
+| `--recursive` | Incluye todas las subcarpetas. |
+| `--max-depth N` | Limita la profundidad de subcarpetas. |
+| `--type TIPO` | Filtra por formato; puede repetirse o usarse con comas. |
+| `--model NOMBRE` | Selecciona el modelo y su índice independiente. |
+| `--fast` | Busca en el índice existente sin sincronizar. |
+| `--min-score N` | Umbral de similitud entre 0 y 1. |
+| `--top N` | Cantidad máxima de documentos. El valor predeterminado es 5. |
+| `--reindex` | Reconstruye el índice antes de buscar. |
+| `--version` | Muestra la versión instalada. |
+| `--verbose` | Muestra diagnóstico y tiempos de ejecución. |
+| `--show-chunks` | Muestra fragmentos recuperados y su procedencia. |
+| `--help` | Muestra toda la ayuda. |
+
+## Cómo funciona la indexación local
+
+1. Recorre únicamente el alcance de la carpeta, profundidad y formatos solicitados.
+2. Detecta archivos nuevos, modificados y eliminados.
+3. Extrae texto y conserva la referencia de página, diapositiva o sección cuando está
+   disponible.
+4. Normaliza el texto y lo divide en chunks de 1.000 caracteres con un overlap de 150.
+5. Genera embeddings por lotes y los almacena en ChromaDB.
+6. Conserva el catálogo y el historial en SQLite.
+7. Recupera los fragmentos más similares y agrupa el ranking final R0 por documento.
+
+Los documentos originales no se modifican. La sincronización se limita al alcance
+solicitado, de modo que buscar en otra carpeta no elimina documentos indexados fuera
+de ese alcance. Si se generan archivos de salida dentro de una carpeta examinada, esos
+archivos admitidos pueden indexarse en una sincronización posterior.
+
+### Almacenamiento persistente
+
+La instalación, el directorio buscado y el almacenamiento del índice son
+independientes. En Windows, la ubicación predeterminada es:
 
 ```text
-%LOCALAPPDATA%\semantic-search```
-
-El índice se comparte entre las carpetas examinadas para un mismo modelo, sin crear una base por directorio. Las rutas de los documentos se identifican de forma absoluta y normalizada.
-
-## Organización del código prevista
-
-```text
-semantic-search/
-├── app.py
-├── config.py
-├── file_system.py
-├── embedding_model.py
-├── index_synchronizer.py
-├── semantic_search.py
-├── vector_store.py
-├── models/
-│   ├── file_model.py
-│   ├── chunk_model.py
-│   └── metadata_model.py
-├── catalog/
-│   ├── tracked_files.py
-│   ├── scanned_files.py
-│   ├── index_metadata.py
-│   ├── sync_runs.py
-│   └── _database_connection.py
-├── document_processing/
-│   ├── document_processor.py
-│   ├── pdf_processor.py
-│   ├── docx_processor.py
-│   ├── pptx_processor.py
-│   ├── markdown_processor.py
-│   ├── txt_processor.py
-│   ├── text_cleaner.py
-│   └── text_chunker.py
-└── cli/
-    ├── commands.py
-    └── output.py
+%LOCALAPPDATA%\semantic-search\
 ```
 
-`app.py` será un punto de entrada mínimo. Los detalles de acceso al filesystem, SQLite, ChromaDB y modelos de embeddings permanecerán encapsulados en sus respectivos componentes.
+En macOS se utiliza `~/Library/Application Support/semantic-search/`; en Linux,
+`$XDG_DATA_HOME/semantic-search/` o `~/.local/share/semantic-search/`.
 
-## Pruebas y criterios de aceptación
+Cada modelo mantiene su propio catálogo SQLite e índice ChromaDB. No se crean bases de
+datos dentro de las carpetas examinadas.
 
-La especificación define cinco casos automatizados con `pytest`:
+## Modelo predeterminado
 
-- **DOC-001:** extracción de texto y páginas de un PDF generado con contenido conocido.
-- **DOC-002:** extracción ordenada de párrafos y tablas de un DOCX.
-- **CHK-001:** división en chunks y comprobación del overlap.
-- **SYN-001:** primera indexación, reutilización sin cambios y actualización de un archivo modificado.
-- **SEA-001:** recuperación semántica utilizando el modelo predeterminado real.
+Semantic Search usa `intfloat/multilingual-e5-small`. La aplicación agrega internamente
+los prefijos requeridos por E5, `query: ` para consultas y `passage: ` para documentos,
+y respeta el límite de tokens del modelo.
 
-Las pruebas deberán utilizar archivos temporales aislados, verificar resultados explícitos y no modificar los documentos originales ni los índices del usuario. La ejecución satisfactoria de estas pruebas **no se presupone**.
+El modelo se almacena en la caché correspondiente al entorno de Python o a Hugging
+Face; sus pesos no forman parte del paquete distribuido.
 
-## Fuera del alcance inicial
+## Limitaciones conocidas
 
-- Chatbot o generación de respuestas mediante un LLM.
-- OCR para PDF escaneados.
-- Indexación de imágenes, audio o video.
-- Interfaz gráfica.
-- Sincronización continua en segundo plano.
-- Búsqueda híbrida textual y vectorial.
-- Consulta de repositorios remotos.
+- Los PDF deben contener texto extraíble. No se implementa OCR para documentos
+  escaneados.
+- La búsqueda es local y semántica; no incorpora búsqueda híbrida.
+- No se generan respuestas mediante LLM ni existe interfaz gráfica.
+- No se indexan imágenes, audio o video.
+- No hay sincronización continua en segundo plano ni consulta de repositorios remotos.
+- La primera búsqueda puede descargar el modelo predeterminado si no está en caché.
+- Los resultados dependen de la calidad del contenido extraído y del modelo de
+  embeddings.
 
-## Desarrollo guiado por especificaciones
+## Desarrollo y pruebas
 
-Este proyecto sigue un enfoque de **Spec-Driven Development**: primero se definen objetivos, requerimientos, arquitectura, contratos y pruebas; después se implementa el código, con apoyo de GitHub Copilot.
+```bash
+python -m pytest
+python -m build --outdir <directorio-temporal>
+```
 
-La documentación de referencia se mantendrá en la carpeta `spec/`. La especificación es la fuente de verdad para la implementación y las pruebas, y los resultados esperados no deben modificarse únicamente para hacer pasar una prueba fallida.
+Las pruebas usan directorios temporales y no deben modificar índices persistentes del
+usuario. Los corpus e índices experimentales no forman parte del paquete.
+
+## Autor
+
+**Developed by Esteban Calabria, Microsoft Certified Trainer (MCT).**
+
+## Licencia
+
+El código original de Semantic Search se distribuye bajo la [licencia MIT](LICENSE).
+Esta licencia no modifica ni sustituye las licencias de PyMuPDF, ChromaDB,
+Sentence Transformers, el modelo predeterminado u otras dependencias.
+
+La licencia MIT del proyecto tampoco autoriza a redistribuir documentos, modelos o
+datasets de terceros. Los casos experimentales conservan su procedencia y condiciones
+particulares. La revisión específica de compatibilidad de PyMuPDF queda pendiente para
+una evaluación posterior.
+
+## Enlaces
+
+- [Repositorio](https://github.com/estebancalabria/semantic-search)
+- [Documentación](https://github.com/estebancalabria/semantic-search#readme)
+- [Issues](https://github.com/estebancalabria/semantic-search/issues)
+- [Changelog](CHANGELOG.md)

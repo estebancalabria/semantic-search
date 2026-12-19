@@ -1,13 +1,18 @@
+from __future__ import annotations
+
 import logging
 import sys
 from collections.abc import Iterator, Mapping, Sequence
 from contextlib import contextmanager
-from importlib.metadata import version as package_version
+from importlib.metadata import (
+    PackageMetadata,
+    metadata,
+    version as package_version,
+)
 from io import StringIO
 from pathlib import Path
-from typing import TextIO
+from typing import TYPE_CHECKING, TextIO
 
-import sqlite3
 from rich.console import Console
 from rich.panel import Panel
 from rich.progress import (
@@ -22,8 +27,15 @@ from rich.table import Table
 from rich.text import Text
 
 from config import Config
-from index_synchronizer import PROGRESS_LOGGER_NAME
-from semantic_search import SearchResult
+
+if TYPE_CHECKING:
+    from semantic_search import SearchResult
+
+
+PROGRESS_LOGGER_NAME = "semantic_search.progress"
+PACKAGE_NAME = "semantic-search-cli"
+PRODUCT_NAME = "Semantic Search"
+COMMAND_NAME = "semantic-search"
 
 
 _EXTERNAL_LOGGERS = (
@@ -67,26 +79,65 @@ def write_results(
     _render_results(console, results, show_chunks=show_chunks)
 
 
-def write_version(
-    config: Config,
-    model: str,
-    stream: TextIO | None = None,
-) -> None:
+def get_installed_version() -> str:
+    return package_version(PACKAGE_NAME)
+
+
+def write_version(stream: TextIO | None = None) -> None:
+    print(
+        f"{PRODUCT_NAME} {get_installed_version()}",
+        file=stream or sys.stdout,
+    )
+
+
+def write_intro(stream: TextIO | None = None) -> None:
+    package = metadata(PACKAGE_NAME)
+    output = stream or sys.stdout
+    print(
+        f"{PRODUCT_NAME} {get_installed_version()}",
+        file=output,
+    )
+    print(package.get("Summary", ""), file=output)
+    print(f"Autor: {package.get('Author', '')}", file=output)
+    print(f"Utilice '{COMMAND_NAME} --help' para ver la ayuda.", file=output)
+
+
+def write_about(config: Config, stream: TextIO | None = None) -> None:
+    package = metadata(PACKAGE_NAME)
     console = Console(file=stream or sys.stdout)
-    banner = Text("SEMANTIC SEARCH", style="bold cyan")
+    banner = Text(PRODUCT_NAME.upper(), style="bold cyan")
     console.print(Panel(banner, expand=False, border_style="cyan"))
 
     table = Table(show_header=False, box=None, pad_edge=False)
     table.add_column("Campo", style="bold")
     table.add_column("Valor", overflow="fold")
-    table.add_row("Aplicación", "Semantic Search")
-    table.add_row("Versión", package_version("semantic-search"))
-    table.add_row("SQLite", sqlite3.sqlite_version)
-    table.add_row("ChromaDB", package_version("chromadb"))
-    table.add_row("Modelo", model)
-    table.add_row("SQLite path", str(config.get_catalog_path(model)))
-    table.add_row("ChromaDB path", str(config.get_vector_store_path(model)))
+    table.add_row("Nombre", PRODUCT_NAME)
+    table.add_row("Versión", get_installed_version())
+    table.add_row("Descripción", package.get("Summary", ""))
+    table.add_row("Autor", package.get("Author", ""))
+    table.add_row("Repositorio", _project_url(package, "Repository"))
+    table.add_row(
+        "Formatos admitidos",
+        ", ".join(
+            extension.lstrip(".")
+            for extension in config.get_supported_extensions()
+        ),
+    )
+    table.add_row("Modelo predeterminado", config.get_default_model())
+    table.add_row(
+        "Licencia",
+        package.get("License-Expression", package.get("License", "")),
+    )
     console.print(table)
+
+
+def _project_url(package: PackageMetadata, label: str) -> str:
+    values = package.get_all("Project-URL") or []
+    prefix = f"{label}, "
+    for value in values:
+        if value.startswith(prefix):
+            return value[len(prefix):]
+    return ""
 
 
 def write_error(message: str, stream: TextIO | None = None) -> None:
@@ -106,13 +157,13 @@ def write_verbose(message: str, stream: TextIO | None = None) -> None:
     _write_message("Diagnóstico", message, "dim cyan", stream or sys.stderr)
 
 
+def write_status(message: str, stream: TextIO | None = None) -> None:
+    output = stream or sys.stderr
+    print(message, file=output, flush=True)
+
+
 def write_search_started(stream: TextIO | None = None) -> None:
-    _write_message(
-        "Búsqueda",
-        "Iniciando búsqueda semántica.",
-        "cyan",
-        stream or sys.stderr,
-    )
+    write_status("Iniciando búsqueda semántica.", stream)
 
 
 def write_search_finished(
@@ -206,7 +257,6 @@ class SynchronizationProgressHandler(logging.Handler):
         if self.saw_event:
             return
         self.console.print(
-            "[cyan]Sincronización iniciada.[/cyan] "
             f"Archivos detectados: [bold]{counters['files_scanned']}[/bold]"
         )
         self._render_summary(
@@ -222,8 +272,7 @@ class SynchronizationProgressHandler(logging.Handler):
         self.saw_event = True
 
         if event == "synchronization_started":
-            label = "reindexación" if fields.get("mode") == "reindex" else "sincronización"
-            self.console.print(f"[bold cyan]Iniciando {label}.[/bold cyan]")
+            return
         elif event == "files_discovered":
             detected = _non_negative_int(fields.get("detected"), 0)
             total = _non_negative_int(fields.get("total"), detected)
@@ -428,6 +477,7 @@ def _write_message(
     stream: TextIO,
 ) -> None:
     Console(file=stream).print(Text.assemble((f"{label}: ", style), message))
+    stream.flush()
 
 
 def _duration(value: float) -> str:

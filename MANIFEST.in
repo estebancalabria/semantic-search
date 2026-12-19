@@ -1,0 +1,6 @@
+include CHANGELOG.md
+include LICENSE
+include README.md
+
+prune experiments
+prune tests

@@ -211,24 +211,42 @@ def test_cli_001_help_does_not_construct_components() -> None:
         "--version",
         "--verbose",
         "--show-chunks",
+        "about",
     ):
         assert option.lower() in result.stdout.lower()
     assert FakeConfig.instances == []
     assert FakeFileSystem.constructed == 0
 
 
-def test_cli_002_query_is_required() -> None:
+def test_cli_002_no_arguments_is_informative_and_side_effect_free() -> None:
     result = runner.invoke(commands.app, [])
 
-    assert result.exit_code == 2
+    assert result.exit_code == 0
+    assert "Semantic Search 0.0.1" in result.stdout
+    assert "Local semantic document search from the command line" in result.stdout
+    assert "Esteban Calabria" in result.stdout
+    assert "semantic-search --help" in result.stdout
     assert FakeConfig.instances == []
     assert FakeSynchronizer.instances == []
+    assert FakeSearch.instances == []
+    assert FakeEmbeddingModel.instances == []
 
 
 def test_cli_003_basic_search_uses_defaults_and_shared_config() -> None:
     result = runner.invoke(commands.app, ["consulta exacta"])
 
     assert result.exit_code == 0
+    messages = (
+        "Inicializando Semantic Search.",
+        "Cargando modelo de embeddings...",
+        "Modelo listo.",
+        "Iniciando sincronización.",
+        "Iniciando búsqueda semántica.",
+    )
+    assert result.stderr.startswith(messages[0] + "\n")
+    positions = [result.stderr.index(message) for message in messages]
+    assert positions == sorted(positions)
+    assert all(result.stderr.count(message) == 1 for message in messages)
     assert len(FakeConfig.instances) == 1
     synchronizer = FakeSynchronizer.instances[0]
     search = FakeSearch.instances[0]
@@ -333,6 +351,8 @@ def test_cli_007_fast_skips_synchronizer_and_file_system() -> None:
     assert FakeSynchronizer.instances == []
     assert FakeFileSystem.constructed == 0
     assert FakeSearch.instances[0].calls[0]["path"] == "missing"
+    assert "Iniciando sincronización." not in result.stderr
+    assert "Iniciando búsqueda semántica." in result.stderr
 
 
 def test_cli_008_reindex_does_not_synchronize() -> None:
@@ -342,6 +362,7 @@ def test_cli_008_reindex_does_not_synchronize() -> None:
     synchronizer = FakeSynchronizer.instances[0]
     assert synchronizer.reindex_calls == [(".", False, None, None)]
     assert synchronizer.synchronize_calls == []
+    assert result.stderr.count("Iniciando sincronización.") == 1
 
 
 def test_cli_009_fast_reindex_is_rejected_before_components() -> None:
@@ -476,7 +497,7 @@ def test_cli_017_no_results_is_success() -> None:
 
     assert result.exit_code == 0
     assert result.stdout == "No se encontraron resultados.\n"
-    assert "Sincronización iniciada" in result.stderr
+    assert "Iniciando sincronización." in result.stderr
     assert "Iniciando búsqueda semántica" in result.stderr
 
 
@@ -501,7 +522,8 @@ def test_cli_019_keyboard_interrupt_has_code_130() -> None:
 
     assert result.exit_code == 130
     assert result.stdout == ""
-    assert result.stderr == ""
+    assert result.stderr.startswith("Inicializando Semantic Search.\n")
+    assert "Cargando modelo de embeddings..." in result.stderr
 
 
 def test_cli_022_warning_does_not_interrupt_search(capsys: object) -> None:
@@ -572,13 +594,12 @@ def test_cli_version_is_early_and_side_effect_free() -> None:
     )
 
     assert result.exit_code == 0
-    assert "SEMANTIC SEARCH" in result.stdout
-    assert "1.0.0.0" in result.stdout
-    assert "organization-model" in result.stdout
-    assert len(FakeConfig.instances) == 1
+    assert result.stdout.strip() == "Semantic Search 0.0.1"
+    assert FakeConfig.instances == []
     assert FakeFileSystem.constructed == 0
     assert FakeSynchronizer.instances == []
     assert FakeSearch.instances == []
+    assert FakeEmbeddingModel.instances == []
     assert not storage.exists()
 
 
@@ -608,3 +629,38 @@ def test_cli_verbose_and_show_chunks_are_independent() -> None:
     assert "Diagnóstico:" in combined.stderr
     assert "Resultado encontrado." in combined.stdout
     assert len(FakeSearch.instances[-1].calls) == 1
+
+
+def test_informative_commands_do_not_resolve_heavy_components() -> None:
+    version = runner.invoke(commands.app, ["--version"])
+    help_result = runner.invoke(commands.app, ["--help"])
+    intro = runner.invoke(commands.app, [])
+
+    assert version.exit_code == 0
+    assert help_result.exit_code == 0
+    assert intro.exit_code == 0
+    assert FakeEmbeddingModel.instances == []
+    assert FakeSynchronizer.instances == []
+    assert FakeSearch.instances == []
+
+
+def test_cli_about_displays_package_information_without_heavy_components() -> None:
+    result = runner.invoke(commands.app, ["about"])
+
+    assert result.exit_code == 0
+    for expected in (
+        "Semantic Search",
+        "0.0.1",
+        "Local semantic document search from the command line",
+        "Esteban Calabria",
+        "https://github.com/estebancalabria/semantic-search",
+        "pdf, docx, pptx, md, txt",
+        "intfloat/multilingual-e5-small",
+        "MIT",
+    ):
+        assert expected in result.stdout
+    assert len(FakeConfig.instances) == 1
+    assert FakeFileSystem.constructed == 0
+    assert FakeEmbeddingModel.instances == []
+    assert FakeSynchronizer.instances == []
+    assert FakeSearch.instances == []

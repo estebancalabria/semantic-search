@@ -7,31 +7,40 @@ import typer
 from cli.output import (
     quiet_external_loggers,
     synchronization_progress,
+    write_about,
     write_error,
+    write_intro,
     write_results,
     write_search_finished,
     write_search_started,
+    write_status,
     write_verbose,
     write_version,
     write_warning,
 )
 from config import Config
-from embedding_model import EmbeddingModel
 from file_system import FileSystem
-from index_synchronizer import IndexSynchronizer
-from semantic_search import SemanticSearch
+
+
+EmbeddingModel = None
+IndexSynchronizer = None
+SemanticSearch = None
 
 
 app = typer.Typer(
     name="semantic-search",
     help="Local semantic document search.",
-    no_args_is_help=True,
+    no_args_is_help=False,
 )
 
 
 @app.command()
 def cli(
-    query: str | None = typer.Argument(None, metavar="CONSULTA"),
+    query: str | None = typer.Argument(
+        None,
+        metavar="CONSULTA",
+        help="Consulta de búsqueda, o 'about' para información del programa.",
+    ),
     path: str = typer.Option(
         ".",
         "--path",
@@ -80,7 +89,7 @@ def cli(
     version: bool = typer.Option(
         False,
         "--version",
-        help="Muestra información de versión y almacenamiento.",
+        help="Muestra la versión instalada.",
     ),
     verbose: bool = typer.Option(
         False,
@@ -95,16 +104,15 @@ def cli(
 ) -> None:
     """Local semantic document search."""
     if version:
-        if model is not None and not model.strip():
-            raise typer.BadParameter(
-                "El modelo no puede estar vacío.",
-                param_hint="--model",
-            )
-        config = Config()
-        selected_model = (
-            config.get_default_model() if model is None else model.strip()
-        )
-        write_version(config, selected_model)
+        write_version()
+        return
+
+    if query is None:
+        write_intro()
+        return
+
+    if query == "about":
+        write_about(Config())
         return
 
     _validate_cli_arguments(
@@ -116,6 +124,7 @@ def cli(
         fast,
         reindex,
     )
+    write_status("Inicializando Semantic Search.")
     try:
         with quiet_external_loggers(verbose=verbose):
             config = Config()
@@ -137,13 +146,20 @@ def cli(
                     f"max_depth={max_depth}, formatos={normalized_types or 'todos'}"
                 )
 
-            embedding_model = EmbeddingModel(selected_model)
+            write_status("Cargando modelo de embeddings...")
+            started = time.perf_counter()
+            embedding_model = _get_embedding_model_class()(selected_model)
+            write_status("Modelo listo.")
+            if verbose:
+                write_verbose(
+                    "Modelo de embeddings inicializado en "
+                    f"{time.perf_counter() - started:.2f} s."
+                )
 
             if not fast:
-                if verbose:
-                    write_verbose("Inicializando la sincronización.")
+                write_status("Iniciando sincronización.")
                 started = time.perf_counter()
-                synchronizer = IndexSynchronizer(
+                synchronizer = _get_index_synchronizer_class()(
                     selected_model,
                     config.get_chunk_size(),
                     config.get_chunk_overlap(),
@@ -171,10 +187,12 @@ def cli(
                 if counters["files_failed"] > 0:
                     write_warning(counters["files_failed"])
 
-            if verbose:
-                write_verbose("Inicializando la búsqueda semántica.")
             started = time.perf_counter()
-            search = SemanticSearch(selected_model, config, embedding_model)
+            search = _get_semantic_search_class()(
+                selected_model,
+                config,
+                embedding_model,
+            )
             if verbose:
                 write_verbose(
                     "Búsqueda semántica inicializada en "
@@ -201,6 +219,33 @@ def cli(
         raise typer.Exit(code=1)
 
     write_results(results, show_chunks=show_chunks)
+
+
+def _get_embedding_model_class() -> type:
+    global EmbeddingModel
+    if EmbeddingModel is None:
+        from embedding_model import EmbeddingModel as embedding_model_class
+
+        EmbeddingModel = embedding_model_class
+    return EmbeddingModel
+
+
+def _get_index_synchronizer_class() -> type:
+    global IndexSynchronizer
+    if IndexSynchronizer is None:
+        from index_synchronizer import IndexSynchronizer as synchronizer_class
+
+        IndexSynchronizer = synchronizer_class
+    return IndexSynchronizer
+
+
+def _get_semantic_search_class() -> type:
+    global SemanticSearch
+    if SemanticSearch is None:
+        from semantic_search import SemanticSearch as semantic_search_class
+
+        SemanticSearch = semantic_search_class
+    return SemanticSearch
 
 
 def _validate_cli_arguments(
