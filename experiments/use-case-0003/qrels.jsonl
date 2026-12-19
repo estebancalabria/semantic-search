@@ -1,0 +1,10 @@
+{"query_id":"13","doc_id":"1606628","relevance":1,"original_relevance":1,"label":"relevant","source_relation":"BEIR qrels/test.tsv"}
+{"query_id":"129","doc_id":"27768226","relevance":1,"original_relevance":1,"label":"relevant","source_relation":"BEIR qrels/test.tsv"}
+{"query_id":"295","doc_id":"20310709","relevance":1,"original_relevance":1,"label":"relevant","source_relation":"BEIR qrels/test.tsv"}
+{"query_id":"298","doc_id":"39381118","relevance":1,"original_relevance":1,"label":"relevant","source_relation":"BEIR qrels/test.tsv"}
+{"query_id":"514","doc_id":"16256507","relevance":1,"original_relevance":1,"label":"relevant","source_relation":"BEIR qrels/test.tsv"}
+{"query_id":"691","doc_id":"10991183","relevance":1,"original_relevance":1,"label":"relevant","source_relation":"BEIR qrels/test.tsv"}
+{"query_id":"744","doc_id":"8460275","relevance":1,"original_relevance":1,"label":"relevant","source_relation":"BEIR qrels/test.tsv"}
+{"query_id":"834","doc_id":"5483793","relevance":1,"original_relevance":1,"label":"relevant","source_relation":"BEIR qrels/test.tsv"}
+{"query_id":"1100","doc_id":"7662206","relevance":1,"original_relevance":1,"label":"relevant","source_relation":"BEIR qrels/test.tsv"}
+{"query_id":"1185","doc_id":"16737210","relevance":1,"original_relevance":1,"label":"relevant","source_relation":"BEIR qrels/test.tsv"}

@@ -1,0 +1,2087 @@
+{
+  "schema_version": "1.0",
+  "case_id": "use-case-0002",
+  "stage": "constructed",
+  "dataset": "nfcorpus",
+  "archive_md5": "a89dba18a62ef92f7d323ec890a0d38d",
+  "archive_sha256": "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b",
+  "split": "test",
+  "source_files": {
+    "corpus_sha256": "10cc83ef1826b1425e6a87090b5140b39b27755d5a27e48215a88611c899991f",
+    "queries_sha256": "d024e6621b84925d485ae473d316a0c3af31c62c8068a59fb29d22f7613aef2a",
+    "qrels_sha256": "f8fba6ef3d4dd9c3a242a8ba4ae38276fc3622fce7dcbae764766d564542fd2a"
+  },
+  "query_seed": "semantic-search/plan-0011/use-case-0002/v1",
+  "distractor_seed": "semantic-search/plan-0011/use-case-0002/v1|distractors",
+  "selected_query_ids": [
+    "PLAIN-320",
+    "PLAIN-2740",
+    "PLAIN-2560",
+    "PLAIN-2167",
+    "PLAIN-977",
+    "PLAIN-3322",
+    "PLAIN-2600",
+    "PLAIN-12",
+    "PLAIN-671",
+    "PLAIN-2530"
+  ],
+  "selected_ids_sha256": "b092a0fa1a6d5646987c9c6d720e572e82559abfdccc1011fc6df91c5d2411e2",
+  "selected_query_count": 10,
+  "selected_relevant_document_count": 272,
+  "selected_distractor_count": 20,
+  "unique_document_count": 292,
+  "qrel_count": 309,
+  "queries_sha256": "ff145cb77a3041ee57422416a1514301c3d3228812265a7ead44e4a5fc286ff4",
+  "qrels_sha256": "9eb5277f877e548d5a0d3650c33636f1ad41c871584ab68b0ebeeb81adbd02d0",
+  "documents": [
+    {
+      "doc_id": "MED-1211",
+      "filename": "021480a27c1573bf5251.txt",
+      "text_sha256": "2559a83c6a1fdfb7f08a8e4861ef892ec58d6b10a002ae40672dbe8a3ad35fc7",
+      "byte_length": 1243,
+      "title_sha256": "4a95390cf2e1ed18242aed3ea66eb2871f873d5d8c5c33749af1c6863d05ce48"
+    },
+    {
+      "doc_id": "MED-1397",
+      "filename": "6599187eba9daa41d029.txt",
+      "text_sha256": "b446205ecfcb3dec17de987aad6de5e90a9698f5da8830982f23bedd991fc8be",
+      "byte_length": 1910,
+      "title_sha256": "35f8b255eb3087c3c219ac3a79e7db3e00e11e5cb3a9373302efb55a2de84925"
+    },
+    {
+      "doc_id": "MED-1527",
+      "filename": "ff7c601f86fed9dda16f.txt",
+      "text_sha256": "cfe7331c642b15cab8c71ee84555a643d00d87bf3dde9ccc9695ff2344cf946f",
+      "byte_length": 2176,
+      "title_sha256": "bb11add9584960e507b510319ab2c54a7be734966a8fe56e916379c25f4ff70d"
+    },
+    {
+      "doc_id": "MED-1528",
+      "filename": "1830223669a3160420ff.txt",
+      "text_sha256": "4086c69f0f0d441eeb74ccb315b3314a4fec6ca17185840fce9033649cb6cf6f",
+      "byte_length": 1212,
+      "title_sha256": "a0a57ed839afa31d7785aa6cb90f09a1692d08ef2a7091966445086ae0f64e2d"
+    },
+    {
+      "doc_id": "MED-1529",
+      "filename": "8ce373b2622b3dbde6e0.txt",
+      "text_sha256": "26e31ca67816ea7490a5c10702f76a13001ed3cc165a53e01445f37f52ffea73",
+      "byte_length": 1649,
+      "title_sha256": "7e78add34faf0894b6b835787347026a7af1ac5f94667f4780e2318d3c4b67a7"
+    },
+    {
+      "doc_id": "MED-1530",
+      "filename": "2f436a04875a125b3c5c.txt",
+      "text_sha256": "d20ee217fd3fc8bd88363e8684d8e3126bc108cc619b413db34ef17c76747f19",
+      "byte_length": 1485,
+      "title_sha256": "f06cb98d40b884bbd1a498631e3499fafd80c76af3bb8ce748da8c93971788ce"
+    },
+    {
+      "doc_id": "MED-1531",
+      "filename": "fafc7f86caeed4a5f9e2.txt",
+      "text_sha256": "976194fce40306664b114c2bd561f2cf90b59a348868acc572388bb8b6ceb328",
+      "byte_length": 1719,
+      "title_sha256": "c63e9bb07f1dce9cb8b2d733f3b68334532e17579abd61248829378e129688f6"
+    },
+    {
+      "doc_id": "MED-1532",
+      "filename": "0b6482fd31f72169bbf2.txt",
+      "text_sha256": "f014dbd9fca7d9b060114f9f7398013bbb4e0a8d4711412f97dfaa951d4d30b0",
+      "byte_length": 1655,
+      "title_sha256": "b2862bdcbee091bd22b1e2d49a2099c1b5399d036afffdce3486611ab3b75000"
+    },
+    {
+      "doc_id": "MED-1559",
+      "filename": "5946e03aaef06e5c93f3.txt",
+      "text_sha256": "67dff1dbef87a9897fce938ed5074825068f6e33054f4f121ff69073b1654d30",
+      "byte_length": 1870,
+      "title_sha256": "508621953aad66d5347b6ed2233fe80d372d4d4fc90807b591726e57ce789598"
+    },
+    {
+      "doc_id": "MED-1560",
+      "filename": "0126ae392b917e90a277.txt",
+      "text_sha256": "29828e772522907f8437b9eaf2232a77c26cc8f08938c4ef97070792da1b15e7",
+      "byte_length": 1710,
+      "title_sha256": "1ab89cd2aeaaec056cc35e672455f4afb5015ffb020354964ea40aa7d95d3b77"
+    },
+    {
+      "doc_id": "MED-1563",
+      "filename": "33e9d5755b1b4bb382f3.txt",
+      "text_sha256": "ece1d49afa92e5d644fc5d2b61af985e2300a156527f1c340e5ee71fbf153604",
+      "byte_length": 1363,
+      "title_sha256": "c403dcafa88470b219572b50cda88045ce2855a9aa3b61e66b2ebbee3cf52021"
+    },
+    {
+      "doc_id": "MED-1564",
+      "filename": "3d86d0a55f4369a123fb.txt",
+      "text_sha256": "0c9324098092ebb26c38610c15367fcc1dd8ee08dca62bef666e05ce9532d0cd",
+      "byte_length": 1827,
+      "title_sha256": "70e52867da25ca05f390965696e24964da43e47f047a36ff3349c5052675d3c6"
+    },
+    {
+      "doc_id": "MED-1565",
+      "filename": "610ea8559639c5d234b9.txt",
+      "text_sha256": "7dc114e29faecfbcd45cf67ea9f2dc2de88f9909a59371976077a07f35529252",
+      "byte_length": 1881,
+      "title_sha256": "45b0083e01c079ac0ee6e5236ae9c48066bd7b88419d162c7669a8968674b84b"
+    },
+    {
+      "doc_id": "MED-1567",
+      "filename": "3418ef3418d6f37b1a45.txt",
+      "text_sha256": "0b9ac83b2de9aa447972361343cbca672d9c6345d193369587284680dccf7d6f",
+      "byte_length": 1742,
+      "title_sha256": "4b79f816fbe8cf4495b5c4f278a1a73056f4ef77989fb39c3d8fff1c01c6a2b6"
+    },
+    {
+      "doc_id": "MED-1598",
+      "filename": "443f999591d15fe251bc.txt",
+      "text_sha256": "b7dd60a7763741867b260a42012b08cd2a015fd5faa4106f20f044e1ff809de5",
+      "byte_length": 1870,
+      "title_sha256": "b9efc5205db247048754838d68e050f89106f6248c2873e204b9b0eb92d1a0df"
+    },
+    {
+      "doc_id": "MED-1599",
+      "filename": "403bf040ddc31f860ee2.txt",
+      "text_sha256": "4f57be448f0b06e0987a1dbcd3db21af3e838ec0b097a85ed84d78cde2f1e0e4",
+      "byte_length": 1683,
+      "title_sha256": "553128085be42dff881c44678784308abeb66b020c963c43452da0e61fc8ba7c"
+    },
+    {
+      "doc_id": "MED-1600",
+      "filename": "0ae7f2852e87fa6aae7a.txt",
+      "text_sha256": "92a4620b4396285778c018b35957bee4b1eb788bb861ee1057bd230dc40b61d5",
+      "byte_length": 796,
+      "title_sha256": "c16cde17aa43c0af6eb42544c951f8e717900ce1ab06bd6ce07090a9fc82f2df"
+    },
+    {
+      "doc_id": "MED-1601",
+      "filename": "a127165161f5580b7223.txt",
+      "text_sha256": "e6b85b544c794c983daa70eca36649d08c1ef47140533aeaa1b1f2f71457fbd4",
+      "byte_length": 1143,
+      "title_sha256": "e1de1410348cbb5c3c2ef2cc7b003e844fe891a51c0714e705a3adcf435c6760"
+    },
+    {
+      "doc_id": "MED-1602",
+      "filename": "b3e2b3ce567a714a6173.txt",
+      "text_sha256": "250b197a531c953946b61be7b1f00009517ada55afe90a3ae72be5ad256a98f6",
+      "byte_length": 1428,
+      "title_sha256": "47838d5318ebb08493a51993cd4328049de954da96247fb834df0a31bcbda123"
+    },
+    {
+      "doc_id": "MED-1603",
+      "filename": "9bb8a00d812f91354b93.txt",
+      "text_sha256": "4f5a07d7a722c29679443b97205e237e6966f8ea2aa174e02afc6d48bfc9e37b",
+      "byte_length": 1749,
+      "title_sha256": "074cfdf374b01d08d21923899b0f9ecc7597d7d61b899f76ef73ec0e4ffc86ee"
+    },
+    {
+      "doc_id": "MED-1604",
+      "filename": "3b43bce6a75266d19e1d.txt",
+      "text_sha256": "f12c493be534aa975dbb851fd69773bbce5fb964a04e6f325a00d6d5033a534b",
+      "byte_length": 1368,
+      "title_sha256": "33da9429b62bd42e162c22f3bfcc0f8ded67d61ecfeac6363b69691f1db9bdd6"
+    },
+    {
+      "doc_id": "MED-1605",
+      "filename": "648df05a7c434adad1a3.txt",
+      "text_sha256": "0bc81736e1220d1debb4dc1c2285b7566b77ab5916d8b814202f1254b2f9c1d6",
+      "byte_length": 1359,
+      "title_sha256": "f90656b0e0d20d737dc3af543b7c720dcc07eb4e90450c338249c8295ad81cad"
+    },
+    {
+      "doc_id": "MED-1606",
+      "filename": "1f1d94ec4b11f879c177.txt",
+      "text_sha256": "bacc1e5c4b32fa9999542dc2ce6d29a9f4954776b0a58483257c943739714db2",
+      "byte_length": 1681,
+      "title_sha256": "e2a2661f639fdde2f23bd45935c16a8ba552f583a4995d41240c557866a2f9c8"
+    },
+    {
+      "doc_id": "MED-1607",
+      "filename": "51e2052d47791474bff1.txt",
+      "text_sha256": "e7c6a14cab009f6aa8ed66893da240901a1f5f658ad25322d212a32b36a0ba32",
+      "byte_length": 771,
+      "title_sha256": "3b0616ad8f3b41708eb1c05332a78f8dfc11c8a7e37ad16f9f94444d70fb8c58"
+    },
+    {
+      "doc_id": "MED-1666",
+      "filename": "64aa8bfc359cfc387de7.txt",
+      "text_sha256": "06c42b72571dfac4085b84b527688fa733496765e610d475afec2714258cb2c4",
+      "byte_length": 1708,
+      "title_sha256": "a014af332c5a672771ee81f57383cfc47a03bd5889010aad30c3973ebce5eae6"
+    },
+    {
+      "doc_id": "MED-1796",
+      "filename": "3e6dc0ab7e930cd37adf.txt",
+      "text_sha256": "b60c8b2badd93243159b5c2c7cb57045879d72f9a8ba065b813651c458feea6f",
+      "byte_length": 2121,
+      "title_sha256": "3ef6367445496caf257711eac747f7addc5b9b522c55c4a38f93fe2903dd49b9"
+    },
+    {
+      "doc_id": "MED-1797",
+      "filename": "55017162c52e51a914b9.txt",
+      "text_sha256": "01ecac40bccfa51f26605852aa6e2fffe7018806f128b1895cc0b07250148456",
+      "byte_length": 1367,
+      "title_sha256": "0e74852bfebd6820cfac1f39a8c36f5be59ce514130326d21d534debc975d3a1"
+    },
+    {
+      "doc_id": "MED-1798",
+      "filename": "6a57849f189db21a7ca2.txt",
+      "text_sha256": "c7c9b871d09c9fd4b9125f518721d7417f3771969721d69ba96bcf759e2dc4d1",
+      "byte_length": 1480,
+      "title_sha256": "675ee5d13fde8cbc1f6ac3491433049e80f0b918c070a14e8c563a44d88fe0f0"
+    },
+    {
+      "doc_id": "MED-1799",
+      "filename": "007cdf886ad72ebcf826.txt",
+      "text_sha256": "a2f1ba4715bff26600eaa04e324214f17e2f786782054e8faefec78ddd347b3c",
+      "byte_length": 1581,
+      "title_sha256": "d20d0e6961dbd56b2d0044ab92a1a640a7dc987a390ca63706aa35c354da6c70"
+    },
+    {
+      "doc_id": "MED-1800",
+      "filename": "3486f32c01981743bb9b.txt",
+      "text_sha256": "8a575de4b4a96d99dfd04940e020178d17fb8ed84b90616a6a619d56253e4aa6",
+      "byte_length": 1946,
+      "title_sha256": "9044290f1863c96901a49c024cc514bd5a8a693da931250084fdf553eae9cfd5"
+    },
+    {
+      "doc_id": "MED-1801",
+      "filename": "78f6b650e1f3f9462c23.txt",
+      "text_sha256": "7e7c2c3b222fca959b5a77914aea90e2b30369fa913e1cc6903fc68e88d757ca",
+      "byte_length": 1628,
+      "title_sha256": "1d3538a7809a3d5320787d5df7ea3aee1dd5ae6ff863034b4888590f106ccf32"
+    },
+    {
+      "doc_id": "MED-1802",
+      "filename": "7867cb1853474f4daf6a.txt",
+      "text_sha256": "a798a271504612cb7f001dee18df70c86709c676b091792b20d43e487ca77d31",
+      "byte_length": 1937,
+      "title_sha256": "105b4da5a4032d84b9816087bad5da8ba7bab355c6be568ab64da078ef0dd4d9"
+    },
+    {
+      "doc_id": "MED-1803",
+      "filename": "13922ead7d1649aac9bf.txt",
+      "text_sha256": "00aec93e1c7d49565f4038c4137e297798a8d67f36cf32a543671167268f9a0c",
+      "byte_length": 1144,
+      "title_sha256": "7a704ddb2dbac9e54d491aa32f019a9689a3cb956395b4cd7219f8bfe42e50ad"
+    },
+    {
+      "doc_id": "MED-1804",
+      "filename": "b3a8aa61b8d652789179.txt",
+      "text_sha256": "677506d45f4e43ee8593237312f9c675c4d182750867579ef38ba06ac6cecba5",
+      "byte_length": 968,
+      "title_sha256": "1e05d513dab3fb48fae3aee0ebdc86dbdd9009f9358eb0bedfc9f2b4d5411cfc"
+    },
+    {
+      "doc_id": "MED-1806",
+      "filename": "2d8eae818a8270a8b906.txt",
+      "text_sha256": "0f8386f6da5964c2773a2cb143de7c596b5c72cd645ce1deb16c670e3129faa7",
+      "byte_length": 1928,
+      "title_sha256": "5c3f05245629b40f99d9b1000af5e60fcc0ae71d85f4fa9b2fca969a24278375"
+    },
+    {
+      "doc_id": "MED-1807",
+      "filename": "6d48e53aa56085bb72d6.txt",
+      "text_sha256": "3f9514ee8afd5bf5571de5a0d622a3dfca95aa44c1c152aa4cf2d4ca5cf8946a",
+      "byte_length": 1945,
+      "title_sha256": "7ab4577c3924a992dcdd85d131565db4c59d80f4cccbe45119664041c1d62269"
+    },
+    {
+      "doc_id": "MED-1808",
+      "filename": "08e967b2744b13f28bc0.txt",
+      "text_sha256": "71484465a7c997465d4a0a8edf79dd0263b3afb3276aa40de21de8c3c85daa46",
+      "byte_length": 1131,
+      "title_sha256": "453bdb7d82fc19ad2034c4cba3a8de36c158ec17f5eee331dc7a7d7eb8ed75eb"
+    },
+    {
+      "doc_id": "MED-1810",
+      "filename": "21e5e428b03be8e08e57.txt",
+      "text_sha256": "2d6a895c73034fb59927f8559c83035cdc63ee06dd6dcdaaf44ff1ca973ca6cf",
+      "byte_length": 1944,
+      "title_sha256": "f03ca0d374d9f2f3e57a5d5420ada9c6a123df33f30c298facaad4e236b5f904"
+    },
+    {
+      "doc_id": "MED-1825",
+      "filename": "24ebc4eef0cc00fd76cc.txt",
+      "text_sha256": "3545c70a5df2cafa87d6f376d6ae5f79aee989feec1c376c9ffc2e977ab2763c",
+      "byte_length": 2074,
+      "title_sha256": "7e72a51274c65f98326e9ca72de36a9bc9303e9da07e8fd655b8d1d1d381bce2"
+    },
+    {
+      "doc_id": "MED-1826",
+      "filename": "aab6e276e367abb8c267.txt",
+      "text_sha256": "423d1c333e616d8b2110cd4ceac537f77b8cc4c9b20ac4d1cf8c51e109c25c21",
+      "byte_length": 1452,
+      "title_sha256": "5d68a15e570fbfddfc4680efce54cb67cd29c75f3874e47e5cfbcf09ce1c975e"
+    },
+    {
+      "doc_id": "MED-1827",
+      "filename": "8c1600f7e224a80c7032.txt",
+      "text_sha256": "ba29efe1427290d63c5c4bdd94350f87295ec9c1bcf4bda359289b0aaf2fa0ea",
+      "byte_length": 1788,
+      "title_sha256": "18c2f4575bd9aea5b231c0a8bfd7fa1be3262121d67cd366fdcfc15d028031f1"
+    },
+    {
+      "doc_id": "MED-1828",
+      "filename": "efbde5f72f4b0931cf22.txt",
+      "text_sha256": "6e23c1c8ff0b3e4d907e6842ca8bc6783e7f090b4415dd08c8f750f10bac738b",
+      "byte_length": 1865,
+      "title_sha256": "afd7068ef046ad97549b229c698793a7733d21e9c52c77a65110d7cca15c2e14"
+    },
+    {
+      "doc_id": "MED-1829",
+      "filename": "d17767317953856274b8.txt",
+      "text_sha256": "e7d8eb34939ff372ac08aca8649eedb1101cbd74a98f6452cf295cc523899799",
+      "byte_length": 1718,
+      "title_sha256": "fe81dc1fa8e5c4c7123217de438d818670db6ad7e00ed36cd3c8e73c4c883521"
+    },
+    {
+      "doc_id": "MED-1830",
+      "filename": "0d5bb3c0b50398e5463a.txt",
+      "text_sha256": "17ac7e4969b62978ba5144c9e9d679537dcd3c622d4a27f354cddc49052f5db3",
+      "byte_length": 1695,
+      "title_sha256": "730edf323e2ae0cbcd21eb9db07356d9b7e117f83fc9bc74a0b3181eeb316841"
+    },
+    {
+      "doc_id": "MED-1985",
+      "filename": "d2def48236de227f2de0.txt",
+      "text_sha256": "433a6de3e3405322c751efa756b6e67b06539f5c9f888623075b1f8bcb8b01b6",
+      "byte_length": 1429,
+      "title_sha256": "91607489d4d43241bfc513a1f4b3589a91e0ffb27bf0f68e42d9007cf65a1786"
+    },
+    {
+      "doc_id": "MED-1986",
+      "filename": "0ec47bcb158feefb5ce3.txt",
+      "text_sha256": "c865823806b37b7555c93536ca6cc85045be2d58ce314f999555051377212a96",
+      "byte_length": 1896,
+      "title_sha256": "fff9f41fc5749d46711faed1ced252a99d694cb00becc29cc972d6f573f6d19d"
+    },
+    {
+      "doc_id": "MED-1987",
+      "filename": "6152f5196918c9ae0bb1.txt",
+      "text_sha256": "d4cd58e76d9a71038589aa1e47bec0c3748d6b72d5d8592800725c51a6cb0307",
+      "byte_length": 3970,
+      "title_sha256": "40b6a4a661dc8eb8657fc8f75f36fe887496ce8879d48ff4dbe94f82a8f5c460"
+    },
+    {
+      "doc_id": "MED-1988",
+      "filename": "e8615497fe0493e6d26f.txt",
+      "text_sha256": "51ed0de090095c1b04150e40b22c8041e04f39f96b093e748286a343f8d76546",
+      "byte_length": 1369,
+      "title_sha256": "0e065fdfca029aa4ab42dd7b9bda96ee91a483a7a0d14a1a24508d1c6e73adbe"
+    },
+    {
+      "doc_id": "MED-1990",
+      "filename": "ec7b5e5c554909413860.txt",
+      "text_sha256": "625a2dbae8e615d68ff1643932b13c0b08911f0ceb9e2580cd8b4b5746c2a161",
+      "byte_length": 2188,
+      "title_sha256": "018cdbe1964440518e7578e01e0549714e7effca8be39ad6f677edcf8206aa3c"
+    },
+    {
+      "doc_id": "MED-1991",
+      "filename": "9b27b4e2b48885605054.txt",
+      "text_sha256": "95453a61e1d7a892f9ed920ab29deedbbc832ab729e086f5ffb7bb1e02c5be49",
+      "byte_length": 1679,
+      "title_sha256": "071520d1009555792fd13f869f3ea64d1b2ca935728141a62064f44b19144d80"
+    },
+    {
+      "doc_id": "MED-1992",
+      "filename": "a225ae715224b53f4386.txt",
+      "text_sha256": "e3881185bbad5f57fd255b340e28928c994598419b4f7aac61c59decb9ccbf6b",
+      "byte_length": 1167,
+      "title_sha256": "1f7ed91ab0392ef2f8f6f0c1b526098e72d95c673a4d84c966edf75166292edd"
+    },
+    {
+      "doc_id": "MED-1993",
+      "filename": "bcdf97bb931fa5acfc5c.txt",
+      "text_sha256": "b01c52e28ed2fc32607be2bbb83d488d2cd57c128e4850208e447f79edf9bc0b",
+      "byte_length": 1416,
+      "title_sha256": "155d5d73db313b4722ab33491db062d714846e560df8b00158b6bc6875878a7d"
+    },
+    {
+      "doc_id": "MED-1994",
+      "filename": "aea8e92acc26e5660955.txt",
+      "text_sha256": "049d5b3a6131f6935bdef1cf433bbe6653f1932ccfa66e1b8421b41b89cd94d0",
+      "byte_length": 1247,
+      "title_sha256": "14b9846af705abe9d81c34581dfc5cda5e4b302788418e37fae8ed8408076aff"
+    },
+    {
+      "doc_id": "MED-1996",
+      "filename": "608735e41db0a21f53bc.txt",
+      "text_sha256": "13996d68b17d01ddabec1281a7815745cd63339d8dbd08e295249b3ff2925492",
+      "byte_length": 1028,
+      "title_sha256": "dcd3feb7445e6c016d35e207651602877913c674cd7750d3a9bc7c6f8c46b115"
+    },
+    {
+      "doc_id": "MED-1997",
+      "filename": "8f3f57f7d5d6dc7f08c2.txt",
+      "text_sha256": "4300496d27b3675f838ec399567166306edd7bb810f232baa4ba802057bf6622",
+      "byte_length": 1670,
+      "title_sha256": "c9078fbc1acf9b828c95eb0033bcfcc5fb8bee11d773bd98abf38d23a6816042"
+    },
+    {
+      "doc_id": "MED-1998",
+      "filename": "fdb82e7b5391bfc1cfac.txt",
+      "text_sha256": "a82e2d0e77b3f2838b36fe5c85b4ae197c3383dfbfa9e440eeece3f619b5dc02",
+      "byte_length": 1204,
+      "title_sha256": "a85751002d46931d650fa7ee398052774c1f4266e70f07638acb10a130e4ce48"
+    },
+    {
+      "doc_id": "MED-1999",
+      "filename": "3d7a4c0fd7c3570bc302.txt",
+      "text_sha256": "50bd934753d94efbebd2d59f9ef9bfada83931267730ec9e9ffb7f6afa716ff0",
+      "byte_length": 1859,
+      "title_sha256": "5ccb770279d0553e9a98869493dc52ccefa8ce620d143d1f9ea214860f03020a"
+    },
+    {
+      "doc_id": "MED-2053",
+      "filename": "e9fdfdf815ae8a93e811.txt",
+      "text_sha256": "64512670982af4f1495669f360c22b575fd32cc6cb0a1a247a5936b593adb298",
+      "byte_length": 1688,
+      "title_sha256": "6d4fc7a2327b60470c6bd9f5cfe27f292b321be193552bcef2ba5ddf2dba5d03"
+    },
+    {
+      "doc_id": "MED-2054",
+      "filename": "c6e999f9666d5bd39e95.txt",
+      "text_sha256": "f2d7009ae09355a883df177be2520665d19a6159de14a7b559b788e2e6da1e61",
+      "byte_length": 1317,
+      "title_sha256": "3c432b2b1085e98cbd40a4fe9b189126e1001b2b653a52bac5650e25cdfb67e6"
+    },
+    {
+      "doc_id": "MED-2055",
+      "filename": "9bcf349f12775196d872.txt",
+      "text_sha256": "29884b57e6d25959786a1f377ba3dcb995aadedda33031c6d1e28f3de8d3baea",
+      "byte_length": 1853,
+      "title_sha256": "78fc7824d4a9144f84e950e98f5418a93e4d5c5ca2290e9aa1dd42325a6db188"
+    },
+    {
+      "doc_id": "MED-2056",
+      "filename": "a2ddbca5d28a0d6cac5f.txt",
+      "text_sha256": "0e2fb04b3da1fa9bbadad092098c3e0c6079b113779214074931ddeab7baa778",
+      "byte_length": 1405,
+      "title_sha256": "556aad7d911a03373759c7660eb20d8b801883cbed8fd43e6dd07d55bceb8eeb"
+    },
+    {
+      "doc_id": "MED-2057",
+      "filename": "90cad2ed5de658fd7544.txt",
+      "text_sha256": "b7b862894ffc658643bc01fd22edaa81f02648a03646969d393276dde6944967",
+      "byte_length": 1775,
+      "title_sha256": "983addba3262e0c252485a5800608b9f3628956429ef14df5eb5704ff4980cb2"
+    },
+    {
+      "doc_id": "MED-2058",
+      "filename": "ed013d9f57c4911733a0.txt",
+      "text_sha256": "f5e8e4ed442a7c415fefa980fa79d04bb324b1a975cc84b78805b46ba14dca12",
+      "byte_length": 1578,
+      "title_sha256": "16f6f6147a4d736673bbe566e43d7716d5a625b479ec2387646d81839703ab86"
+    },
+    {
+      "doc_id": "MED-2059",
+      "filename": "25e5fa70fc0417ccb7f8.txt",
+      "text_sha256": "91dd693924840e52609ac0e99e16b9e22d17bc4c6e1a17fdc6e3d97f164950e5",
+      "byte_length": 1381,
+      "title_sha256": "d58b5851497b0a2cba551c4f58b564b36b9cfc66d0bbd870163647c5ce8da9f9"
+    },
+    {
+      "doc_id": "MED-2060",
+      "filename": "d536feca3cf7f119fd83.txt",
+      "text_sha256": "b8fc041512a4db0d110e2dcbecf44283dc67ff3b3dc2c380e3eb4ea20923d25c",
+      "byte_length": 1402,
+      "title_sha256": "bc8cad65361e4238d8c1a25476a110138384b5ea425fa42aa013f03b09166114"
+    },
+    {
+      "doc_id": "MED-2061",
+      "filename": "d5f134315b7f218adeb4.txt",
+      "text_sha256": "1d70f529d04c8179ce8aff6887d5bd938b1ac4f88547d5139f2095b072a07985",
+      "byte_length": 1557,
+      "title_sha256": "4b0f52981cfaa69e64ba502eb427e3fb4fb8452fc8e1daed1bcc961b0d0e50a3"
+    },
+    {
+      "doc_id": "MED-2062",
+      "filename": "8dfe38be32af4308b405.txt",
+      "text_sha256": "0336278d3add65730d0f81499b50d279db7a3305ff61958c31ad3d57bba1eebb",
+      "byte_length": 1609,
+      "title_sha256": "d8b846ab89816f75b4b11c54031aaa9a30b477d87b19fa7ca2dca6f7b06ad7c6"
+    },
+    {
+      "doc_id": "MED-2063",
+      "filename": "a1a647209a2dcda7f2b3.txt",
+      "text_sha256": "efd7d220c8f5f7645da00e77b862e036fd2254268a467eed31072454b6c93b0a",
+      "byte_length": 1487,
+      "title_sha256": "9190c7c5d04b72d58d1eac5483cf54c8967b685df92586c225d3ba05af101c35"
+    },
+    {
+      "doc_id": "MED-2150",
+      "filename": "30c18c4d899603ce0174.txt",
+      "text_sha256": "a8ee206411fe89146b5ec6bd54382caed41880ad5ff1a843e7c6926e2a70190f",
+      "byte_length": 2118,
+      "title_sha256": "7b52102076cfe5131caa18a0da8dab8f18a67a444b2855625e4bbbdf39370872"
+    },
+    {
+      "doc_id": "MED-2152",
+      "filename": "c16dd71247a54ec4fa78.txt",
+      "text_sha256": "c870e62a3536df61f6006147a22216986e59829027fedc832271393229bf2aa9",
+      "byte_length": 1276,
+      "title_sha256": "0683a79b20662ba49808d19967b5990b10df0fd3ada90fd050a401feea709bd6"
+    },
+    {
+      "doc_id": "MED-2153",
+      "filename": "291fd5502f75204bab0b.txt",
+      "text_sha256": "6af602e004fb2198ff977859aa466e3462da003dfba6209431f065be910d99d1",
+      "byte_length": 1460,
+      "title_sha256": "11c2d2a0fd40fef7cccf53d546967f6d488e3c330cb48c8b3718e7be213b6bc5"
+    },
+    {
+      "doc_id": "MED-2221",
+      "filename": "f7185607cabb5c7fb724.txt",
+      "text_sha256": "375dee94ab9510e93e390fb49f92f97495c77a385a8535c1540dc330413b5cc9",
+      "byte_length": 1819,
+      "title_sha256": "05b44fde6c32cce54716d94085fbfd9a9176f3fe6ff411a7cfcfb21004268479"
+    },
+    {
+      "doc_id": "MED-2370",
+      "filename": "89ef8fc6737cd394f61f.txt",
+      "text_sha256": "a40a87bc46dbcd67e00a03dfe1701c5e37cdcdc43281edc43331a4bf88724958",
+      "byte_length": 535,
+      "title_sha256": "56cf34628afdfecdc78fc37e94085796458b626c35930b219a40862f005037bf"
+    },
+    {
+      "doc_id": "MED-2371",
+      "filename": "97eacadb4582ba11fc31.txt",
+      "text_sha256": "d28cf253c5d23f3bcfde604060e82fcc242b35be10e9785d6b17c53eedff11c1",
+      "byte_length": 1807,
+      "title_sha256": "6c7297490bfbb3548c83bfcfa92a8ae72188fd86386deddc3b06aeb3dce695a2"
+    },
+    {
+      "doc_id": "MED-2372",
+      "filename": "6f8c30802b7e1797511b.txt",
+      "text_sha256": "63c8d07348fed53c2c73f65228aebd8bf54a369f13995bb85f8336816e5334a2",
+      "byte_length": 1629,
+      "title_sha256": "032a2933e2654c670796a29489a06fc207ffa5a85d8000b9978fe469a67880c9"
+    },
+    {
+      "doc_id": "MED-2513",
+      "filename": "5a364c929fd14d994021.txt",
+      "text_sha256": "49dd2155c40907c8d1edd991c457f67650b6bbf067d9263cc7a9a96c7fa8258d",
+      "byte_length": 1999,
+      "title_sha256": "1dce704a29bb119b2c69ea576935610ee3a600719dc6d100d1dc2cb5fdf1686c"
+    },
+    {
+      "doc_id": "MED-2514",
+      "filename": "08b7655ac10d29a97c00.txt",
+      "text_sha256": "474d5a8e90963c99ae3a7c82f0c390be4b6a0a17d65bd390eca39a58b1bd8c12",
+      "byte_length": 987,
+      "title_sha256": "c296bfd04be5dd597d8aa6eb4b11cf2bb0497a34bac615975f0d1aaff8439d98"
+    },
+    {
+      "doc_id": "MED-2517",
+      "filename": "4ac1da0e03250994db99.txt",
+      "text_sha256": "0c1cd26af37d8164bb2542a8b79b65481e9a0f83de1fd867df2692e3e34ff25e",
+      "byte_length": 733,
+      "title_sha256": "70eb62c86baca01f61378d1b2db047d121f2998f7264728317b512e66f3e2bf2"
+    },
+    {
+      "doc_id": "MED-2518",
+      "filename": "be8fcb7a7308ac8b3d58.txt",
+      "text_sha256": "e4a644261d2b676c4a956b9e04fa002ff667b53592c28dbabe829d5d2722ce6d",
+      "byte_length": 372,
+      "title_sha256": "72bee25da284260ee6cc4a9f5e0731458e08e40b32f4b6bf550237bb33a0c595"
+    },
+    {
+      "doc_id": "MED-2519",
+      "filename": "20240b31abfdda53b23f.txt",
+      "text_sha256": "91f7561b7574aa5d10e5f9a05bb7339509685903e9364a94e708b20446e9de7d",
+      "byte_length": 1391,
+      "title_sha256": "bea203dfe048935dd89e9f9abbf7c811aaee887ea9b25e1e478075316d03dca7"
+    },
+    {
+      "doc_id": "MED-2520",
+      "filename": "09b2ad297b44f32d5fee.txt",
+      "text_sha256": "492f0cfc6b06741072e6cbfef3a79c37500501b8668d81f8252346667f38ad91",
+      "byte_length": 725,
+      "title_sha256": "a2ae9942e77982bb71488ed1d1e30b195c2c6da5071c4f24b86e721c12f12f52"
+    },
+    {
+      "doc_id": "MED-2521",
+      "filename": "a49303265cda4ff25a2c.txt",
+      "text_sha256": "be6a8cf1fcd7f77c3697264168a96d4eb235d7671dbeba806bc90ad8142c1e95",
+      "byte_length": 806,
+      "title_sha256": "c3d4165e77c772ea0e1e995892bc8c5c1684dc42e45290073762e3dc2b30a775"
+    },
+    {
+      "doc_id": "MED-2559",
+      "filename": "117d22444ccb2694822c.txt",
+      "text_sha256": "0337220c8fa86cd21517148078e1d637d10744fdcdb32d9ac4bf49b5cf950365",
+      "byte_length": 1016,
+      "title_sha256": "690ac85602f45c99a8c876303495068b48c661f30be041383fb8022d31e7cf5a"
+    },
+    {
+      "doc_id": "MED-2568",
+      "filename": "1a17495e161b9dd833be.txt",
+      "text_sha256": "c121b044d6f14ee89aa3c55cf168219e8db828eeeb9361aa3a24f64740f2652d",
+      "byte_length": 1050,
+      "title_sha256": "8d2ac88f6f44804ef2540c189f648ec33fcfb3ba4a33fc924f47d30c5782fc10"
+    },
+    {
+      "doc_id": "MED-2570",
+      "filename": "19c586405d8390eed48c.txt",
+      "text_sha256": "8f80846237cc71f4d973a673f15cc2dd7d7cd8dbe95321e442d574720a71e71d",
+      "byte_length": 1890,
+      "title_sha256": "8b8ee3196ed43054cacc74117810d73db74e13ece4c0333a89a6233710e447b9"
+    },
+    {
+      "doc_id": "MED-2571",
+      "filename": "ecc14d04d9e52c5e5553.txt",
+      "text_sha256": "030ed2873a652b8c7b127d06bf556297b796e4b41fe90776926f0f76385f3f86",
+      "byte_length": 1331,
+      "title_sha256": "3b4283e2f423075325a3923c227d8079870c6a215fc80e2d109f4f45698bc91f"
+    },
+    {
+      "doc_id": "MED-2572",
+      "filename": "2a2737a9d51ecd7f16ea.txt",
+      "text_sha256": "290d28a33894cc1dd57d864e97b38e82916603d761b9a84a29c636799c0a4164",
+      "byte_length": 910,
+      "title_sha256": "93f9acf5207981289714e9de96f843a148d1f2e602d5bf70e064c0cc520b132f"
+    },
+    {
+      "doc_id": "MED-2573",
+      "filename": "9933c130b183de1fe512.txt",
+      "text_sha256": "1914d84380f852d3b751cd3d4b393f21b67a3d52e1bec41f772151a3c93f0116",
+      "byte_length": 1584,
+      "title_sha256": "87bf102fd65ab5d63fe02ca2980d201990e532d4acc3b6f0c4a17fc66b077f58"
+    },
+    {
+      "doc_id": "MED-2574",
+      "filename": "ea9643cbf74c03a366a7.txt",
+      "text_sha256": "721f9ba0b730e49e5f28dec7c08735b9d9a6de56c109615ea348505bbef577b9",
+      "byte_length": 2041,
+      "title_sha256": "270ef81095a2917166f692f909df75774486dbbbde5a22daf22067a49a2d8780"
+    },
+    {
+      "doc_id": "MED-2575",
+      "filename": "2c76e3c312e87d1bafc7.txt",
+      "text_sha256": "053ee78bc04c7870d2620037ffd26f950787b41a2665c306edd01bef9ae91d62",
+      "byte_length": 1785,
+      "title_sha256": "40bb959f019affbe8035cd222cfbf3938efb59e7823ee777bebfbbc807cd6efb"
+    },
+    {
+      "doc_id": "MED-2577",
+      "filename": "619b4b26367c8357fac0.txt",
+      "text_sha256": "a0252ec6c3c6eac0c36d64a09ae636dd36a4e6cab205c95e20e3a7b01b8d7414",
+      "byte_length": 1394,
+      "title_sha256": "0e27f5bd6eb83ffa6e3e2c2b609fbea4b8ca0e5740f501092d05e7ee5020075a"
+    },
+    {
+      "doc_id": "MED-2578",
+      "filename": "5ba3b4348e6030c18310.txt",
+      "text_sha256": "8ac41b9152498e873b2b5d41fc49bca86267f50bf8c200ad8c33912f4852ce5e",
+      "byte_length": 891,
+      "title_sha256": "aa01acd74772bfc4d43f3f05e0f9de8304ba04f9fc9b29aa3e4748102042c6ff"
+    },
+    {
+      "doc_id": "MED-2579",
+      "filename": "e96e1af69381358e1bd9.txt",
+      "text_sha256": "d0d6647273cdb114837ef1ac7a77e4496617c52850d02f6e82ebc848ce908e7c",
+      "byte_length": 2012,
+      "title_sha256": "b92e92fd7874c955b79f4a85bd75342a778fdb35a97591396f89034d51beaf56"
+    },
+    {
+      "doc_id": "MED-2580",
+      "filename": "739c40eab55c06a30237.txt",
+      "text_sha256": "78fbd778d545500f790c5e45d5991fecc691e1949fb3d35e2b959d84125e45cd",
+      "byte_length": 1557,
+      "title_sha256": "ce96bcbbf6405ffc393c0ff416222c5ca576c064f3a639abd9fce0daeb519fc8"
+    },
+    {
+      "doc_id": "MED-2581",
+      "filename": "50c27de9f5d44c227060.txt",
+      "text_sha256": "613acb4bfb04f66ee7bad542e65b8d870662ac8b8df3e21680b4dd8a9e48821a",
+      "byte_length": 2200,
+      "title_sha256": "fc5380acf5b910873920f8b7a7e11426d1f2f795932e43a1245653e74311192d"
+    },
+    {
+      "doc_id": "MED-2583",
+      "filename": "3472dad81706d29105d8.txt",
+      "text_sha256": "608614df1a827ea8107efe8e3607e1fa6772920c804921202352c4ee3532c974",
+      "byte_length": 1420,
+      "title_sha256": "100939146657c35967a40961ac678598b669d6e7fc67d714d4b96abd2057ca94"
+    },
+    {
+      "doc_id": "MED-2584",
+      "filename": "024cb5e4585727fd6901.txt",
+      "text_sha256": "4622c85e9126b41d21d042be8ca143f73c53ac9328e4ac70567c7aa3d88d486c",
+      "byte_length": 1979,
+      "title_sha256": "6d2f84e6af7be668424215bbf9f1343b9e2c37198db653433d39cb2d45a0160f"
+    },
+    {
+      "doc_id": "MED-2585",
+      "filename": "99ad8cef22c279fc9527.txt",
+      "text_sha256": "71f2ecd32c654d47336c9a198c6c6a0e957d6646027ac6700757ffac07a53f60",
+      "byte_length": 1684,
+      "title_sha256": "0137712708efe8d53a78b38f391a75ec78b5e93e2c71d442a1a496a3bec8e73b"
+    },
+    {
+      "doc_id": "MED-2722",
+      "filename": "83d10829f284ed441bd0.txt",
+      "text_sha256": "b397c578c9fabe0729bed574788fce6a0dcde379f91423e949b9cfea46ec68fa",
+      "byte_length": 2313,
+      "title_sha256": "638241bdbdb3b626be1f89e4ec7ba94661062043465ae3e2112cdcbcb1fcadaf"
+    },
+    {
+      "doc_id": "MED-2922",
+      "filename": "4c170dc1fe7343c3d93e.txt",
+      "text_sha256": "d0edc1e3807d47ecf1bc31745dde468351893f913075682b2f39bfe11b58ddb3",
+      "byte_length": 1785,
+      "title_sha256": "464dc5866ebfaab1a2e85d9b5f7e1d03921cd943310c38428d967b882d135dee"
+    },
+    {
+      "doc_id": "MED-2923",
+      "filename": "4e89555b870cef5ebea6.txt",
+      "text_sha256": "1d0fb523c29b58d3daa0d3ea6f74bf1efe79d04f6a29b1351647b7dd580ede1e",
+      "byte_length": 1323,
+      "title_sha256": "7f200e09d6a23e1d989b1b9ef590331cc4831f68bf2ac32e0d9433f939be9bc0"
+    },
+    {
+      "doc_id": "MED-2925",
+      "filename": "cdfb59ec3ac8f276046f.txt",
+      "text_sha256": "1590ed8cb91813754a92d85ad9d88edc96b3c5ad2374111f60f5e021f7f30d3d",
+      "byte_length": 1660,
+      "title_sha256": "c8299668d8aff3ab66797bf5aa21dce1125646af69617ffbeec3d4ec7529218e"
+    },
+    {
+      "doc_id": "MED-2926",
+      "filename": "693bfd3cfebb0f7df2a7.txt",
+      "text_sha256": "c9e66ac04922cbb1d0f0291d9df395f2819961ea49f4e7b6bddb63eb52fae9bb",
+      "byte_length": 1595,
+      "title_sha256": "a6e868e2b5fa1f6d9120fb073db9621ac6990fb500c66f9ea7e9b34904afd174"
+    },
+    {
+      "doc_id": "MED-2943",
+      "filename": "e301da6940e980d14640.txt",
+      "text_sha256": "01d3a6aa0a11107c8a2d66581520f45927b5b81cb990a10d25794bf7a17d84dc",
+      "byte_length": 1877,
+      "title_sha256": "0dfb42e2be5c706653706ce8bae1a413789aceb7b9f4953135b6ab8c6268e934"
+    },
+    {
+      "doc_id": "MED-2988",
+      "filename": "fa2475de46540af3ed1c.txt",
+      "text_sha256": "16a1b7a641c440c53573d0851203aefcbf67d8926d619ef7e0881f185b5e20d9",
+      "byte_length": 1223,
+      "title_sha256": "8a79a4c79867d571869fadc2dda2061ad1ea5cd273de0339bfe3db2e281a44b8"
+    },
+    {
+      "doc_id": "MED-3135",
+      "filename": "91e93b559af4447c92d5.txt",
+      "text_sha256": "6d8d31c66843147de4bc4ab4e87aa44c9daba2b84cf03dbd87702edcf238c437",
+      "byte_length": 1679,
+      "title_sha256": "c3c4fbb4ede5f9231fdc0ce6129fe87a25c6245d2233a268cd44a06a31df0fc5"
+    },
+    {
+      "doc_id": "MED-3197",
+      "filename": "6f278e649281cf4224d2.txt",
+      "text_sha256": "7957c377f48c4dbc67e2421b72cdf37ec0f6820e16abef47f1a43d5201fbaa0b",
+      "byte_length": 2541,
+      "title_sha256": "9fd6b9a4b6ec22b91548a9a0c2291eeadb21e017389d341583e5c86b87d2c353"
+    },
+    {
+      "doc_id": "MED-3198",
+      "filename": "9aa4f15ecdef1e83969f.txt",
+      "text_sha256": "da61769e009e83809137a7580a36cf88afd478ba9c74b641f9de0f07a5a28f1d",
+      "byte_length": 1610,
+      "title_sha256": "55ccade240391c691cde17f5797d91f9203e8360ecbb8a25af48675cf790dab0"
+    },
+    {
+      "doc_id": "MED-3242",
+      "filename": "9dc5b3c3ffa8079fd9f8.txt",
+      "text_sha256": "c935ffb471680b046ca05371ce5b550ce4546d7fb5c162782972b8a3d00a5c90",
+      "byte_length": 1193,
+      "title_sha256": "4c8fdd9a36d1c84af3278ad2614428f5b4da21723ed8126d3ea3770fda816fbf"
+    },
+    {
+      "doc_id": "MED-3253",
+      "filename": "583c0a79b8921f5918c4.txt",
+      "text_sha256": "420c238c2d53b91d3c33f871b5e2cfcf1121ad74dca7d844c6223b0ef9b4e9b4",
+      "byte_length": 2120,
+      "title_sha256": "64eb6c5af972331b48f250ab39c8f3d681aa14a46148e2c8da5471226e6e4720"
+    },
+    {
+      "doc_id": "MED-3254",
+      "filename": "a43f9374d04c0ea34f19.txt",
+      "text_sha256": "c0a72ef84bb59de7bfa8fff7ddda97689962198407931eeaab6041c6359c22fa",
+      "byte_length": 1294,
+      "title_sha256": "67f4f74bdcd3536a47206b10279af90718bb9cb78b87017a914d5d5e70bae812"
+    },
+    {
+      "doc_id": "MED-3255",
+      "filename": "c1b350943fff70f6baaa.txt",
+      "text_sha256": "ea37c442fcba179bbd6c5bfcca78906bbc6f1ac33ba6665d0d66f9000159789a",
+      "byte_length": 1606,
+      "title_sha256": "836fa77ccf8e7d9eff161352039b213d837095745660e803b1ac2e91ee509d68"
+    },
+    {
+      "doc_id": "MED-3270",
+      "filename": "6705abb94706dd28cd02.txt",
+      "text_sha256": "2722cdf2786e88824ebf5a88f8e5b9778ebd820ef62bee85ff5d9e76048b14d0",
+      "byte_length": 1719,
+      "title_sha256": "f664e284664ffc4a428995ab76aa78fbd32ded5d25f52be676106fd54b3a6ed2"
+    },
+    {
+      "doc_id": "MED-3271",
+      "filename": "0826882955c95d748a30.txt",
+      "text_sha256": "8e6b03670a4685d345a2caeea2a3699d8fa372becaf65d7615ae7bcc39c1401c",
+      "byte_length": 1523,
+      "title_sha256": "e3c873644c430578684b83ca90ef1f306ddcca30b06d0e46d4a9d739fe40b605"
+    },
+    {
+      "doc_id": "MED-3272",
+      "filename": "ffb5539549ac048311a0.txt",
+      "text_sha256": "5e2b424e22c2347e678688176b64601bbc771f138e214af7d9a3b8c5ee5c9eec",
+      "byte_length": 1998,
+      "title_sha256": "fc08d69737a5103171026ec42f655bfb91d2b449296a4e8784a134aa6b0e85c6"
+    },
+    {
+      "doc_id": "MED-3273",
+      "filename": "ded7dd3e39f9fc534182.txt",
+      "text_sha256": "fb2129636f2a6c445410e741f28b71c639608d08ce8dc87480639c9b37c3013c",
+      "byte_length": 1458,
+      "title_sha256": "b21e9bb4c5f2720403c06c1e574d96de645b02881ed2b4eb5a9dc92f5c50b0f7"
+    },
+    {
+      "doc_id": "MED-3274",
+      "filename": "d61881184d650614c159.txt",
+      "text_sha256": "0e80787b138ccbe59684c3717f71546596c479f772de2857ffacca14c7b9645d",
+      "byte_length": 1827,
+      "title_sha256": "9def0894052b675ea545209f56799520dc38d29780d21788903b25833f348398"
+    },
+    {
+      "doc_id": "MED-3275",
+      "filename": "13436032775dc8457f9a.txt",
+      "text_sha256": "1129613ce1b067c26025fc119193a2526234af4b259c318c516398556b7f22ba",
+      "byte_length": 275,
+      "title_sha256": "1a0af7fc02795dac226731c11c71d3a3fb2cb98dfbb2a11634f1a7e7491e57c2"
+    },
+    {
+      "doc_id": "MED-3276",
+      "filename": "505060c18cacac1c3ba5.txt",
+      "text_sha256": "15e8e230612df9192690ad83d28c1c4d877fd4e9407563d85b21f694bd1f9729",
+      "byte_length": 1475,
+      "title_sha256": "62b386275f557ec4a0d42972c298a2a5bbcb23713d274ea14342c897947f6ffb"
+    },
+    {
+      "doc_id": "MED-3277",
+      "filename": "c6cf40b5f150f97f0abf.txt",
+      "text_sha256": "305a7a3faa3e4ba33741bd902e1d20ad5e151da60194ab739f2745396612a21b",
+      "byte_length": 1679,
+      "title_sha256": "7c1303aa5709ba3b113c816a5ba25913a7a0d4ec0501fc9c9ba8fbdc8c43d110"
+    },
+    {
+      "doc_id": "MED-3278",
+      "filename": "a7b066bd64d4fd4971c1.txt",
+      "text_sha256": "c2b420ad7ce5f4576cd4ab703711757727100a6480a3ae1ff39ec82b44b67b09",
+      "byte_length": 841,
+      "title_sha256": "0330546da7e3df5428640bf7ecea57d6af050f56925729e7eb52f743b604003c"
+    },
+    {
+      "doc_id": "MED-3279",
+      "filename": "b85f0fdda2d268e0f32e.txt",
+      "text_sha256": "255ab447eafe9ed0e51db7f29a78b7867b5b9872e63b1f3d19f3179d4ac63bfb",
+      "byte_length": 2025,
+      "title_sha256": "2e835e9b03a3c9b103a8558c4ebeed8b64397ec7b6e4f4d11b0ea7c761665470"
+    },
+    {
+      "doc_id": "MED-3280",
+      "filename": "a44ce39fcd4071b6f574.txt",
+      "text_sha256": "5594535f3b846325e0ea5342dcc4960dfc9ced173030db94d64dcff0247157ff",
+      "byte_length": 1660,
+      "title_sha256": "5eb59a29ac07eb8eb49e5d61a7908d8e17d3b3b4bf857a96069545973d3970e4"
+    },
+    {
+      "doc_id": "MED-3281",
+      "filename": "3f7f7ba739fb1bcba362.txt",
+      "text_sha256": "fa0802207b06c581cb4a45f153efc189854e360a78df09744a53307ab95c71eb",
+      "byte_length": 1391,
+      "title_sha256": "8f554f57113b3d5bc4d4bb8793bab216920a605e27984e94dc2d5debda8d2413"
+    },
+    {
+      "doc_id": "MED-3282",
+      "filename": "9b5d86bbc65c84869e46.txt",
+      "text_sha256": "722a494a0c72bc76c3b5184ae1918d5da616bd7ece4b95adeef99ce036c2e751",
+      "byte_length": 2106,
+      "title_sha256": "cdcb713354a31ceeb2eb93d14e5095d4828acd036b258ca2bfa34016bb8e5f0f"
+    },
+    {
+      "doc_id": "MED-3283",
+      "filename": "bf110fa1b45b4dfd03db.txt",
+      "text_sha256": "8ce389ad767d323dd5939d985e1547169b2aafec1b42342a3d7d8688d121068b",
+      "byte_length": 1754,
+      "title_sha256": "f8303be2b3fa30596c3e39a35ffbb1893fc0f5560078f377fac5620b268d692b"
+    },
+    {
+      "doc_id": "MED-3305",
+      "filename": "1c9112147c787a9f1389.txt",
+      "text_sha256": "a3b95e8409267aa9717aa8252ea0b2f0b05668fa28ea570706adf76b819016a6",
+      "byte_length": 1408,
+      "title_sha256": "a6def6ac18fc58d3c6800d33d0f044c65f90eeaaea9c4c621289303af7f114e0"
+    },
+    {
+      "doc_id": "MED-3306",
+      "filename": "099cea5557cf7d52d2b6.txt",
+      "text_sha256": "20b5fd8665d18decf6b6fc1d530f4c1316646d81d82995f1a2405bf519659d58",
+      "byte_length": 1540,
+      "title_sha256": "eb13f1815331c21f0c0ac9ad7c8364c06fa06554786ab303cbe786eb99064b5d"
+    },
+    {
+      "doc_id": "MED-3307",
+      "filename": "4bc92ec4f9bff70b8bc4.txt",
+      "text_sha256": "994988864a0396a95521f4e47c6c55d1aab25fec1b2ad56985970200387215f4",
+      "byte_length": 2430,
+      "title_sha256": "bb43b1b362517be1c578ad0620e25900997da0062e8c824fc7a576b8fe42dee0"
+    },
+    {
+      "doc_id": "MED-3308",
+      "filename": "8680b0fa09115e1bab40.txt",
+      "text_sha256": "4cd07ed1c3fcabfd57af82a040f283e80efe8d51f8eeacbd8ffe97b0bf1428bb",
+      "byte_length": 508,
+      "title_sha256": "b23b1215770771eb767f57f4fe3589e3852ce79b3c0dff57b06364bf1ef1ad33"
+    },
+    {
+      "doc_id": "MED-3309",
+      "filename": "82209692b30e97a0d83f.txt",
+      "text_sha256": "2f028559f84bf0e3238b305f1fef0b6712dea5bab952709e23bffe3d0527fd82",
+      "byte_length": 1454,
+      "title_sha256": "ef9c5fc2c7fb15b5dc7025c565599c60d3e91c6958dadf3e062fa89e7fe2bca3"
+    },
+    {
+      "doc_id": "MED-3310",
+      "filename": "d83e829ecb2ad75a795b.txt",
+      "text_sha256": "9d515dfc401be7d3c0567bfff34381643d52aaaca03ead84f98e4b1610d26a78",
+      "byte_length": 1567,
+      "title_sha256": "bc000a099487b8ea750d01147e3e9d38b1ffe1824171d702423695b3b3541d63"
+    },
+    {
+      "doc_id": "MED-3311",
+      "filename": "b4410ae14dff3150943a.txt",
+      "text_sha256": "f3644b3ce94426f5b47b46d487f3e8bd459fa94aca6e73089be2de081f202b18",
+      "byte_length": 1683,
+      "title_sha256": "5ccbff55570c13bc871a8bb943a5820dfa24b6ec88a1de11daf2a31e1b8c060a"
+    },
+    {
+      "doc_id": "MED-3312",
+      "filename": "1b40cb00f1b46db08df4.txt",
+      "text_sha256": "b3edb476f32c412d55d8a8451013e38a13fb38fefba09d179a519ff233687900",
+      "byte_length": 1844,
+      "title_sha256": "772a64199035964e20679039665cbf45b2b75b7494763f1cc783f6128a9f1db5"
+    },
+    {
+      "doc_id": "MED-3313",
+      "filename": "8440e771961c035354df.txt",
+      "text_sha256": "7c1b547e0b90ce57bc498b8c221ad08796956d95d5239d485be7327c4bab528e",
+      "byte_length": 2526,
+      "title_sha256": "6974ede75bc8517dc7c0d50900870820a778d297daddbfe879f501633803d17d"
+    },
+    {
+      "doc_id": "MED-3314",
+      "filename": "ddad0be91f7d1de768b3.txt",
+      "text_sha256": "dbf1a96129b0eacc3a8b117bf02dc10b2d16ba20311f659450c88ae2d3173d00",
+      "byte_length": 1934,
+      "title_sha256": "058830b04ee1133521088e9fc4e322d971d57dfba4b7993769edfcf7af717221"
+    },
+    {
+      "doc_id": "MED-3315",
+      "filename": "a006d2d2f1f5eb56e33d.txt",
+      "text_sha256": "f910acf828a5a1136e7ecb20e8615c38e4463b3daf3b60796e2be1bc331c88b0",
+      "byte_length": 1717,
+      "title_sha256": "2405657f83e6e296ceea0ec7f5dc8ef09f386a1e50ebed8c556462145152965a"
+    },
+    {
+      "doc_id": "MED-3316",
+      "filename": "75615afec83e1c58265f.txt",
+      "text_sha256": "6fe393307069f9af66628cfbcf0c28e8bbc7b5487587591648be80fde607886f",
+      "byte_length": 2482,
+      "title_sha256": "fdfca158ee8577625c790751ab1c45bffb2573da5b2f3499aea088c3790394bb"
+    },
+    {
+      "doc_id": "MED-3317",
+      "filename": "d6f3433769d67b939a90.txt",
+      "text_sha256": "26f05f28eedf2c72c720b4611dbcb2edc730b037f00174572832538eb33e1539",
+      "byte_length": 1153,
+      "title_sha256": "8d34ac13173b6c4e949fbd14f8f7d1197f559ef72c2f8df61bc30547994a026a"
+    },
+    {
+      "doc_id": "MED-3318",
+      "filename": "1e3b8a1459606f0fd17c.txt",
+      "text_sha256": "a1863a9a93415e6af463b573a553b90980c42c3b0d0515dde349b5f244ee046c",
+      "byte_length": 1478,
+      "title_sha256": "9fd434b2d468983f962d6629ddb9fb5361d28c5d0acc9c68265a5fcf256a1a50"
+    },
+    {
+      "doc_id": "MED-3319",
+      "filename": "99096c786a32b9a18af1.txt",
+      "text_sha256": "038cf08b91bbdf4ce3a4320836d4933d61e68b60c18cf131222a8182d7cb7f8e",
+      "byte_length": 2553,
+      "title_sha256": "3286a46fcee68a788d16915bbabdbc3beb20ea69b9c94fbf5f95fbd20287ca04"
+    },
+    {
+      "doc_id": "MED-3320",
+      "filename": "15514479e038279ce2f9.txt",
+      "text_sha256": "6d90219a0f003c6c3b35e4a58646c8fd9666e0680d802210cf5239bbc8ba9281",
+      "byte_length": 1705,
+      "title_sha256": "dbdd355d3eeac236581f983b5b57184198da306508c8bb5328a70ac84af1b47d"
+    },
+    {
+      "doc_id": "MED-3321",
+      "filename": "2d76b047c950b71be907.txt",
+      "text_sha256": "35ec4b4d4b9472e2b59c0c9b9d29bcf7ef712b820f3b332616b47dedd48a3c0d",
+      "byte_length": 1079,
+      "title_sha256": "cedf7e657c0b75035b0f9df9b0e5699d547ae107e51b3fcb37ac298c664fd9ac"
+    },
+    {
+      "doc_id": "MED-3378",
+      "filename": "8ee97551bf204be82816.txt",
+      "text_sha256": "9ba6bea0cda4ede54718151e4505cd4b2cb21480077e55560921b937733b2b82",
+      "byte_length": 1326,
+      "title_sha256": "6ad7760335db9e8efed976ba6ab4b5cfff78c8e14e5e75d2343d493daf53bb13"
+    },
+    {
+      "doc_id": "MED-3465",
+      "filename": "1a735cba0f610bd96f4f.txt",
+      "text_sha256": "22381ae3327722a8554c2acbf757772b4de99e6981841d17ba320ba2277f4f57",
+      "byte_length": 1725,
+      "title_sha256": "896695456e27b875e6fcc937b7a26b29d42eac1db04add9eed0de959af160f8d"
+    },
+    {
+      "doc_id": "MED-3557",
+      "filename": "787543b05299c1b18cf5.txt",
+      "text_sha256": "eee305ca7e747b0e5394fef6cfdf0945bc95ff1bafd02b264b088006fe348d4c",
+      "byte_length": 1838,
+      "title_sha256": "5fbce8922db37179d865d18bd1a96a30a8deeef2e2cab2ed78fc9496c4079e32"
+    },
+    {
+      "doc_id": "MED-3609",
+      "filename": "2d08c8ec06a4768245cb.txt",
+      "text_sha256": "533a05fd1d66b19b828c41c44f5e93b382a595d93c0450d2c62d7e9e2ffef6a4",
+      "byte_length": 1423,
+      "title_sha256": "265e90833d79155aebad5b24dceae2d5daa8b2e63604dd4701885808b95b91b4"
+    },
+    {
+      "doc_id": "MED-3610",
+      "filename": "2832f28d2e4f9cd993c2.txt",
+      "text_sha256": "4effe1dcd3b8bd851fc65f0b69ebae91c2f6506fdb8008de7311160b0c7a332b",
+      "byte_length": 1049,
+      "title_sha256": "5e6864b53e511516e6191f95588890dd46ce5ac84aff2e2e2f0026aca27be5ec"
+    },
+    {
+      "doc_id": "MED-3617",
+      "filename": "50ab3e8cc6f83cb6567f.txt",
+      "text_sha256": "b8b64543fa0b32cd61181bbd654990ef8753f29961d8e0a4bec0947b0234d950",
+      "byte_length": 1824,
+      "title_sha256": "d6e6d65630bc32d0bd6dccd348def255335956465a79572a7f1625e1182b7dae"
+    },
+    {
+      "doc_id": "MED-3618",
+      "filename": "80e14d50c155749ce6a8.txt",
+      "text_sha256": "ee0d0e67207caf36f7505dd0ea648d61f0e8c6ce3f10a55ca0205d2b2058bb62",
+      "byte_length": 1280,
+      "title_sha256": "5bf86c4f7bc625807458ad542f9d9b8d3955abd590dd79a6577c74c6d79fd512"
+    },
+    {
+      "doc_id": "MED-3620",
+      "filename": "9560523223c03bf7895d.txt",
+      "text_sha256": "cbdc0e71fccd133e35d7d702f2c6153b56de92b0f293fa387ed7fca8e7e4ce32",
+      "byte_length": 1692,
+      "title_sha256": "f6536fb92ec524dd0b3689fa73c03942c54532c9832ec81bedd81bb5e8cf0689"
+    },
+    {
+      "doc_id": "MED-3621",
+      "filename": "2e44fb007368a2ca4e84.txt",
+      "text_sha256": "70b56b8c6f37d8802aeb40f5fd39a9e928badee5a4118b0c6915d258ab41a261",
+      "byte_length": 2063,
+      "title_sha256": "f1bcdc7fb9b9cf8e79b75c85fcd5872fe4e4c2a0f2ca1e59fd9026a429e2762c"
+    },
+    {
+      "doc_id": "MED-3622",
+      "filename": "fdd113526f9e77c14284.txt",
+      "text_sha256": "c7c8264e400b091da015db9ea569dd0591417ac8a7fc4b0cbbca90fcaaf764cc",
+      "byte_length": 896,
+      "title_sha256": "5239370004e171ee8c200f413b09ff5a81979f4bc016d7fe272e55f368ae8ab8"
+    },
+    {
+      "doc_id": "MED-3623",
+      "filename": "4982c2cfe01ab9dc7f63.txt",
+      "text_sha256": "523cb61b56cf3427cbfc6d2e6880238f91f850152aa89bcdea3521559310cc3f",
+      "byte_length": 929,
+      "title_sha256": "ec579470861beae5effbb15c3dbebe0ba958e933c1742892db10a080d63050da"
+    },
+    {
+      "doc_id": "MED-3624",
+      "filename": "cb8fe8307cf4604a0ae2.txt",
+      "text_sha256": "ff96ca22785ae89c26c64e6be865a67030201f2b2b71ec1b94b016e395f56edb",
+      "byte_length": 2050,
+      "title_sha256": "c74cbedd10dace809d815b05b44268e224cb906a7397a22b67af472f530a493a"
+    },
+    {
+      "doc_id": "MED-3625",
+      "filename": "0e9736ca704d6a907248.txt",
+      "text_sha256": "0f63bfccedad5ea39f975534a4c497e2d743991785529c105003e887007208fa",
+      "byte_length": 353,
+      "title_sha256": "14e04921e313d2f24531b5c6336d4ffca046a407924cd1238534c928c6ee4dc9"
+    },
+    {
+      "doc_id": "MED-3626",
+      "filename": "97cdde392372a4dce12d.txt",
+      "text_sha256": "e1ab2327321c709fa43117a4476a36768a896788cce4090acdd7926bd3ed4beb",
+      "byte_length": 1440,
+      "title_sha256": "650c9b19963aff2ba72f85a43bb3af172cee732042603f8da7d58ced7133f5d5"
+    },
+    {
+      "doc_id": "MED-3627",
+      "filename": "c6f32cd32421b12e8ac7.txt",
+      "text_sha256": "688119757c4211a1ae9ae62fd3e51799b49fe0da2267736c9a836ad639cbcf61",
+      "byte_length": 1811,
+      "title_sha256": "1eec8f67be40f24de1cc06e293dca0c22c964e78bf86538b772fe1f005454196"
+    },
+    {
+      "doc_id": "MED-3628",
+      "filename": "333134c3887121409bbe.txt",
+      "text_sha256": "fcf970ca2db3e821744b8b5d4cc96a5155a3448381ebee98b6e0cf8fc5df9f51",
+      "byte_length": 2100,
+      "title_sha256": "3f6292d6e293ec32c93402d402f43e89b35afca7fed7aede26b762880fb6409e"
+    },
+    {
+      "doc_id": "MED-3629",
+      "filename": "3647bb0b0595e7efea45.txt",
+      "text_sha256": "45969a937bba1c43a40a620bb6df456acc3590344badf353782f139c4cb3b811",
+      "byte_length": 1396,
+      "title_sha256": "447302bb568b223a8e2131083a377d463d0b7ec979c54cf161d7576cb55ddd0b"
+    },
+    {
+      "doc_id": "MED-3630",
+      "filename": "288705a4a6ca6422814e.txt",
+      "text_sha256": "2040c9e9aaa6cc80cd06a7a5da9fdd0ddaff501ea182f46b1dff2c2c9cf2b745",
+      "byte_length": 952,
+      "title_sha256": "28a3eb7ebc020804bad7d4035e27f7429728cf7f5d5a05d750911e6f9f363a4a"
+    },
+    {
+      "doc_id": "MED-3631",
+      "filename": "ad4914b59cd0a3627d85.txt",
+      "text_sha256": "7f6a2e94a35aeacb1f0d81a6621132bf405761da792398a444e4745ddf5b4a1a",
+      "byte_length": 886,
+      "title_sha256": "c4d2e05ce9cf25473bed374df1d5950a4d37dba47942200153caf787b47d4c4b"
+    },
+    {
+      "doc_id": "MED-3632",
+      "filename": "95e7f0d26206c9ff7a88.txt",
+      "text_sha256": "0d5af762f6b24dfa19b027fe9a4f631b153e5fe3f62ca5e0e2402a3ad32f9dbe",
+      "byte_length": 1346,
+      "title_sha256": "a0c60edead4d32dfb4ef681b313e8c307be32346e08e7b3eb0731fd25e1f44bb"
+    },
+    {
+      "doc_id": "MED-3633",
+      "filename": "055e0c41842a54115352.txt",
+      "text_sha256": "464fdc18695cfeecd39d1ca9acfa00b6e17ceb5f51856923ae5d9ad736191dc0",
+      "byte_length": 1653,
+      "title_sha256": "adf374c00601421719b96ac29428acd4a360a2508624ec20e0548fb5ba2b2e94"
+    },
+    {
+      "doc_id": "MED-3634",
+      "filename": "9d8c823c97c68f0d7ca7.txt",
+      "text_sha256": "8b9d995c8820c5dffe9fcbb357c090f8467296d8b0929c76c757e7212ee75cc5",
+      "byte_length": 1626,
+      "title_sha256": "d8aaa4e5e25582f6df7431b0320d1f8a3e98509fe849dceedb6bd1abee184e51"
+    },
+    {
+      "doc_id": "MED-3635",
+      "filename": "275f60bfae8adf98636b.txt",
+      "text_sha256": "3f7c4f2d1bb20274c1f380ac7fea61a740997551a03e15028993dabb2af6fc2a",
+      "byte_length": 1125,
+      "title_sha256": "d7d4199338ef0888d76f69c76c0737ab57933e556ad86ccb63de95995a7ef351"
+    },
+    {
+      "doc_id": "MED-3636",
+      "filename": "ecb8b486a2b59e6f0b6a.txt",
+      "text_sha256": "008eeb3fcb968de1dfaa5713655a846e4393b016f550af9811ff28321583562b",
+      "byte_length": 1960,
+      "title_sha256": "b9d76d8d34e72f9e05df40a6d5364b73d7cd2a4dada0f332db488805af461f5b"
+    },
+    {
+      "doc_id": "MED-3652",
+      "filename": "e78e1d914566f3b6261a.txt",
+      "text_sha256": "ae50d9589e5f526634cb6685b6c98125e3b6a548433fa07ddb550a80609b1f99",
+      "byte_length": 1546,
+      "title_sha256": "c053add53e7822a478bb2c8de4c9f8d8a6dc36c1a9b80e9351e3b5ff52da1718"
+    },
+    {
+      "doc_id": "MED-3699",
+      "filename": "88072bdd81af47d68113.txt",
+      "text_sha256": "e697a4fbfefb1b7dd4533a3b0c04d62cd6f9258904b5e19a5bd3731de87abd87",
+      "byte_length": 1780,
+      "title_sha256": "fbe2c0864ed92ddba341c1199aa0ad1791a9c98735498b4ba00722fe57969988"
+    },
+    {
+      "doc_id": "MED-3743",
+      "filename": "10f10323c7862ef12154.txt",
+      "text_sha256": "dba215cf9fbb79368876baef2f3652f4a12348cbf60e571560b9780b3ac46159",
+      "byte_length": 1700,
+      "title_sha256": "0046e46ace9dbf89ca1e78cb3e1f38ef3abe39e7af238d7c63f27ffe23510132"
+    },
+    {
+      "doc_id": "MED-3800",
+      "filename": "e431d1bd763c2c6af612.txt",
+      "text_sha256": "ad82e843bc8502eff7ff4649e2fbd8925160be4c1c6969282fcd13e3bed9f5c6",
+      "byte_length": 2611,
+      "title_sha256": "addee2f3c03a03a317bd02e87412be369c6ba4dbc52dcf0b15d9e41456d3af94"
+    },
+    {
+      "doc_id": "MED-3830",
+      "filename": "976545527d6d4824bf41.txt",
+      "text_sha256": "3fd55622b7352fd9f82b13b8893c6f32fca3d847e8204fd93b8d525b19602622",
+      "byte_length": 1653,
+      "title_sha256": "1f9be79336568e8231fa4f230b70f929821ba473ddfa363ebf14f974b338c999"
+    },
+    {
+      "doc_id": "MED-3841",
+      "filename": "669415c6e91157af9b31.txt",
+      "text_sha256": "bb34c23b430ef01cd4761f1198d0e49047661a714eeff1ac2fba2b826c573acc",
+      "byte_length": 1545,
+      "title_sha256": "4e59153678734418b4da1a38d19c66fb457b69f498174e80a932f902fdcb6b4c"
+    },
+    {
+      "doc_id": "MED-3843",
+      "filename": "2f2947a46a509d02bf3a.txt",
+      "text_sha256": "eefb6a096a96ceeb099076e1b9131163361225740ba536f740c4f4c0244b6eed",
+      "byte_length": 1030,
+      "title_sha256": "750a2036b31a4986b6a248f0bf743e313f0b05c5dac09efe8e5b8c075f8c81af"
+    },
+    {
+      "doc_id": "MED-3849",
+      "filename": "2c7e78f24c07cee52bfe.txt",
+      "text_sha256": "0a0221ab09100411b60b67ed33e5b537e6fadedb416bd849d45c5f16fdd38eec",
+      "byte_length": 1143,
+      "title_sha256": "24d728b09a098ba5f9cdad6b1c779ca880d38d955d642e8df647a9c931c7e28e"
+    },
+    {
+      "doc_id": "MED-3954",
+      "filename": "db7bce280ba2ef97888a.txt",
+      "text_sha256": "1df7a499537b1d5d4d98eed8b9af043b83f5f0659d04442da621a6a153ef2ae5",
+      "byte_length": 1707,
+      "title_sha256": "039d6d24230e3b92f9ba7f13980c5d10be4a3bec195ad76808a7795cced6d4db"
+    },
+    {
+      "doc_id": "MED-3955",
+      "filename": "c905b666442fa7be4d23.txt",
+      "text_sha256": "b602d5e42f120f09517884795f85e6426f9ac47758bbc062c84d47919739cb10",
+      "byte_length": 1511,
+      "title_sha256": "b32539cda36fd89c1028e13ef2a3a3051efb6eb684ec122b670a68e89d762426"
+    },
+    {
+      "doc_id": "MED-3956",
+      "filename": "2c26b5c33e29afc48930.txt",
+      "text_sha256": "567f54e656cfa8aef2141bafc1b8043ecf81f7eb31228da92e6721e3196cd628",
+      "byte_length": 1260,
+      "title_sha256": "aebc5a8525f2bb2acd3be34427761ef008056537e0aa62e08059c944b427fa6f"
+    },
+    {
+      "doc_id": "MED-3958",
+      "filename": "cad97a5afda58e8f6949.txt",
+      "text_sha256": "5b8032b0ae5e0dc52304673419d12f4e06ecd6b16d799464e3b8a050b651e825",
+      "byte_length": 1362,
+      "title_sha256": "ef60c7a876d5ee8f13d34aaa6bef3773f82debe007c9ab1d4f3ac949b06bcf42"
+    },
+    {
+      "doc_id": "MED-3959",
+      "filename": "fe4313e5d05df2c4e6e4.txt",
+      "text_sha256": "24be06ef41f186bb8b2f4c861129b7f35dd68d2c21565fe5ee987d18098f377a",
+      "byte_length": 1814,
+      "title_sha256": "d859b8b291415d8fc1ac32dd1be3cfe3b3b7b91acc0ac9edd221b49d7bc5bd5d"
+    },
+    {
+      "doc_id": "MED-4251",
+      "filename": "4271bcd3d3845f79c150.txt",
+      "text_sha256": "813ad5423f9fd740ddf0c5f8f784b8d30bfcd478937d0d9b159c6a7c020d4e79",
+      "byte_length": 572,
+      "title_sha256": "8504062d87377b7d5fa67c5159ad15130f810a24ed5e676e6820aab4e37f8714"
+    },
+    {
+      "doc_id": "MED-4261",
+      "filename": "423b37c74a18f1e5fb3a.txt",
+      "text_sha256": "16007729cae2c4ff8c091c682e22258546bfbb03a23eb78fd605201e4c951ff7",
+      "byte_length": 1845,
+      "title_sha256": "723a5bbe1100e33f9a88235758f58ca9bcd07cf0c732562a4b65c90d2dd14e4c"
+    },
+    {
+      "doc_id": "MED-4300",
+      "filename": "61fe3e63f426d5a35389.txt",
+      "text_sha256": "7e8dce3a0b9dd183bbd5a358fb6d18f8ea7864118a0220c3b6d5cd9d9cc5b849",
+      "byte_length": 1202,
+      "title_sha256": "c593b950a753155ffd7a1ddc2954b46020c4fd1b5ed3bd584a0932cef7343525"
+    },
+    {
+      "doc_id": "MED-4301",
+      "filename": "3020dbeddf059961414f.txt",
+      "text_sha256": "e2d664c98b98142c26a40e90b22d195bc70990f35cac0b2feb20a36474bc6d03",
+      "byte_length": 2059,
+      "title_sha256": "5eb8d577c02687bf9d1ce874e70667467e4349f5400100109f340696597ca9aa"
+    },
+    {
+      "doc_id": "MED-4319",
+      "filename": "5dd959537cd4d8747838.txt",
+      "text_sha256": "2514b254df3af913b433a2211c10303a35904ab530e5638e44b7121107f9bf88",
+      "byte_length": 1288,
+      "title_sha256": "5ffc2afc2515d01f7cafd549b5b08d163465c4350f0b70bec2dedfba3440870f"
+    },
+    {
+      "doc_id": "MED-4324",
+      "filename": "9920e0dd3c4826e079cf.txt",
+      "text_sha256": "cb3c35c2048290f972d7422c1445ba57054ff5f1ace00c7487b71dcd65b09e02",
+      "byte_length": 1717,
+      "title_sha256": "cb083315850165cf307eb525b8a6ee459776691aa6e3cd99a9629a60b3bc984d"
+    },
+    {
+      "doc_id": "MED-4372",
+      "filename": "209aa653f95e0862c18e.txt",
+      "text_sha256": "f3ed1106eb74dbc8ca554c66dbc19ffbbc8442cdc9680b3a41c70065f8a8930c",
+      "byte_length": 1092,
+      "title_sha256": "0b3fb1a82334cb9380cca8f1268340081c53fdc99f33265021adaf946c787eea"
+    },
+    {
+      "doc_id": "MED-4394",
+      "filename": "461acf1ef46d0642b54a.txt",
+      "text_sha256": "6a865188b03ee925d6ad1f2a132bf24da7cdbe340a1f8c361d095b098bf7ca1f",
+      "byte_length": 1612,
+      "title_sha256": "2a50b587ee2e1e07e2744390c8c677a2c55b2e8c43856dbb5cff75074ce4369c"
+    },
+    {
+      "doc_id": "MED-4399",
+      "filename": "a65e594e77b7dfbe4025.txt",
+      "text_sha256": "4876b53651a13d0c44a4266afbef57ac673358724a275aecbd1fc9e14d5368d0",
+      "byte_length": 1575,
+      "title_sha256": "beba29eda4050772b73d1bb3dfe42c8400c0ca5c2774904891900008c4ecf234"
+    },
+    {
+      "doc_id": "MED-4400",
+      "filename": "430c7f0602f60264d029.txt",
+      "text_sha256": "3935b3c6323d028ddd49bf30d29460cd5c80a7a6f01f51848b0f59d60147165f",
+      "byte_length": 1704,
+      "title_sha256": "dda28a9c04ca6ebc9ca894103ec1f0383fb2450b208a87310d994526482c432f"
+    },
+    {
+      "doc_id": "MED-4402",
+      "filename": "353a55dced9cb8272c00.txt",
+      "text_sha256": "33517bf83eb1c1aa0d822f33f46e52e6b7ed91884f65004cb86f9f7b06f9ef6d",
+      "byte_length": 947,
+      "title_sha256": "d6f4a8c58638c087235153bc23d8211915f4c93f29884a856ebbdccc3a0d93fe"
+    },
+    {
+      "doc_id": "MED-4414",
+      "filename": "3fb61785c0b8727168a9.txt",
+      "text_sha256": "fdf739874805d7d585e0c0e262b312c35030ce8d7441c8930f0275ea0977c05d",
+      "byte_length": 1280,
+      "title_sha256": "08b4a0f17d95bc6da91232af93584a4ab210de0d90dbaf1ec5dd52d686433f6e"
+    },
+    {
+      "doc_id": "MED-4431",
+      "filename": "78f3a827d7093133adb6.txt",
+      "text_sha256": "6f7d9858ac87e40080caa8959324aa2ecf49725c1ddf07dcbe7445563d84f3bd",
+      "byte_length": 1538,
+      "title_sha256": "0c10d046fb89eb4e29c67b99d437f2476b2a4afe9f0a8774b54a56ca93d2bb62"
+    },
+    {
+      "doc_id": "MED-4433",
+      "filename": "50050b90632f8eebc2bc.txt",
+      "text_sha256": "02a5b36c8a9173c97f8414febe9cedb7185dbca3f7ae03e19b2b8f9f36cc25d4",
+      "byte_length": 1961,
+      "title_sha256": "63a6a9c8efa0c8fc9ca35718d280fb907a9d2422bf1977465ac57bfe4735a6af"
+    },
+    {
+      "doc_id": "MED-4436",
+      "filename": "0a8e66c3e439a8fd99ff.txt",
+      "text_sha256": "d704174b70d1b9216b28e0b0c0dee6ab68cfd028702b05bebb882d65e1a0bb91",
+      "byte_length": 1663,
+      "title_sha256": "fbf807a9a19915fb77647a4c893a38ef905a27f92a9ab55cc2f768fbacd0c5ee"
+    },
+    {
+      "doc_id": "MED-4476",
+      "filename": "a4d4308a2132334cf3cf.txt",
+      "text_sha256": "ff1d155b85d045158494a1a011bdc2cb3b13434070edd18e9ff918b1d1fda986",
+      "byte_length": 1033,
+      "title_sha256": "50ae2e69af90cc4327c59a61269ba3aa7342d329a0a0f4891590e69b87451bbf"
+    },
+    {
+      "doc_id": "MED-4560",
+      "filename": "4d29fedaa00b93edb646.txt",
+      "text_sha256": "5daec66b0853045869b6d2da65773a133e0b0e7e85000039a292190f809be961",
+      "byte_length": 1312,
+      "title_sha256": "bb1a6cdaba3a08bd147d7670c60fa41a13d1428c2ed51bc5cd5a3daa6ef12b82"
+    },
+    {
+      "doc_id": "MED-4574",
+      "filename": "0aee00ea3a69ae62a84d.txt",
+      "text_sha256": "434a0c1d696fa93bc602ca54bf1da0b7c982591d094cc3d913ee6445279289c5",
+      "byte_length": 1732,
+      "title_sha256": "5209a93642ca2974b76cc027fb7874f56f56074e265811367d680655d0a448c2"
+    },
+    {
+      "doc_id": "MED-4602",
+      "filename": "6213876a10775ff4d453.txt",
+      "text_sha256": "9730d1fdd78421d49fcde9553a1e5a05762fc89dfac334631be355ffde8f488d",
+      "byte_length": 1642,
+      "title_sha256": "ad37ec4125ef59bf33ae39fc4b4847561d4867dfa6058bd8a313c2b614ccde52"
+    },
+    {
+      "doc_id": "MED-4609",
+      "filename": "e3f7efea8b82c442d3bb.txt",
+      "text_sha256": "a401df510046f1270db9c964dbb8f4e601e23c15345184680d3e0739d5de353d",
+      "byte_length": 1922,
+      "title_sha256": "7da5f814d433bf136a0b45ecb3a2d749870264b83d8b2f51371f0d8ad62d6ac9"
+    },
+    {
+      "doc_id": "MED-4612",
+      "filename": "8f59faf1d4d46720bb04.txt",
+      "text_sha256": "0f8756a22a50c9996cd03fda29af68a9a6771ad84f1e58ae606aa1378cbcc47d",
+      "byte_length": 2717,
+      "title_sha256": "e570af2d57d14b0e718f00df74339460b511b9345e3ad0eecff65955345ef86e"
+    },
+    {
+      "doc_id": "MED-4613",
+      "filename": "7fbb2d9252fe8b0b5f2c.txt",
+      "text_sha256": "1165abc392f6443ffe241ac6caa7a236cb63435ed935eae79a0199a24fa6cf3b",
+      "byte_length": 1136,
+      "title_sha256": "ac03dc2c4fbb507bb6b687789d3c720e2ab5a52dcf55d6575c2bf8232a66760b"
+    },
+    {
+      "doc_id": "MED-4615",
+      "filename": "d2d2520f4cc117f323f3.txt",
+      "text_sha256": "f56f4fc070dcc8c02a3f2aaabbda63ae2bd592d5a64b82dd0f603451e5be2962",
+      "byte_length": 1531,
+      "title_sha256": "e64c704ecb6c33b36a4865a05c0e31141279bbd10ba69bf8492dca6eb1252933"
+    },
+    {
+      "doc_id": "MED-4616",
+      "filename": "6881628aad3fa0ec9dc5.txt",
+      "text_sha256": "6d38913fcf782646e6b1aee9e56b2837bac6f703ffc2cd25cb9be64316af38e2",
+      "byte_length": 1085,
+      "title_sha256": "29008aaa414ac92e78a495c614dfee5aa4347ff3b5dabb794f3ce6c6fa43de87"
+    },
+    {
+      "doc_id": "MED-4617",
+      "filename": "acad246b4651d2174649.txt",
+      "text_sha256": "08fdf061b546b92646150df77261b1c30b9bb0761f775541326f3ff3061a1297",
+      "byte_length": 1843,
+      "title_sha256": "74f52fbca3183e48f00e49ca1f80a8979b65c4257b34afc0f413a28ff06ac136"
+    },
+    {
+      "doc_id": "MED-4646",
+      "filename": "4699f42b7df75de9a426.txt",
+      "text_sha256": "f7f045923bc0b3a68a652ba6af70bb3ce6c878424bc297e2aeccd606411e742a",
+      "byte_length": 1330,
+      "title_sha256": "e63f9bdb2aa31ccecab578b13efc2f0d8da7eba40d0406557b47b45267d8697d"
+    },
+    {
+      "doc_id": "MED-4650",
+      "filename": "ee0d5cf4a3f51d9d53db.txt",
+      "text_sha256": "91490aea223c4b7f0f0567f2a8033b780118f96a0c25d0570a8111159477d986",
+      "byte_length": 1240,
+      "title_sha256": "ee636c27cfa7f886fa9e32be68b4545107678f8e21b0e0e72bcb2ea52af3a056"
+    },
+    {
+      "doc_id": "MED-4676",
+      "filename": "1177243e9af6a0ae6708.txt",
+      "text_sha256": "3b76f37e5295d8f7eb629ca5a8aea19484bdabc66273d5260aefea567a5fe12d",
+      "byte_length": 4027,
+      "title_sha256": "b8220421c3435f1611caf33b298b2de6896f22cb849b83704094de7a0148ae9e"
+    },
+    {
+      "doc_id": "MED-4680",
+      "filename": "ffa15144b88b64b0e52f.txt",
+      "text_sha256": "e97b4553b5dc70c912ac1d7db6511de00425290e2851db61af5c546d0cf28b85",
+      "byte_length": 1465,
+      "title_sha256": "25cd410b16c527c66c74a045004f00e7a53a234cb5990339863d03061de50806"
+    },
+    {
+      "doc_id": "MED-4747",
+      "filename": "2e27606778642c5ef840.txt",
+      "text_sha256": "8421b62b51f7c71e382b13be8419f0b5d4e7da6729416f65a4766c7e6eef6abf",
+      "byte_length": 3136,
+      "title_sha256": "6460ae4351d4a7c29e6dd0f133f59e1bf54233633131ce4f28f7d524e6f0ef2d"
+    },
+    {
+      "doc_id": "MED-4748",
+      "filename": "086da89b73e547b5af83.txt",
+      "text_sha256": "85e0a99a196af0c7527c4b84d14e210a766a24b6f875d7cd763005bfd0de83b7",
+      "byte_length": 1856,
+      "title_sha256": "6f7180ff5e84f5cdfb41e34e1b86e13dca37fdd2f5bf22da12203c262b309914"
+    },
+    {
+      "doc_id": "MED-4749",
+      "filename": "dfa4307f772b7a141896.txt",
+      "text_sha256": "1f6296f1484686c64e2ed7c3f15a23398c0c4e15a522d1d8df34ff6d09f1d60b",
+      "byte_length": 1524,
+      "title_sha256": "43c2b7d2d060fdce3f7941fe7c16c5f7d3ec67774fae5de505f84110bb0cd40a"
+    },
+    {
+      "doc_id": "MED-4750",
+      "filename": "8a354ebcce4fe94bfb99.txt",
+      "text_sha256": "2620246912a2f0faded0f32d065ede4310ce19c7889fbd1b4a65a9d702e52c88",
+      "byte_length": 1272,
+      "title_sha256": "120aea1c9f660f07bd359805fd21504a5a585bc1590e16dde7dfbbdff9369901"
+    },
+    {
+      "doc_id": "MED-4751",
+      "filename": "ea9b65af029713eecb4a.txt",
+      "text_sha256": "c9a07cf3095bb4d971c67a6985cd9552d0b3ed577a2430e3b728b0a3a58313d3",
+      "byte_length": 2344,
+      "title_sha256": "05f33eaffa4a2f7ec207fca26281d207af104ed344a828963b2f5dd1722b283f"
+    },
+    {
+      "doc_id": "MED-4760",
+      "filename": "17a1ed1a48874b75e5ab.txt",
+      "text_sha256": "0575a95f130f70606c65ad5848507832bd2cf7d2dee4ec76c74f64a470c48156",
+      "byte_length": 1016,
+      "title_sha256": "463c65de9b3303b382eafa9897592fc49852870fc9e55037dc8aed67e638cb47"
+    },
+    {
+      "doc_id": "MED-4762",
+      "filename": "7dd9787dc0218f0361ed.txt",
+      "text_sha256": "4c123274d776a5c5d40816b2b0846965d513b5c05005ee030a21ccd9bec7b0d5",
+      "byte_length": 1608,
+      "title_sha256": "8695d482df230803810e5f1f5691c27287bae364bb61720c05cd4a7a922feafc"
+    },
+    {
+      "doc_id": "MED-4763",
+      "filename": "782a6d1ef7df4d291ed6.txt",
+      "text_sha256": "19a66e9e400e046bcb5d10232ce73ffd15af747f77da21f3452e32648d60b534",
+      "byte_length": 1000,
+      "title_sha256": "f87731dc13f55dff9dcf482761d88959655210ca89ffd9c61c014d5cd77e8974"
+    },
+    {
+      "doc_id": "MED-4764",
+      "filename": "f269fb2c09c906d166d8.txt",
+      "text_sha256": "e3fd7d6dcaa8cba5cf1ada5fc4577b5f9a6b590702402a09fcc584c1f713ed44",
+      "byte_length": 1622,
+      "title_sha256": "0e1bf349b88945a9e05e2f3d9f768734ccfc33f565026c5524401227102ce2d1"
+    },
+    {
+      "doc_id": "MED-4765",
+      "filename": "9a74119cfca2fc3b165d.txt",
+      "text_sha256": "55ff660cf2485895cc0d45944e1fd0d838288950aa4a6ab68ad22b6f972f4562",
+      "byte_length": 1696,
+      "title_sha256": "91f9261ac9de0f72374dc7f54e7b1b9cf23b853f97e104f832391f15f34af0da"
+    },
+    {
+      "doc_id": "MED-4766",
+      "filename": "fa93f53f812e3f4c073c.txt",
+      "text_sha256": "d4705ce0fa65f546d12340fe92f26232a1164422eda4ccc26eaf6f0a5e5e7e28",
+      "byte_length": 1248,
+      "title_sha256": "ef493447be2260fba6e7231870ce99a5a4c1d032c9bdc3291199e33b58cd5cb3"
+    },
+    {
+      "doc_id": "MED-4767",
+      "filename": "94d85998932229d603fd.txt",
+      "text_sha256": "c4570372f941877ec1d8edf477ece0cbcb8bf8356d301717bb23d9f0560dbbbb",
+      "byte_length": 1792,
+      "title_sha256": "b95a50d500df90bbe5fd3d43a69aef9742bd8a2c1f053d5c3acb240e0dfb267c"
+    },
+    {
+      "doc_id": "MED-4768",
+      "filename": "a02d32590a759f430d60.txt",
+      "text_sha256": "c6f92d56f4d663f63f59d57bed074b076b0368cbcb631e66720d2c2d6ac7c7f5",
+      "byte_length": 1092,
+      "title_sha256": "077151bca0b7e00375a0fdff0b81685244cd6b7be6c0735c6ac2e8d085837f39"
+    },
+    {
+      "doc_id": "MED-4769",
+      "filename": "ec02777c836962cf7322.txt",
+      "text_sha256": "b6645e12fe80e470999eec78dddda41885021bdd39a8208bc74a6fa3dff0635a",
+      "byte_length": 795,
+      "title_sha256": "0e5d54b1f26f2d43c79ab74352a40de56101e9d1f18d7ae034b8bf7701285898"
+    },
+    {
+      "doc_id": "MED-4771",
+      "filename": "5253ae8e0197c1f353ef.txt",
+      "text_sha256": "e2826252d9d5be8f5f701850838d4c83559282e58fdc38c403ce88a98455ab45",
+      "byte_length": 1299,
+      "title_sha256": "37a997bcb4dc5d5ac243b321e2b2e8d909d1d3dcfe7f18d07824e7346af3b7cf"
+    },
+    {
+      "doc_id": "MED-4777",
+      "filename": "cc4cb35dc36fa5785cf3.txt",
+      "text_sha256": "8a2e0bff52bd31244fbc5ba49b514d6bf1b996b6f7b143fdb208c69422d5714a",
+      "byte_length": 1847,
+      "title_sha256": "f6f547c7f4b247944b57aec29e3e06e52948977e64df4a73a883d13fc058165b"
+    },
+    {
+      "doc_id": "MED-4778",
+      "filename": "a0bd896959baf8c4821c.txt",
+      "text_sha256": "aeacff2ba3f44ee27726a448b9611ae17de65092a145ac8f40f9a0518e22645d",
+      "byte_length": 832,
+      "title_sha256": "bafefda700ccd9b29e54954db0649727b5bdc4fb12c09c4b8b1ce00c10fa0500"
+    },
+    {
+      "doc_id": "MED-4783",
+      "filename": "fd3f7c8206360264b732.txt",
+      "text_sha256": "df3cb6a0e2fad3fcaed2eb88162a805692e65fdbad6d951e3b3aa859d37326bd",
+      "byte_length": 1843,
+      "title_sha256": "ad05da288b5db0829edcb6eadee0b6029c574c1dd43f5f16cf5879156ece71ab"
+    },
+    {
+      "doc_id": "MED-4785",
+      "filename": "c21d5c504f7ff5037d85.txt",
+      "text_sha256": "80b8e0354da8010699bb8cb54a7344268bded0c533ca5fa625ea5f0b4bc1e9f9",
+      "byte_length": 1999,
+      "title_sha256": "8c5c9423a592846311edff06a322a5bb79d3fb7072d8d7ffea58a447e73533d6"
+    },
+    {
+      "doc_id": "MED-4786",
+      "filename": "498f3d574d2957a537ec.txt",
+      "text_sha256": "31f22413aae87ed91813c713a5b7914d280b65a83f63c69fa8b53ddb74471597",
+      "byte_length": 1631,
+      "title_sha256": "c4250b0f00cfd48083e5c27fe2f28cf74e8b6a4d44bad2c3b3b89af3b75f8cbf"
+    },
+    {
+      "doc_id": "MED-4819",
+      "filename": "85549e9c5a2e6249bc74.txt",
+      "text_sha256": "b69bc00c57db0aaa136f7c09e579daf8e258724601aa26558b381a994e54f9a7",
+      "byte_length": 1326,
+      "title_sha256": "d2150c3f47d2fae998c7c7b698135405bf44d7319cc5d752d67112bbda8e3cd3"
+    },
+    {
+      "doc_id": "MED-4820",
+      "filename": "9712e9416e669c99478f.txt",
+      "text_sha256": "8f1988df723e1bcbfdffd895e046eb9fc21cc1522c48fba40d481e236d9d6659",
+      "byte_length": 1578,
+      "title_sha256": "13f584be6a260ebe03bd87abdd4ffedffcb288f76157f158202ef0b5360880c4"
+    },
+    {
+      "doc_id": "MED-4857",
+      "filename": "a41be62b9b34e2b30f6a.txt",
+      "text_sha256": "6a1211366f61326d483f24af9039cb4b611ba31875ac58bcfa279e80a4e37933",
+      "byte_length": 1076,
+      "title_sha256": "46f1e4b61c9401b3b694c8ad83aeeab2e5990e577c07deb9d1a6f745183982d9"
+    },
+    {
+      "doc_id": "MED-4867",
+      "filename": "fffeb3d890e23787c913.txt",
+      "text_sha256": "676de09d06bfe83dd294846b431e7a65ef9137f8874faeea22c404590000aa33",
+      "byte_length": 1517,
+      "title_sha256": "d9816aee5e7f7f1210efb1944698e324c37dd727e47cf5267f60278cfe0ca9c6"
+    },
+    {
+      "doc_id": "MED-4896",
+      "filename": "2aa95a0a7d36ae257aa4.txt",
+      "text_sha256": "afb25d115c0deb8b0e3d983b1d79bf959fdb3986996f0f4eae1ad1b5c4e54777",
+      "byte_length": 1307,
+      "title_sha256": "a1b065b8d7c4732e7a1ebcd03bb812b01c0ed4a06752ae82575f0753b482304f"
+    },
+    {
+      "doc_id": "MED-4897",
+      "filename": "cbc888196904009120a9.txt",
+      "text_sha256": "8b8244b7a020cb35cebe2d02bffed7bea86d763bff2b0fd5f439c8648d99be90",
+      "byte_length": 1510,
+      "title_sha256": "beffce6e54db7b92d8a1f10536d3495c0d217ba49922113bcd3948c503b94160"
+    },
+    {
+      "doc_id": "MED-4898",
+      "filename": "e42c4243efb99f3e6eec.txt",
+      "text_sha256": "ccfdede00657afd17ac88313712e46e5202c758cc22195ee76f8af6cebde972c",
+      "byte_length": 1189,
+      "title_sha256": "ea0b29822e177510797db0fca3f4e93125f07bcf267e8d7151d7fc643acad6bf"
+    },
+    {
+      "doc_id": "MED-4899",
+      "filename": "7cbcf2f27005c4d3d940.txt",
+      "text_sha256": "2872c29c117c0294443788d609c366daed8d46892bc8f7dbf31f6c32b9c867ce",
+      "byte_length": 929,
+      "title_sha256": "a95e3879f810d630920b430d7e44d0a0cba28a69ac97febaa3e39f4b36ec43f9"
+    },
+    {
+      "doc_id": "MED-4938",
+      "filename": "aee49987ba708bb359cc.txt",
+      "text_sha256": "113a219e912cc6b9cc77779040ff0b66952776dca520c28e8b4394c92f0d8df9",
+      "byte_length": 1759,
+      "title_sha256": "9e2659bf440208ddb089c71ec13dfa9a71cf816ac33dab05655a78620c430f7a"
+    },
+    {
+      "doc_id": "MED-4994",
+      "filename": "5ea03837e970ef5c6853.txt",
+      "text_sha256": "52e48ba3a7092e6bd51d8e1825cd7053e4925452c7c2f4e9622033b8632284a6",
+      "byte_length": 1287,
+      "title_sha256": "93ff30a363e2e28ae5d77423de086ec573707b28a6da3973e3ffaab32ad7fecf"
+    },
+    {
+      "doc_id": "MED-5032",
+      "filename": "3e2bbc57ce2f2bc545ad.txt",
+      "text_sha256": "8b5803181686d84e03a48048b2515a6d33ace0efd8de9d85262b62f7a4d4d894",
+      "byte_length": 1638,
+      "title_sha256": "0d86918d5680f5d071a60fdeb75c377622d8ee736d35bcbb24a04c78840af85d"
+    },
+    {
+      "doc_id": "MED-5033",
+      "filename": "7678a73e0711e56d2506.txt",
+      "text_sha256": "735e52b42728f570d68ad3e329755ff8c7b13b8f4c29c08e9a57d05b01bcc486",
+      "byte_length": 1349,
+      "title_sha256": "6f9282eb14ab16b5e96d9c8de1889e83266c4da325002329ffb7c7b999e21250"
+    },
+    {
+      "doc_id": "MED-5034",
+      "filename": "d3f52b52d9dfcccb583e.txt",
+      "text_sha256": "d0d883c00f5493f21e04d04c891b972bc74257cc610ccd1f385c9fd42fccb793",
+      "byte_length": 1405,
+      "title_sha256": "e5c5be094fd8652cbf37ff9f2b9fee84fa98b85225bde692f4ea9845e44e5e2c"
+    },
+    {
+      "doc_id": "MED-5035",
+      "filename": "32f6a98e2963663a531f.txt",
+      "text_sha256": "5476f9800e24156e07aa254a27c27c220175a4ad358b00bca8d9bdbbb03dc9d7",
+      "byte_length": 1380,
+      "title_sha256": "7578752c86aaa3c29b40753c851fdee2e7da5de7432aa9bf103c8d7c6df175c8"
+    },
+    {
+      "doc_id": "MED-5036",
+      "filename": "d519276f3e1643e3662e.txt",
+      "text_sha256": "77d9cda2ec728a8cdac657f985817b915373dc5e9b2f362cda99c5b7a37d09b6",
+      "byte_length": 1309,
+      "title_sha256": "cd4e775afebfdb117ba7ac644c788e0cbe7199dba505a62f9002bb25f2a5a4a5"
+    },
+    {
+      "doc_id": "MED-5093",
+      "filename": "53d22f08b53fe8ce7724.txt",
+      "text_sha256": "b9cd9621d33e89922b210c8e6337635c060032dce3fcd702f920e029c37233f7",
+      "byte_length": 1835,
+      "title_sha256": "37a87983367a36931a128fa837c38104b15d039b52460a4b387630909ecd202f"
+    },
+    {
+      "doc_id": "MED-5100",
+      "filename": "f53d14509a61ce311c7b.txt",
+      "text_sha256": "fadd4f94693abc95d76f81da5fc811707d5b9239f2f74256e9fa79bd0e8b67c2",
+      "byte_length": 1152,
+      "title_sha256": "e1863cddaa3dbee3a9676c9408e625efb297554813ad51194f11d29b6b4c8931"
+    },
+    {
+      "doc_id": "MED-5110",
+      "filename": "7c85fc27b30600500b78.txt",
+      "text_sha256": "fb00d2ef5c7c3fea2dbbbdd2987ff1de09f5f20707cf4261689129884f34596a",
+      "byte_length": 1952,
+      "title_sha256": "4dd7ceea92a62f54154447409354087dfb055997ec765673e6e7bb8d0ff5342d"
+    },
+    {
+      "doc_id": "MED-5112",
+      "filename": "38a7c97280ab1228c796.txt",
+      "text_sha256": "2b2a5ee27e88e58eb0183cb43f1d8c0c3292676803718c87b7424a141fa4051e",
+      "byte_length": 1629,
+      "title_sha256": "b43f1bb15ec5a61b34da3bdc8dfe0df8a0f38a6cfa9c6bdca83ee4dda1acfff2"
+    },
+    {
+      "doc_id": "MED-5113",
+      "filename": "8657dce17041deffcea2.txt",
+      "text_sha256": "6b0953412b0b1ac9d117916733ad59d7bdb056b29af590cf8bcc86031da32b2c",
+      "byte_length": 1782,
+      "title_sha256": "0630dab26a94043d37bf0be154b80ac764bc32f2a3ec341a870d81dec30c3e4b"
+    },
+    {
+      "doc_id": "MED-5114",
+      "filename": "7d19893f158481f1a234.txt",
+      "text_sha256": "3c2469d66c90bc20f097ece58a186561d06be818946e975300715433a6b09cb4",
+      "byte_length": 1376,
+      "title_sha256": "5a51faa7134d53c01eea4535596a7953f37185594bc5cffe5ee5dae6b956684c"
+    },
+    {
+      "doc_id": "MED-5115",
+      "filename": "b6327f4559062f78848c.txt",
+      "text_sha256": "73102d9ba544bbdeb91d9914e8915b773144537958e886dabce03cf04b1f410c",
+      "byte_length": 1637,
+      "title_sha256": "9e6486d44ea0db0f8aca3f71c00038cfc767095ea910a4e0b1a4251928730031"
+    },
+    {
+      "doc_id": "MED-5116",
+      "filename": "32d6bd8b6c8e72815843.txt",
+      "text_sha256": "3e6e5ef38b87330b12e3e273e4328b05749dea35e696e4d6939fee684eb12aec",
+      "byte_length": 1646,
+      "title_sha256": "16f82f0a0ec698b31d1f78718829bfd4a0b7efc1f23bf09d49480425c66b0c18"
+    },
+    {
+      "doc_id": "MED-5117",
+      "filename": "f76f8c770367f13f3733.txt",
+      "text_sha256": "71495cd403e07ee5fea56e5e9312608f136539e7f0e8b0b883d23ba070762e55",
+      "byte_length": 1677,
+      "title_sha256": "222857c9f1adcc949a27cbbbdea435ec1ff833d752f0207af88c84a2e29ab33d"
+    },
+    {
+      "doc_id": "MED-5118",
+      "filename": "5d831ca9b0042ea9efd3.txt",
+      "text_sha256": "dc43e12e125e0fb5f553c39064e7d3b14b4b7e2f7f690442788c24f4bde23056",
+      "byte_length": 1401,
+      "title_sha256": "7f3ee05f0fe7a649bfc1473f808c8798ca55009847cfdb107dfb08c2522bb4ed"
+    },
+    {
+      "doc_id": "MED-5176",
+      "filename": "53894027e70703d3c00b.txt",
+      "text_sha256": "e2999443185684c9c48c17147a8bc965868ae4b3e76fc8dda17d938b47c3538f",
+      "byte_length": 1932,
+      "title_sha256": "090434cffd816828b5ed12ab41018e99e67bb387bdeb2cd67e919b62b04ece3d"
+    },
+    {
+      "doc_id": "MED-5177",
+      "filename": "7c618a0597664c3841d6.txt",
+      "text_sha256": "a2104f3677f9fdf274df8361936a60f37d55f421d22684646f81725d662de768",
+      "byte_length": 1300,
+      "title_sha256": "0fa8652bdad4f7904171c241e7a8851b4aa252b27a9f88dfe4180d84316ee51d"
+    },
+    {
+      "doc_id": "MED-5178",
+      "filename": "0ac43cecbc46eaafe584.txt",
+      "text_sha256": "27fa7dd26968be5cd8a876a5edacb853ed53f21aefad98483af545ad60fdbd62",
+      "byte_length": 1667,
+      "title_sha256": "1536d72f941a12166e222ce5567cc74e7cca0812527f002cbafff0e0331ac6b8"
+    },
+    {
+      "doc_id": "MED-5179",
+      "filename": "abf758ebd45abcc07630.txt",
+      "text_sha256": "072c4fe96f009f0483dbb0060aebb6b3fdcafd42062481d1f5f3b5ebe478b430",
+      "byte_length": 1320,
+      "title_sha256": "379b03a2e3c7333b095bff49df7c0d91b65d1ae524f3b4a66ed277c355cf4368"
+    },
+    {
+      "doc_id": "MED-5184",
+      "filename": "e02d4986668fe2500cd3.txt",
+      "text_sha256": "465e65cdc417412cdfe058e01a5efef13fd966e06144488201bb183b1c413633",
+      "byte_length": 432,
+      "title_sha256": "ca0bfb9690fbb338bac697ed692b7ea0badc23e2a2f906a8be645fc480ccc379"
+    },
+    {
+      "doc_id": "MED-5188",
+      "filename": "c22ae3c0a780ce033f54.txt",
+      "text_sha256": "006eb0f7a72bb60291e8785bfbd16b967c11248763659047f13eaf25ab74d045",
+      "byte_length": 1891,
+      "title_sha256": "c87269df9443d9d92ed85181e62d1598c6d8510ba2729c4255f1b4f70f93d357"
+    },
+    {
+      "doc_id": "MED-5189",
+      "filename": "d7557e5e97892e7d39f3.txt",
+      "text_sha256": "256c1e6b29ce1b5e53109ab1890dab1389599e3cda6a9148c326b7a95f9229b5",
+      "byte_length": 1367,
+      "title_sha256": "f556d2df746cffb4afa97e7529aebec60a84a2b87186e6192d4267593c20f00d"
+    },
+    {
+      "doc_id": "MED-5190",
+      "filename": "ce3017d3d6062507b97a.txt",
+      "text_sha256": "2e2938cb410e4169a14b12f5da8926f4499cbaf02ac6026768089f3c725f44fb",
+      "byte_length": 1763,
+      "title_sha256": "62138043e8591e2d793ce303a6bf3eea4f2ffb8ca639507009c9534c591f4d8b"
+    },
+    {
+      "doc_id": "MED-5191",
+      "filename": "a45fd4d4745c8a9347b6.txt",
+      "text_sha256": "029ea75418423b6d839f2c5be7112ac09e8cf97fd42f4d8da7aab9f11d8bbe5f",
+      "byte_length": 1131,
+      "title_sha256": "b6fef8d393f37bed80bb3c0ad92760938c7a8c034865342740ca7587fc6b1a49"
+    },
+    {
+      "doc_id": "MED-5192",
+      "filename": "636f9526ba2b256218fa.txt",
+      "text_sha256": "ed7538c9cbcb976b0dc51d7bfee46c1505151d1c9bcf24405af619e689b4dc67",
+      "byte_length": 1551,
+      "title_sha256": "58faa63ef0df3242e9a3fc9060223cdcc178a3eeb04c2ef126e8061d1f938207"
+    },
+    {
+      "doc_id": "MED-5193",
+      "filename": "9bd2d73cc05775d7000c.txt",
+      "text_sha256": "f5d1c9e8d937b9d90f7c1defbedd9315f4bbb55ebb7d4fe01a6841ca5daf4ad8",
+      "byte_length": 1475,
+      "title_sha256": "f9d39cf505f3b8af147f2847b0ee80cd2e90ae1ccf31c6df18689bda659d7689"
+    },
+    {
+      "doc_id": "MED-5194",
+      "filename": "b41d2c14439e14d09cce.txt",
+      "text_sha256": "2374ac471f18b15222b23cc933c6a2edf59824f79098110d6c4c591f18e1a438",
+      "byte_length": 1772,
+      "title_sha256": "97bb7513747f7741001354b36bcd776199a8578f6d999727cf1cae4f71a2060a"
+    },
+    {
+      "doc_id": "MED-5195",
+      "filename": "d7ab95014db1da503121.txt",
+      "text_sha256": "706953737b942d949e385b0040d517a25403d1dd991e23ee80b137fcb89db7f7",
+      "byte_length": 999,
+      "title_sha256": "dd750b1a8f550190873ea385c0b3ca8b052120e53754be2ee694e531dcdb4114"
+    },
+    {
+      "doc_id": "MED-5196",
+      "filename": "6aea2959781ac4ba456d.txt",
+      "text_sha256": "626a4574297abf4ede951849080ed886bf39a2e90e0e37be93b8897da8a5f5eb",
+      "byte_length": 1304,
+      "title_sha256": "c2af07b5a9ec8447f366d007d5def3f3eebc89a8e59e0cf35d38b36ec6789613"
+    },
+    {
+      "doc_id": "MED-5197",
+      "filename": "6d553ab6dcaca007364a.txt",
+      "text_sha256": "d0c87fb136ca1798473d31cf2c15a711a232c78c21a6e51950bfb543feba6aa5",
+      "byte_length": 1678,
+      "title_sha256": "6ffbf48718a3c5f2e6084f60d3780b0cc18680732c84b26225ee3ce4fad40ec4"
+    },
+    {
+      "doc_id": "MED-5237",
+      "filename": "8d20190052ee36043618.txt",
+      "text_sha256": "a87d0f75ab5bf0a3474ecf0673aaa91d66b97dc4cc29eb5786cddf49defa87b5",
+      "byte_length": 626,
+      "title_sha256": "0b30e3dbaddf2d5331451ff83aa9899661c9b76bb856326448c2193410b1ef2f"
+    },
+    {
+      "doc_id": "MED-5322",
+      "filename": "22361a16b346a99b611b.txt",
+      "text_sha256": "05c22c5b7e40b8ac2b1464fd2e0ae5c763f93de30ca6914e70cfde449d45da0d",
+      "byte_length": 1343,
+      "title_sha256": "08f53afc5ba9fe7eb673f15d0a094478ea04a238d3504680928aea921cd1c480"
+    },
+    {
+      "doc_id": "MED-5323",
+      "filename": "bbc4653f270ab0b57f89.txt",
+      "text_sha256": "1ed53f1bab35297d6074e8aa96e01e25c29eb0e5a68bb3aa0dde73a22954041f",
+      "byte_length": 1519,
+      "title_sha256": "44a0139f71e354762111c54b791650a192088a94ba7f5151e8914b799cd3cc9a"
+    },
+    {
+      "doc_id": "MED-5324",
+      "filename": "97b8447f3c37a9824027.txt",
+      "text_sha256": "cef33a320457ffaaa18744c1fc46e972668c43bdc6f0bcb6959a8217190d91ad",
+      "byte_length": 1688,
+      "title_sha256": "1e5febaf3960a1959fba7ec10666afb85288f6e8a6fa79972c35709ddbd4b2a9"
+    },
+    {
+      "doc_id": "MED-5325",
+      "filename": "477cfa39960b53ac7977.txt",
+      "text_sha256": "56eeb1551e00ad8b7b36ce71d57d2d685f69f10140096831cca939f820e17d18",
+      "byte_length": 1845,
+      "title_sha256": "2093c577edf6999339496801e9a54903df1c687f757908a5758b684d9ef7c6bf"
+    },
+    {
+      "doc_id": "MED-5326",
+      "filename": "46128eb094ff9e5cb5df.txt",
+      "text_sha256": "546296f9274b81c434a5e3c1e0e4139c5963b3ce3b3ff0b143d4c8cf14b591fc",
+      "byte_length": 1013,
+      "title_sha256": "d6b749b2749be9eb64e879df2df114386f31ef405c5928fa433adede189f096e"
+    },
+    {
+      "doc_id": "MED-5327",
+      "filename": "a24c9a931d3d18c66773.txt",
+      "text_sha256": "059c13aa74f9e4f9c7a3f79079292cda9879a0dcc9242964d346e232a13d108d",
+      "byte_length": 1637,
+      "title_sha256": "5cfd04d2d524e8b205ecdd198e6853d3870233bc7a8737524955db8c93569cd4"
+    },
+    {
+      "doc_id": "MED-5328",
+      "filename": "33fbb58cee1ef6d0cc37.txt",
+      "text_sha256": "f66f99f476108f85558789d5a9c2fc947e034e8b672431a82e607ad3483b4e79",
+      "byte_length": 1893,
+      "title_sha256": "1d3513f92f955137e142c5f0db807d6753053c965d1fb92f7680397d95c33893"
+    },
+    {
+      "doc_id": "MED-5329",
+      "filename": "583ef52437cc187e6122.txt",
+      "text_sha256": "27e0343d474af3560a79754688c0da70ed44bb85e925fc0291716304ccdc701d",
+      "byte_length": 1126,
+      "title_sha256": "575b4d4f74f604dbf465b616a1f2f93346739b94392f1b453922271e1587ca75"
+    },
+    {
+      "doc_id": "MED-5330",
+      "filename": "c6336dbd5594608b4cad.txt",
+      "text_sha256": "309cd0916ff45c1b52593135ec7ab3d08d9aac74091b6807b3649484fa61d329",
+      "byte_length": 1924,
+      "title_sha256": "df0f7ef684965cf5be7261513f0cc3568cbe50852a03165b0e84273a570bb10f"
+    },
+    {
+      "doc_id": "MED-5331",
+      "filename": "d4727e48ae77a799d57a.txt",
+      "text_sha256": "44b038ff6fb250a13fb764cfea40fa8c2b13dd8c765b2d141bc3fb521d32588f",
+      "byte_length": 2124,
+      "title_sha256": "54d2b95bf8e1cf6e30fc390a1ba8204e32153887ad7983fe83d405b65ee84cbe"
+    },
+    {
+      "doc_id": "MED-5332",
+      "filename": "0e3c37c1b813f1b94ac6.txt",
+      "text_sha256": "2e7dec6f3aedf3d266013667d0d9fe1097634a359d737971eef759472a6a6aa2",
+      "byte_length": 1527,
+      "title_sha256": "ff67736f8691fd640fa228cfd6cec69a7eeb1921d09dba278ca3303225e38902"
+    },
+    {
+      "doc_id": "MED-5333",
+      "filename": "52d00d9cb8a254fa65a2.txt",
+      "text_sha256": "74b011aa248a032867ff6da1692125b66e5beec3b7538cb1e7b68c26cbb2f603",
+      "byte_length": 1038,
+      "title_sha256": "9392e4e9eadd0517ca957ba328a4f515e5a4d60ac5ac0e571234f6c554a848f6"
+    },
+    {
+      "doc_id": "MED-5334",
+      "filename": "4117c34fab6156d6f1af.txt",
+      "text_sha256": "7eb9888c37c4ffd7c6ae92627a44f8237ce01d521ff5640b53af802c945ee1c4",
+      "byte_length": 1517,
+      "title_sha256": "8d72f73be2ef7f086750f2917b92c6043e78fff5ab1f03e852c8e1f9f71fcdb2"
+    },
+    {
+      "doc_id": "MED-5335",
+      "filename": "72c11a4ecf1d7f81787f.txt",
+      "text_sha256": "e64d144df403e01a92cb704a2820fef5f53ae8d8aec77f8ecd1bae687ec308f0",
+      "byte_length": 1637,
+      "title_sha256": "a425473f72c7e7bbc62667780e87dfb0cd44a5392ae968922a97864be2bb7f88"
+    },
+    {
+      "doc_id": "MED-5337",
+      "filename": "69c30c41956fc7c4f51d.txt",
+      "text_sha256": "c18ac560230f30a66490749a1e36ccb5ccfefb0485b1292f422ea598f29c6601",
+      "byte_length": 1728,
+      "title_sha256": "3436e76bd3e3b169b0574f57f3209000c1df155b0fb88966a5d0d4f3f093f3f6"
+    },
+    {
+      "doc_id": "MED-5338",
+      "filename": "aa85993985d5fe123372.txt",
+      "text_sha256": "d92d9ad7b85a832234f40d2f8f5160116338b5927f0f6ed18205a440d52096c3",
+      "byte_length": 1666,
+      "title_sha256": "1e5086755f93b9317603509407c8691639b1f1c66c56c9fafa9d2e773253d5e7"
+    },
+    {
+      "doc_id": "MED-5339",
+      "filename": "f2dd2bb01ccbbb6f217c.txt",
+      "text_sha256": "74bc15d40423e2f2c07e05b4d1a0257c4a8e4015cd969bd4495ce3d8303a584b",
+      "byte_length": 1293,
+      "title_sha256": "72c0d439094886dea453d8877147a93f913482658dde75b3d61e429790f46410"
+    },
+    {
+      "doc_id": "MED-5340",
+      "filename": "c0eef4f33e5ed7bff441.txt",
+      "text_sha256": "1b07f7cbda18bbd3ec8d46ea11b5b7033980152760a24f01612bb420d243f603",
+      "byte_length": 583,
+      "title_sha256": "e902e71d7cef7f32a4eed1f63ed4511c3fc4514a86375b9640549183db0f2930"
+    },
+    {
+      "doc_id": "MED-5341",
+      "filename": "f9d824050e0b544de751.txt",
+      "text_sha256": "3fb544a98a443d7e000386238707958fcbd0251310318b7b50b956f5f4bdc18a",
+      "byte_length": 1344,
+      "title_sha256": "92499eff9d03dfb2b93ff4858ae9253e11757a790f122eff80d4a61d80a6d442"
+    },
+    {
+      "doc_id": "MED-5342",
+      "filename": "63f3d6ad0bc5e23aa604.txt",
+      "text_sha256": "e3faceb18e5da576624a3bc8d4023dbc2e83602b889224ee361c758e5102da38",
+      "byte_length": 1874,
+      "title_sha256": "930f1391b1f08eac5923ed39fb23355a350709be002b879b8839eab17c41c996"
+    },
+    {
+      "doc_id": "MED-5363",
+      "filename": "9a3c2517dd0d91bf08dc.txt",
+      "text_sha256": "3737006861063e08b6249f5229dded99fc92fc06b43edef87755b1ddbee0cd02",
+      "byte_length": 1589,
+      "title_sha256": "bb4d4c76e43a8162f942ca0c31d8e0ee9398d039fe480931c9b34a32922ffc10"
+    },
+    {
+      "doc_id": "MED-959",
+      "filename": "c99a9782d65409980465.txt",
+      "text_sha256": "03482f441074aa048679067ece7505b56190fe0c8630851613b520c7183d663e",
+      "byte_length": 1752,
+      "title_sha256": "383e068e4ffa6534c55e6b8561d70635e1b8756e95f6aaed9ac83ac71b15ed2f"
+    }
+  ],
+  "judgment_policy": {
+    "positive_qrel": "relevant",
+    "zero_qrel": "not_relevant",
+    "missing_pair": "unjudged"
+  }
+}

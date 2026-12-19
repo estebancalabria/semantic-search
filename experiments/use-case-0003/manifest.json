@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "case_id": "use-case-0003",
+  "stage": "constructed",
+  "dataset": {
+    "name": "SciFact",
+    "original_url": "https://github.com/allenai/scifact",
+    "distribution": "BEIR",
+    "distribution_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip",
+    "distribution_md5": "5f7d1de60b170fc8027bb7898e2efca1",
+    "archive_sha256": "536e14446a0ba56ed1398ab1055f39fe852686ecad24a6306c80c490fa8e0165",
+    "split": "test",
+    "format": "BEIR corpus.jsonl, queries.jsonl and qrels/test.tsv"
+  },
+  "provenance": {
+    "citation": "Wadden et al. (2020), Fact or Fiction: Verifying Scientific Claims",
+    "domain": "scientific claim retrieval"
+  },
+  "license": {
+    "claims_and_annotations": "CC-BY-4.0",
+    "abstracts": "ODC-By-1.0",
+    "code": "Apache-2.0",
+    "status": "redistribution_with_attribution_allowed",
+    "redistribution_within_repository": "allowed_with_attribution"
+  },
+  "selection": {
+    "query_count": 10,
+    "query_seed": "semantic-search/plan-0011/use-case-0003/v1",
+    "distractor_count": 20,
+    "distractor_seed": "semantic-search/plan-0011/use-case-0003/v1|distractors",
+    "query_algorithm": "SHA-256(seed + \"|\" + original_query_id), ascending digest, then original_query_id",
+    "distractor_pool": "documents with no explicit judgment for any selected query",
+    "selection_based_on_results": false,
+    "include": "all documents with a positive qrel for selected queries plus 20 unjudged distractors",
+    "selected_ids_sha256": "dc2e7941c0bc17c75014e6c1416e6ad42343fd1e8059ff35948c84eecb65bf7e",
+    "selected_query_ids": [
+      "1185",
+      "295",
+      "834",
+      "1100",
+      "691",
+      "298",
+      "744",
+      "129",
+      "514",
+      "13"
+    ],
+    "selection_file": "selection.json",
+    "selection_file_sha256": "3fa6090f49ce8beb705cf051e828cdbdd0911d8464210eb9f1d519a000bf56f4"
+  },
+  "contracts": {
+    "query_fields": ["query_id", "text", "source_split", "source_record_id"],
+    "qrel_fields": ["query_id", "doc_id", "relevance", "original_relevance", "label", "source_relation"],
+    "document_text": "BEIR text field; title remains metadata unless the selected materializer explicitly records the original BEIR title+text composition",
+    "relevance": "any evidence-backed positive qrel is relevant; SUPPORT and CONTRADICT are preserved as labels without changing retrieval relevance"
+  },
+  "materialization": {
+    "status": "constructed-in-repository",
+    "corpus_redistribution": "allowed_with_attribution",
+    "temporary_storage": "required"
+  },
+  "construction": {
+    "selected_query_count": 10,
+    "selected_relevant_document_count": 10,
+    "selected_distractor_count": 20,
+    "unique_document_count": 30,
+    "qrel_count": 10,
+    "queries_sha256": "e6ab43a54986f0441e178a8a2c2d7df321550e26b65ce3ae2863dc645d900588",
+    "qrels_sha256": "06a9c7e59df2dc7444db3c33aeeb1212b4fd72d3647b5d599ba5180bacb2df56"
+  },
+  "pending": [
+    "Future rebuilds must retain CC-BY-4.0 and ODC-By-1.0 attribution."
+  ]
+}

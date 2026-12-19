@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "case_id": "use-case-0001",
+  "stage": "constructed-outside-repository",
+  "dataset": {
+    "name": "StratRAG",
+    "url": "https://huggingface.co/datasets/Aryanp088/StratRAG",
+    "revision": "9168476d302ec6e1d4368ce3f22b075b7fcbcc8c",
+    "split": "train",
+    "source_split_value": "train",
+    "source_file": "train.jsonl",
+    "source_sha256": "8b6f00531d2cc58ca47ae7d3d8d6b7bb8a0948a8822f224afbecd6f4a2dae60d",
+    "source_byte_length": 18486343,
+    "format": "JSONL with 15 documents in doc_pool per row",
+    "split_deviation": "Authorized during Stage 2 because the pinned validation split contained only 10 rows with exactly two gold_doc_indices."
+  },
+  "provenance": {
+    "base": "HotpotQA distractor",
+    "base_url": "https://hotpotqa.github.io/",
+    "base_seed": 42
+  },
+  "license": {
+    "stratrag_ui_reported": "CC-BY-4.0",
+    "pinned_revision_metadata": "Apache-2.0",
+    "hotpotqa": "CC-BY-SA-4.0",
+    "status": "compatibility_pending",
+    "redistribution_within_repository": "blocked_pending_resolution",
+    "required_action": "Confirm compatibility of the pinned StratRAG Apache-2.0 revision with the CC-BY-SA-4.0 source terms before redistributing derived documents."
+  },
+  "selection": {
+    "query_count": 20,
+    "seed": "semantic-search/plan-0011/use-case-0001/v1",
+    "algorithm": "SHA-256(seed + \"|\" + original_query_id), ascending digest, then original_query_id",
+    "universe": "all 2000 structurally eligible rows of the train split, as explicitly authorized for Stage 2",
+    "selection_based_on_results": false,
+    "candidate_count_per_query": 15,
+    "maximum_document_entries": 300,
+    "deduplication": "only identical original doc_id and identical UTF-8 text",
+    "selected_ids_sha256": "31dca5913ed06edaf73ce38189577c31cd4937025b9c279383d9c055591da6e5",
+    "selected_query_ids": [
+      "train_001436",
+      "train_001095",
+      "train_001136",
+      "train_001008",
+      "train_001842",
+      "train_000547",
+      "train_000744",
+      "train_000683",
+      "train_001559",
+      "train_000490",
+      "train_001393",
+      "train_000842",
+      "train_000985",
+      "train_000005",
+      "train_001876",
+      "train_001363",
+      "train_000552",
+      "train_000446",
+      "train_000126",
+      "train_001189"
+    ],
+    "selection_file": "selection.json",
+    "selection_file_sha256": "0c70aa2312a5d69ed9d24ae44c25ab600271eed04456598be99e2e4e88443640"
+  },
+  "contracts": {
+    "query_fields": ["query_id", "text", "source_split", "source_record_id"],
+    "qrel_fields": ["query_id", "doc_id", "relevance", "original_relevance", "label", "source_relation"],
+    "document_text": "doc_pool[].text, unchanged",
+    "relevance": "gold_doc_indices are relevant; all other pairs without an explicit qrel remain unjudged"
+  },
+  "modalities": [
+    {
+      "id": "controlled",
+      "candidate_scope": "the 15 original candidates for the current query",
+      "expected_relevant": 2
+    },
+    {
+      "id": "global",
+      "candidate_scope": "deduplicated union of all selected candidate documents",
+      "expected_relevant": 2,
+      "limitation": "A document relevant to another query may also be relevant but unjudged for the current query."
+    }
+  ],
+  "construction": {
+    "selected_query_count": 20,
+    "candidate_entries": 300,
+    "unique_document_count": 300,
+    "qrel_count": 40,
+    "queries_sha256": "2fd40cdfe20f3f21515c6b51c3fc0379e43198d3db720346a836a0b446f2957d",
+    "qrels_sha256": "2a23d7996f35b3d661459b115abf111c93f042000afb8ff63ca4fdff77270a45",
+    "controlled_metadata_sha256": "ab93570de754a342310920a9f1dfec7152cb94aaaa5a9321d686d2f55e0ece39",
+    "id_collisions_with_different_content": 0,
+    "materializer": "materialize.py"
+  },
+  "materialization": {
+    "status": "constructed-outside-repository",
+    "repository_contents": "selection metadata, identifiers, hashes and reconstruction procedure only",
+    "corpus_redistribution": "blocked_pending_license_compatibility",
+    "temporary_storage": "required",
+    "default_tested_location": "external temporary storage; not recorded as a repository path"
+  },
+  "pending": [
+    "Confirm compatibility of the pinned StratRAG Apache-2.0 revision with HotpotQA CC-BY-SA-4.0 before versioning query or document texts."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "case_id": "use-case-0001",
+  "embeddings": {
+    "model": "intfloat/multilingual-e5-small",
+    "dimension": 384,
+    "query_prefix": "query: ",
+    "passage_prefix": "passage: ",
+    "normalize": true
+  },
+  "chunking": {
+    "size": 1000,
+    "overlap": 150,
+    "unit": "characters"
+  },
+  "vector_store": {
+    "space": "cosine",
+    "distance_to_score": "clamp(1 - distance, 0, 1)",
+    "require_exact_chunk_recovery": true
+  },
+  "search": {
+    "min_score": 0.0,
+    "top_rule": "candidate_document_count",
+    "extensions": ["txt"],
+    "partial_results_allowed": false
+  },
+  "selection": {
+    "seed": "semantic-search/plan-0011/use-case-0001/v1",
+    "query_count": 20
+  },
+  "modalities": ["controlled", "global"],
+  "strategies": ["R0", "R1", "R2"],
+  "metrics": ["Precision@5", "Recall@5", "MRR@10", "nDCG@10"],
+  "tie_breaker": "document_id ascending",
+  "judgment_states": ["relevant", "not_relevant", "unjudged"],
+  "report_judgment_coverage": true,
+  "temporary_storage_required": true
+}

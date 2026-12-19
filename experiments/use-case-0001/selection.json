@@ -1,0 +1,4525 @@
+{
+  "schema_version": "1.0",
+  "case_id": "use-case-0001",
+  "stage": "constructed-outside-repository",
+  "revision": "9168476d302ec6e1d4368ce3f22b075b7fcbcc8c",
+  "source_file": "train.jsonl",
+  "source_sha256": "8b6f00531d2cc58ca47ae7d3d8d6b7bb8a0948a8822f224afbecd6f4a2dae60d",
+  "source_byte_length": 18486343,
+  "seed": "semantic-search/plan-0011/use-case-0001/v1",
+  "eligible_universe_query_count": 2000,
+  "selected_query_count": 20,
+  "candidate_entries": 300,
+  "unique_document_count": 300,
+  "qrel_count": 40,
+  "selected_query_ids": [
+    "train_001436",
+    "train_001095",
+    "train_001136",
+    "train_001008",
+    "train_001842",
+    "train_000547",
+    "train_000744",
+    "train_000683",
+    "train_001559",
+    "train_000490",
+    "train_001393",
+    "train_000842",
+    "train_000985",
+    "train_000005",
+    "train_001876",
+    "train_001363",
+    "train_000552",
+    "train_000446",
+    "train_000126",
+    "train_001189"
+  ],
+  "selected_ids_sha256": "31dca5913ed06edaf73ce38189577c31cd4937025b9c279383d9c055591da6e5",
+  "queries_sha256": "2fd40cdfe20f3f21515c6b51c3fc0379e43198d3db720346a836a0b446f2957d",
+  "qrels_sha256": "2a23d7996f35b3d661459b115abf111c93f042000afb8ff63ca4fdff77270a45",
+  "controlled_metadata_sha256": "ab93570de754a342310920a9f1dfec7152cb94aaaa5a9321d686d2f55e0ece39",
+  "controlled": [
+    {
+      "query_id": "train_001436",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00013910",
+        "doc_00013908",
+        "doc_00013904",
+        "doc_00013907",
+        "doc_00013901",
+        "doc_00084643",
+        "doc_00013902",
+        "doc_00013905",
+        "doc_00013909",
+        "doc_00013906",
+        "doc_00013903",
+        "doc_00049564",
+        "doc_00076172",
+        "doc_00075329",
+        "doc_00023437"
+      ],
+      "candidate_filenames": [
+        "doc-8dd2dcd824ec8e88c89d.txt",
+        "doc-679e39ec94f4c5decf46.txt",
+        "doc-fd073412c6cff0662ee7.txt",
+        "doc-7d1254ff6d901fefd7f3.txt",
+        "doc-23b5fed023f176814742.txt",
+        "doc-e9e7d04fb0c7fe32e7ca.txt",
+        "doc-4ab864ad02cad486f8d5.txt",
+        "doc-54197595cfa812435569.txt",
+        "doc-c2ca735a3ab37ce26e40.txt",
+        "doc-e85c5f07799400958b2c.txt",
+        "doc-d0f3438416e64d5ff8d6.txt",
+        "doc-151a9453474f6dce1e2a.txt",
+        "doc-2f96ea18e24216aa2430.txt",
+        "doc-f6945d952d0985078dd7.txt",
+        "doc-97d006f6e7645b81fcdf.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00013910",
+          "filename": "doc-8dd2dcd824ec8e88c89d.txt",
+          "text_sha256": "fd5e6173935875e3006fba41e06f02872f60aafa5c15f69c3a6819df23c99848"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00013908",
+          "filename": "doc-679e39ec94f4c5decf46.txt",
+          "text_sha256": "4c0daf4f797980eea8607d3a596140d7d89334a97ca40cdf902a55ecae7359c6"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00013904",
+          "filename": "doc-fd073412c6cff0662ee7.txt",
+          "text_sha256": "536928a2018379d169ce8a4ca4380e77ff05545f8b64ad602719d8bcab5132f1"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00013907",
+          "filename": "doc-7d1254ff6d901fefd7f3.txt",
+          "text_sha256": "873a2f3d7eb25b5601598232ce03f4fded69c332daf23e3be14aa9919b4a3d48"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00013901",
+          "filename": "doc-23b5fed023f176814742.txt",
+          "text_sha256": "97f92da837aab0b57f97b2e1da5334434506cb69a64fb58d39184b3bcd407948"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00084643",
+          "filename": "doc-e9e7d04fb0c7fe32e7ca.txt",
+          "text_sha256": "369c8453127f92cc9978bfe61a8b063a4d254fcb6a062d19c8b0de7b0463f379"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00013902",
+          "filename": "doc-4ab864ad02cad486f8d5.txt",
+          "text_sha256": "8cf3da34db272575a7b60b1c09cd380eaa339084521aa28f379c993d9e83d1c7"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00013905",
+          "filename": "doc-54197595cfa812435569.txt",
+          "text_sha256": "e453c8fa6369aa8fadd1285981958e3083b9c30931d508abb1292282a469599a"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00013909",
+          "filename": "doc-c2ca735a3ab37ce26e40.txt",
+          "text_sha256": "5918102dcdda2756928fbf2b596678cadba073158784175bf2a2aedf2ef3372b"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00013906",
+          "filename": "doc-e85c5f07799400958b2c.txt",
+          "text_sha256": "2b241c1f702f62ab1936b9a96a3d485606ef45babe5878d69f5f70bdba54e98e"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00013903",
+          "filename": "doc-d0f3438416e64d5ff8d6.txt",
+          "text_sha256": "201560d34e440124497ed7b5233f949cd4e41a24f08aca0754b0c5a898cfb194"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00049564",
+          "filename": "doc-151a9453474f6dce1e2a.txt",
+          "text_sha256": "9260bcaf6ad10941e56fe55d5441f93f6d26b2df90f77a295c6ecb5b7942ac54"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00076172",
+          "filename": "doc-2f96ea18e24216aa2430.txt",
+          "text_sha256": "7de9420b56d6c5f300ec25f3bf0100eb7e81f7706391ac8f5bbafc916aff056a"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00075329",
+          "filename": "doc-f6945d952d0985078dd7.txt",
+          "text_sha256": "911994485ead3c856f0312486890f9f39284b54ad6b2cdfa66aad27904bd53b2"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00023437",
+          "filename": "doc-97d006f6e7645b81fcdf.txt",
+          "text_sha256": "c71de046f30aea9389b48d4a44ba64e8e0f3f253e17146dfe415349706f61b33"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00013910",
+        "doc_00013908"
+      ]
+    },
+    {
+      "query_id": "train_001095",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00010682",
+        "doc_00010680",
+        "doc_00010676",
+        "doc_00010677",
+        "doc_00063279",
+        "doc_00001747",
+        "doc_00001741",
+        "doc_00013637",
+        "doc_00010675",
+        "doc_00010679",
+        "doc_00010678",
+        "doc_00075269",
+        "doc_00065392",
+        "doc_00013550",
+        "doc_00013144"
+      ],
+      "candidate_filenames": [
+        "doc-c1515350b8eec3dabc17.txt",
+        "doc-2a7498fa6298b1cd5510.txt",
+        "doc-b20e98ad684a87af8d19.txt",
+        "doc-be34704e74697071a1b1.txt",
+        "doc-832a83092017c03a5a07.txt",
+        "doc-acdb88fe9c6ea1eb738c.txt",
+        "doc-ba8606e4f8d5dcbe4644.txt",
+        "doc-77419ec84d733af65fe9.txt",
+        "doc-c27a4784672d9a922c19.txt",
+        "doc-26dd2b2786f2a9e2bff4.txt",
+        "doc-a5d3fe57a99d70c96f80.txt",
+        "doc-f80368a5070ef1e0f2c8.txt",
+        "doc-a40937fdd65966742495.txt",
+        "doc-93bc4935611bc8962422.txt",
+        "doc-229ab39a3f11accd3b40.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00010682",
+          "filename": "doc-c1515350b8eec3dabc17.txt",
+          "text_sha256": "063bf6a14cac3a2acd9f9ba221f93f0b945fb4927e9921fbbc45a531785a4b9c"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00010680",
+          "filename": "doc-2a7498fa6298b1cd5510.txt",
+          "text_sha256": "2ccb9c0a96e08f13ec22c9bbab77cff42a32dd992d7f9d4af17c6684c27c3260"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00010676",
+          "filename": "doc-b20e98ad684a87af8d19.txt",
+          "text_sha256": "7b43c58810f724813b425c7952c82e2c2edf080e0bf81d1e256c352bc9d7a96f"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00010677",
+          "filename": "doc-be34704e74697071a1b1.txt",
+          "text_sha256": "5168af4603a43b23d55d154c50ac6d2d6bba90cc9d1bb436777cef19a9976801"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00063279",
+          "filename": "doc-832a83092017c03a5a07.txt",
+          "text_sha256": "cd74f455fdd8caa8338d3560c9b5cc4bc42a53d125383044d19f7561a0cf5dfd"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00001747",
+          "filename": "doc-acdb88fe9c6ea1eb738c.txt",
+          "text_sha256": "0559c1e89ae338dd87f78fbc73039b9d93b7abc9c88b462731bfdc9e8aa965c8"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00001741",
+          "filename": "doc-ba8606e4f8d5dcbe4644.txt",
+          "text_sha256": "39ddc178bd17c0b8a767cd1ede93f070eaf7179c056f2ad4e0cb360fc4fbee10"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00013637",
+          "filename": "doc-77419ec84d733af65fe9.txt",
+          "text_sha256": "3afffb375d276778a0555fd54e899c17a61220a8f9e30c3a9693c3d8464f3af6"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00010675",
+          "filename": "doc-c27a4784672d9a922c19.txt",
+          "text_sha256": "b26d4dadd825a00f45b0fef0327b170c5179b54ad8cea3c517ada3c18ecd3bf1"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00010679",
+          "filename": "doc-26dd2b2786f2a9e2bff4.txt",
+          "text_sha256": "218d43a524855f82b7c775bde3133bf98e94aa7ec7946c13729e7653d38aa8e6"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00010678",
+          "filename": "doc-a5d3fe57a99d70c96f80.txt",
+          "text_sha256": "c628ba31da3ba515c2659e7b925a46e38c0c3c7de546735a7594d04eb75e2cdb"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00075269",
+          "filename": "doc-f80368a5070ef1e0f2c8.txt",
+          "text_sha256": "4a5ad99a12e39d233486d805a884db0089d420149e0a8699fa20e0b3d65dedca"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00065392",
+          "filename": "doc-a40937fdd65966742495.txt",
+          "text_sha256": "8f415a052e61a0bda588563326f80096724aec420bac8f2fee97877c1d39cc34"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00013550",
+          "filename": "doc-93bc4935611bc8962422.txt",
+          "text_sha256": "ce44e908b8f6ffecc0a3f5c8db4993513dec804cca459dcc34b35be18eeea9b1"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00013144",
+          "filename": "doc-229ab39a3f11accd3b40.txt",
+          "text_sha256": "e648be4546712b1d093b913365b021471207d0b746edbc878a414c6a0f5ad396"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00010682",
+        "doc_00010680"
+      ]
+    },
+    {
+      "query_id": "train_001136",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00011079",
+        "doc_00011078",
+        "doc_00037433",
+        "doc_00084201",
+        "doc_00056235",
+        "doc_00045962",
+        "doc_00081077",
+        "doc_00042985",
+        "doc_00001658",
+        "doc_00048218",
+        "doc_00085828",
+        "doc_00037222",
+        "doc_00066833",
+        "doc_00007087",
+        "doc_00086265"
+      ],
+      "candidate_filenames": [
+        "doc-a6b53a0d99b939ba1701.txt",
+        "doc-db0e23f5d8947d52adab.txt",
+        "doc-901833148197198a4907.txt",
+        "doc-bda0e8e9fdb7ef56b7ea.txt",
+        "doc-65b06283856b26ad9e95.txt",
+        "doc-35a981ef91097a81bee5.txt",
+        "doc-d0da9a3dea71d8f86c2f.txt",
+        "doc-ac1af599e6c71895b0f6.txt",
+        "doc-b039c8e7bc74a36bf91f.txt",
+        "doc-8eb3fea6556e4df849db.txt",
+        "doc-d02a3174c32476d38e41.txt",
+        "doc-7eecfa29039c43397fda.txt",
+        "doc-2f08671739e25b4d1b23.txt",
+        "doc-218f337b4046e07112b4.txt",
+        "doc-9a5818c992ba4347bf12.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00011079",
+          "filename": "doc-a6b53a0d99b939ba1701.txt",
+          "text_sha256": "8f390719cf151f1eddca0603700456a55bca1e7ed2ac6fe8887d0729f7e38894"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00011078",
+          "filename": "doc-db0e23f5d8947d52adab.txt",
+          "text_sha256": "7c7db1929b46f67baea0ad569bfd4087500d2b16ca4dc0a9f134d6046453157c"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00037433",
+          "filename": "doc-901833148197198a4907.txt",
+          "text_sha256": "8406a4ee40081291c7b69ac0a15574ad8cc1c99385310c3efb7df482e4f36559"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00084201",
+          "filename": "doc-bda0e8e9fdb7ef56b7ea.txt",
+          "text_sha256": "32ce583a46410b6b823e51ee9a1bd61f8abc0611cc4850fb5da3eeff0a000473"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00056235",
+          "filename": "doc-65b06283856b26ad9e95.txt",
+          "text_sha256": "236910f911b5f6085eb3f4e708c9b66ad8e63d7c64afff4ca8e94764e9a8f700"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00045962",
+          "filename": "doc-35a981ef91097a81bee5.txt",
+          "text_sha256": "eb25e82c5fb453dd447e1c6e8d24a42fa9e568d746ea55c783583a37292acbce"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00081077",
+          "filename": "doc-d0da9a3dea71d8f86c2f.txt",
+          "text_sha256": "68e3603ee5216e8fb04df65da5a6c809553b906e1d48b9a0900f43433b406dc4"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00042985",
+          "filename": "doc-ac1af599e6c71895b0f6.txt",
+          "text_sha256": "43fbf54b870bc54abe5313e3fd1e23a9dcada5678ef3726d9f33e479b0b3423f"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00001658",
+          "filename": "doc-b039c8e7bc74a36bf91f.txt",
+          "text_sha256": "6f2adee4542076db62b8629055dff5ad9ce4677f1110bc216e7dfed60c39f8a9"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00048218",
+          "filename": "doc-8eb3fea6556e4df849db.txt",
+          "text_sha256": "1ca5daf159144d2628846088d02fa8b30ec675b5c06c0fbed93c415b30034c96"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00085828",
+          "filename": "doc-d02a3174c32476d38e41.txt",
+          "text_sha256": "65e9a04404dcae0580d2ac639d9a68197a9de5a877359654cd5230d1a5888c2d"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00037222",
+          "filename": "doc-7eecfa29039c43397fda.txt",
+          "text_sha256": "b209cbdecbd57ca0d7085270b519f01a7273f3d8501823f96c8c6a958eb8b748"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00066833",
+          "filename": "doc-2f08671739e25b4d1b23.txt",
+          "text_sha256": "3a05534d0b36d2c083df0f83ae507a3be873c1d0341665c68754b25140e83deb"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00007087",
+          "filename": "doc-218f337b4046e07112b4.txt",
+          "text_sha256": "344e29a348a5027af57c1619cdad2f6955ff4bb8c29d29a002807a276fcad8a4"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00086265",
+          "filename": "doc-9a5818c992ba4347bf12.txt",
+          "text_sha256": "9df2b6e501711f4b361aa590f42302cf0e1a01a2ab13b6c0d11f9310f4962008"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00011079",
+        "doc_00011078"
+      ]
+    },
+    {
+      "query_id": "train_001008",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00009847",
+        "doc_00009838",
+        "doc_00033601",
+        "doc_00009839",
+        "doc_00037526",
+        "doc_00049538",
+        "doc_00050801",
+        "doc_00048424",
+        "doc_00045219",
+        "doc_00066344",
+        "doc_00043436",
+        "doc_00000081",
+        "doc_00034580",
+        "doc_00009843",
+        "doc_00043807"
+      ],
+      "candidate_filenames": [
+        "doc-e66524d0ecc9a720dc0c.txt",
+        "doc-7e51b7062e3e9ebbb8b7.txt",
+        "doc-e550344c780f51752e63.txt",
+        "doc-df4a3d1fb4883978422b.txt",
+        "doc-99d527a578bfd9963b0a.txt",
+        "doc-3a9c79a5bb28ecc93854.txt",
+        "doc-c4fb439d27ff92385c3d.txt",
+        "doc-c244cbcde040ded97eff.txt",
+        "doc-b2ef2f9919174aadd8dd.txt",
+        "doc-1e8072acb2d19c0ccbb3.txt",
+        "doc-33ff73a360438dc12198.txt",
+        "doc-a6f33bd4f52477cebb82.txt",
+        "doc-1f0a01fd682754cce064.txt",
+        "doc-adff8147e5e17885cf9f.txt",
+        "doc-cab2c26c3be6abbb798e.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00009847",
+          "filename": "doc-e66524d0ecc9a720dc0c.txt",
+          "text_sha256": "db909bf1549cb5af7f1dcbf2dc2b699cba659109ed15378639c6386840f5f5ee"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00009838",
+          "filename": "doc-7e51b7062e3e9ebbb8b7.txt",
+          "text_sha256": "e8e69e318d3887ca2cec0070a28639c03ea4708470904c523ee7687dc6f4a004"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00033601",
+          "filename": "doc-e550344c780f51752e63.txt",
+          "text_sha256": "1169ca9b0c760f5f1a2cf2e8f2f8b83ce2750bbd74251156d64c85c4bd917296"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00009839",
+          "filename": "doc-df4a3d1fb4883978422b.txt",
+          "text_sha256": "4a9b30a1c82cdcc490de63bb7d7ab127980ec5bde13d524c7560617c64f93fd8"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00037526",
+          "filename": "doc-99d527a578bfd9963b0a.txt",
+          "text_sha256": "6b4dc54d3184b61359df5dd01f80e9e1d25de45e3aa30c4e550c3f4bee1c0016"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00049538",
+          "filename": "doc-3a9c79a5bb28ecc93854.txt",
+          "text_sha256": "11f03a75619e8858190b4086b02b237d2705ccbdd5c86b7e79f345b5b5aecedb"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00050801",
+          "filename": "doc-c4fb439d27ff92385c3d.txt",
+          "text_sha256": "d860fd234c3e8ec7411e9bc87196860625ed35474213cc36fb887f77220102ee"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00048424",
+          "filename": "doc-c244cbcde040ded97eff.txt",
+          "text_sha256": "2ff3f2be86226395fb14cb1306c40178dc8995e99e784f34bbbd7a741a8d70a9"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00045219",
+          "filename": "doc-b2ef2f9919174aadd8dd.txt",
+          "text_sha256": "4fc0bec30b57c44bb41d2d0d11a06a48b531da6bf1f7959f29c524e1f7e535f2"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00066344",
+          "filename": "doc-1e8072acb2d19c0ccbb3.txt",
+          "text_sha256": "9c789833384906774a7de3f295d7cc94ba9ba7fee41edecb3ad2041267bb0bd6"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00043436",
+          "filename": "doc-33ff73a360438dc12198.txt",
+          "text_sha256": "72f1a40be88e6b9b74d3239f441b2ad29b37abd156e31de79ce481ad690688cc"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00000081",
+          "filename": "doc-a6f33bd4f52477cebb82.txt",
+          "text_sha256": "43b0ce66ef70bdbe710ae60d8fc786aae7b4b8dd0d9ed86ca096b62eca23d5a1"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00034580",
+          "filename": "doc-1f0a01fd682754cce064.txt",
+          "text_sha256": "4d49e11401e951c9ab1d4792c3550b7bf3ec9a241c49348a9d89e5e54c470830"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00009843",
+          "filename": "doc-adff8147e5e17885cf9f.txt",
+          "text_sha256": "08b5a25008c3a0e0b64ff1a7c844fc312dc6a881eed7f0d4878bc4a151c172ff"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00043807",
+          "filename": "doc-cab2c26c3be6abbb798e.txt",
+          "text_sha256": "4200eaccc891660509de84270467cf51f87e19db71670b778ce071356b8d39ae"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00009847",
+        "doc_00009838"
+      ]
+    },
+    {
+      "query_id": "train_001842",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00017738",
+        "doc_00017739",
+        "doc_00017745",
+        "doc_00017744",
+        "doc_00017742",
+        "doc_00055873",
+        "doc_00007833",
+        "doc_00075098",
+        "doc_00028370",
+        "doc_00071549",
+        "doc_00041574",
+        "doc_00032120",
+        "doc_00054661",
+        "doc_00020763",
+        "doc_00041882"
+      ],
+      "candidate_filenames": [
+        "doc-830b637f8c64c4fc2d55.txt",
+        "doc-528fcda3c1d33abd4ad9.txt",
+        "doc-3135e8748c3ddf4e17bd.txt",
+        "doc-d3b228db25f6b859abc2.txt",
+        "doc-258894676572906dc04e.txt",
+        "doc-2aa527e9d4dd1d96f088.txt",
+        "doc-1583e0943177dc6b5426.txt",
+        "doc-fca6b642a1c70899d444.txt",
+        "doc-6a742f89940c7290ae48.txt",
+        "doc-1c9021e75036993f3714.txt",
+        "doc-f25825579c231bb0e432.txt",
+        "doc-ca00ae6f4a69371c814a.txt",
+        "doc-1b4be776546d69236fa3.txt",
+        "doc-a3be843370c68a9912ba.txt",
+        "doc-b2be52e1cef08bd04314.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00017738",
+          "filename": "doc-830b637f8c64c4fc2d55.txt",
+          "text_sha256": "2bd0484a5582f8441a8ea2bf148266ea8dbfd0544865fddb3db447688819d89d"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00017739",
+          "filename": "doc-528fcda3c1d33abd4ad9.txt",
+          "text_sha256": "79f79008113b3b01d895a6516310d12d74385efc0979a9fe2b18a0bbe2abda7e"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00017745",
+          "filename": "doc-3135e8748c3ddf4e17bd.txt",
+          "text_sha256": "3eedcd2b050f2e2b4c1a196be14d7b8155613ffb6e2757ad86b505e33ece2641"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00017744",
+          "filename": "doc-d3b228db25f6b859abc2.txt",
+          "text_sha256": "adce9d1dcb6e6fe490ad91336d7dd66ec32dc6f5f6184dfcfe5f57f4a8335b99"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00017742",
+          "filename": "doc-258894676572906dc04e.txt",
+          "text_sha256": "8dd0137d4124479bc56ded09fe1ac51b4b4b08b61211624f6e9a367aa9af005c"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00055873",
+          "filename": "doc-2aa527e9d4dd1d96f088.txt",
+          "text_sha256": "d0848971d88039ab8954b0c7e8fe103ed8a7eed3a96c43e3ba24b09c45639b8e"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00007833",
+          "filename": "doc-1583e0943177dc6b5426.txt",
+          "text_sha256": "add9da79cd43ad68636ca75a176b44135594c244879f104ea20db5f23724209f"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00075098",
+          "filename": "doc-fca6b642a1c70899d444.txt",
+          "text_sha256": "76089bbbf8ba06d5e9a97a11a49d59aba5af75d7355340c9e40b5056ca0f4642"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00028370",
+          "filename": "doc-6a742f89940c7290ae48.txt",
+          "text_sha256": "91c21e176d1c228c44484bcf19667c3b719dc6993eb114810564be0658ba2ea5"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00071549",
+          "filename": "doc-1c9021e75036993f3714.txt",
+          "text_sha256": "52a0ec431d3bb28fb44e18d850e46d957602357b516dc8e1120ededf0635f471"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00041574",
+          "filename": "doc-f25825579c231bb0e432.txt",
+          "text_sha256": "1caf8a6cf3e8a44dfe0a704b9b1d13c271849e8b90bad0cab71c4fe688e95e22"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00032120",
+          "filename": "doc-ca00ae6f4a69371c814a.txt",
+          "text_sha256": "9a787c4979d7544b1037a0a59fa20a4a33ebeec890eca485092482362bf4d160"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00054661",
+          "filename": "doc-1b4be776546d69236fa3.txt",
+          "text_sha256": "1ee5312b9c57a1c7b3c3f49a669387c285f72b28ca9bdb071dc23ce36f3dd7cd"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00020763",
+          "filename": "doc-a3be843370c68a9912ba.txt",
+          "text_sha256": "4026615ee0a43290b650c93c2e4fbed36b729d4e04fc7a4cb3aa431e1403eeb8"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00041882",
+          "filename": "doc-b2be52e1cef08bd04314.txt",
+          "text_sha256": "504dfd0ac6c8c0872a303a34ae7a0325e0c15bfb895e6a1579ec58875588b09c"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00017738",
+        "doc_00017739"
+      ]
+    },
+    {
+      "query_id": "train_000547",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00005373",
+        "doc_00005381",
+        "doc_00005376",
+        "doc_00014823",
+        "doc_00024774",
+        "doc_00024775",
+        "doc_00024777",
+        "doc_00072679",
+        "doc_00035229",
+        "doc_00005374",
+        "doc_00047479",
+        "doc_00049346",
+        "doc_00005377",
+        "doc_00057188",
+        "doc_00033399"
+      ],
+      "candidate_filenames": [
+        "doc-6c0323554cc45533776f.txt",
+        "doc-c4ea1982a230896b587b.txt",
+        "doc-f770e237266d03dc0733.txt",
+        "doc-3d62fc0c945990632dc0.txt",
+        "doc-68ff1e786ba5ae19a38e.txt",
+        "doc-80721f1f7434bfa2f2cc.txt",
+        "doc-45f2f9261ab2d6d96358.txt",
+        "doc-3e0befca480ed00a9512.txt",
+        "doc-a1672977c15fa23390b0.txt",
+        "doc-97c1b3305025b3b2a7ee.txt",
+        "doc-beb29a8e635938f7d197.txt",
+        "doc-d8164599f26ee54ae447.txt",
+        "doc-f7b128dc649ec02f5b76.txt",
+        "doc-6f1898a316c847002fb8.txt",
+        "doc-28ecbba796694f51e352.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00005373",
+          "filename": "doc-6c0323554cc45533776f.txt",
+          "text_sha256": "73d911746ffec844d66af37500031d1a7344a92e88580f691d360a6e02c54ec9"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00005381",
+          "filename": "doc-c4ea1982a230896b587b.txt",
+          "text_sha256": "6045055ed77fe7bc0a58f04c50501f83bef3eee0c3bd123c538a617be3087ae8"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00005376",
+          "filename": "doc-f770e237266d03dc0733.txt",
+          "text_sha256": "675500f1639f3b802731e3803038908d0ca00392c6fab1a2a947e4fbb3f03944"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00014823",
+          "filename": "doc-3d62fc0c945990632dc0.txt",
+          "text_sha256": "73ba44ffb615e63f21b6374d2b090c177530634cc0aaa36dc489e97054eedc65"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00024774",
+          "filename": "doc-68ff1e786ba5ae19a38e.txt",
+          "text_sha256": "4d903e8edb19f76adacaa6dc85de4e6f158b234b2dc145492e4306aca311729d"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00024775",
+          "filename": "doc-80721f1f7434bfa2f2cc.txt",
+          "text_sha256": "998c6ec4b700608fcfa40739b2de3e35e8f2b5d83cb0930b516c5d9a70359b34"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00024777",
+          "filename": "doc-45f2f9261ab2d6d96358.txt",
+          "text_sha256": "0a4ed18cb3a5267c4cb98efc950d3a49964434747219cf29bbe5bd71b7bb6d19"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00072679",
+          "filename": "doc-3e0befca480ed00a9512.txt",
+          "text_sha256": "6d42dbd4cb00fcba27d7669a6fd82104e8ac0951b59ce9485a66c2d25c7e44e9"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00035229",
+          "filename": "doc-a1672977c15fa23390b0.txt",
+          "text_sha256": "9b55e1868f54eacd3e88ed8beb7b488fe849fea3eb44452e396580e9b89f6d01"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00005374",
+          "filename": "doc-97c1b3305025b3b2a7ee.txt",
+          "text_sha256": "93197528c9c5577ef175eeb104e635d92ba135d5b029a27432cd044d875a1884"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00047479",
+          "filename": "doc-beb29a8e635938f7d197.txt",
+          "text_sha256": "1c49263c2a391de9542c8f750b439299db8fdc3bb7f4f89d44814f80b9450dd0"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00049346",
+          "filename": "doc-d8164599f26ee54ae447.txt",
+          "text_sha256": "8c541749c18113239ff358c44899d98500a5ed8830dc64865f4f6cb973583f7f"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00005377",
+          "filename": "doc-f7b128dc649ec02f5b76.txt",
+          "text_sha256": "5e41353e8c30d3f811c7084e3f459993bdcab6a79358b482595881d5f7f205c4"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00057188",
+          "filename": "doc-6f1898a316c847002fb8.txt",
+          "text_sha256": "bdbb779b7d4e1f59a3efcaa73bbee6345ad653f026e7d7e7b37b6d61ebb61c76"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00033399",
+          "filename": "doc-28ecbba796694f51e352.txt",
+          "text_sha256": "fc6bc98b4bba1e1e37fd088b296d979a5b0d696507c3ca651950af0df54b3986"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00005373",
+        "doc_00005381"
+      ]
+    },
+    {
+      "query_id": "train_000744",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00007280",
+        "doc_00007276",
+        "doc_00007284",
+        "doc_00007283",
+        "doc_00007281",
+        "doc_00007282",
+        "doc_00038441",
+        "doc_00007285",
+        "doc_00007278",
+        "doc_00007277",
+        "doc_00085329",
+        "doc_00057646",
+        "doc_00038348",
+        "doc_00054732",
+        "doc_00044420"
+      ],
+      "candidate_filenames": [
+        "doc-a7735f5c48439b88031d.txt",
+        "doc-40b44f5e7878ba3c887b.txt",
+        "doc-736278629ea544575036.txt",
+        "doc-7ec1310d90f78bd7228d.txt",
+        "doc-2740a8851e7ea8127d32.txt",
+        "doc-da2e5acf42772f313446.txt",
+        "doc-a3812325a3698a568886.txt",
+        "doc-1e1d77f6228b3ac3946c.txt",
+        "doc-1500df794b13143dd3a0.txt",
+        "doc-880425881f0c368b5098.txt",
+        "doc-ffe7bc22d61028a78f19.txt",
+        "doc-617361e591d12eb23bf5.txt",
+        "doc-5582fc90dcff8e007818.txt",
+        "doc-ed8a04034942a40fca6e.txt",
+        "doc-f82ad4225bdcc23a0936.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00007280",
+          "filename": "doc-a7735f5c48439b88031d.txt",
+          "text_sha256": "b06c92c1ad34e5cea165cc3e4529b769dfdf2d15c36139fb53ad5a399082d0de"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00007276",
+          "filename": "doc-40b44f5e7878ba3c887b.txt",
+          "text_sha256": "46e8e7e2ef105b40de7e07bcda361ed814c314bfaaed908296432df64978a246"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00007284",
+          "filename": "doc-736278629ea544575036.txt",
+          "text_sha256": "79343e32322cd0511f1e1850574629b3ff1fcdde45fb5546a450a40ae4a64de0"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00007283",
+          "filename": "doc-7ec1310d90f78bd7228d.txt",
+          "text_sha256": "3505adc8038f20c35c025977617b359f7cddf6446708ab9848519ecc484e3cfe"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00007281",
+          "filename": "doc-2740a8851e7ea8127d32.txt",
+          "text_sha256": "2d54fb4558e395c09273fc2c5761e403af72d441b908e3862138079b778f36fd"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00007282",
+          "filename": "doc-da2e5acf42772f313446.txt",
+          "text_sha256": "dce24af6979bec5ae333ea2f62cb1579196358c79d59373b3cfa848dbafd12bd"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00038441",
+          "filename": "doc-a3812325a3698a568886.txt",
+          "text_sha256": "f64bf15c40788742c69c43f203cbf326f61167241522c301ee1e7629eb442a30"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00007285",
+          "filename": "doc-1e1d77f6228b3ac3946c.txt",
+          "text_sha256": "8a2bd3d8ef2607d13855ce52fe196f61e7c2a02004a023d1ff32414946a2053c"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00007278",
+          "filename": "doc-1500df794b13143dd3a0.txt",
+          "text_sha256": "c0e0b4a9e790b3b4f4be9d3c02aa4b58c9b9041228a2af26d8803c56ac72d929"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00007277",
+          "filename": "doc-880425881f0c368b5098.txt",
+          "text_sha256": "8641bf8e12961ac56aab565e5f24d0372d9e2393bad19d84ed7c60a9830a2e0d"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00085329",
+          "filename": "doc-ffe7bc22d61028a78f19.txt",
+          "text_sha256": "c9b67cdb94d40af313aa42d9598cd748b6308c5420654eeef8b3a46ce8fb6b8d"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00057646",
+          "filename": "doc-617361e591d12eb23bf5.txt",
+          "text_sha256": "1490b282f14414bc40c99149a7dccf6c313744c2a775ae5a967b5a0eb9d4982b"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00038348",
+          "filename": "doc-5582fc90dcff8e007818.txt",
+          "text_sha256": "874d1eecea73be73934952f966716ea8826688785fb609375df2318080fdaef4"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00054732",
+          "filename": "doc-ed8a04034942a40fca6e.txt",
+          "text_sha256": "a9bb88bbd84fe81c7c1f05cf45c465608a37dc2f9098d0753768cc834143b9bb"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00044420",
+          "filename": "doc-f82ad4225bdcc23a0936.txt",
+          "text_sha256": "07ae646af8355a2cacbe21418938e85529e64bbac87346fb5dcd7aee9a14007b"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00007280",
+        "doc_00007276"
+      ]
+    },
+    {
+      "query_id": "train_000683",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00006688",
+        "doc_00006690",
+        "doc_00006693",
+        "doc_00072487",
+        "doc_00086639",
+        "doc_00030970",
+        "doc_00006686",
+        "doc_00006685",
+        "doc_00066744",
+        "doc_00006692",
+        "doc_00033109",
+        "doc_00066064",
+        "doc_00056897",
+        "doc_00011986",
+        "doc_00082526"
+      ],
+      "candidate_filenames": [
+        "doc-3e482befd04fbe957469.txt",
+        "doc-d883447958b01be5c332.txt",
+        "doc-0fb24d7ef9ecc6ba257f.txt",
+        "doc-8eb912bc6e82c5508563.txt",
+        "doc-271afedddb2cb06cd9a1.txt",
+        "doc-57c3b7dfc4c242e10a7c.txt",
+        "doc-b5f9e7fcc238de6f157d.txt",
+        "doc-81cfc8d77cd9813fc656.txt",
+        "doc-be62adb66d6db67d80e1.txt",
+        "doc-f2b7565a7a2d6de85ccc.txt",
+        "doc-23494742a3ca00ebad28.txt",
+        "doc-aeddcb3d314ee42aca52.txt",
+        "doc-ae66c0c9cea55d1be0b0.txt",
+        "doc-cb6d1978421ce3942fe9.txt",
+        "doc-f6d4b7bef09ff26a78e7.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00006688",
+          "filename": "doc-3e482befd04fbe957469.txt",
+          "text_sha256": "d2be80d3dd1e41ea77c3a778df8167d113612a76a5755e96a684c1535fca2c5b"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00006690",
+          "filename": "doc-d883447958b01be5c332.txt",
+          "text_sha256": "c9b7a9a3477481f9a6c3b6518080b52ed2f40c0be55e4219b6d5786af955e83a"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00006693",
+          "filename": "doc-0fb24d7ef9ecc6ba257f.txt",
+          "text_sha256": "094f438c2964ff224ca030e4850ef90128eb1c66608362a4984115ae509b4d2d"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00072487",
+          "filename": "doc-8eb912bc6e82c5508563.txt",
+          "text_sha256": "e6c40ff867df15ff745e952bd6d59175077b2d84fb8fa95de00198deff7d98de"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00086639",
+          "filename": "doc-271afedddb2cb06cd9a1.txt",
+          "text_sha256": "bc3294f337b52e1759d0cc7127d9f8a76e2c30404247323f0d938acfa25e82b7"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00030970",
+          "filename": "doc-57c3b7dfc4c242e10a7c.txt",
+          "text_sha256": "7ff68600611f6f76458f699c87a491c9c488afcc59aee23cf1ad8248898659ac"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00006686",
+          "filename": "doc-b5f9e7fcc238de6f157d.txt",
+          "text_sha256": "1485fc33f42404df96a01be1078712faa5dd7815c5c5a3b630d824cb04b17cdb"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00006685",
+          "filename": "doc-81cfc8d77cd9813fc656.txt",
+          "text_sha256": "91ea6c1dfe7d8b4167e0284669222e8e760fbaf89f7101374d202a5a4ecc2c03"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00066744",
+          "filename": "doc-be62adb66d6db67d80e1.txt",
+          "text_sha256": "9e75a5d07bb3f4e7c4ea57937d48eb2e4d7c1005f6b04bc90df4f7249994fb56"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00006692",
+          "filename": "doc-f2b7565a7a2d6de85ccc.txt",
+          "text_sha256": "7dc5ab7c061c7520567c812304967f3b773a6dd61938a5747c817450a4353c4f"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00033109",
+          "filename": "doc-23494742a3ca00ebad28.txt",
+          "text_sha256": "1446b4709ca71f9a310162ae91cd4aa7845467323c0ea51a42d159ca22882f96"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00066064",
+          "filename": "doc-aeddcb3d314ee42aca52.txt",
+          "text_sha256": "f8b9a8b60c06d6bd36ac49cbdb71ddc4a9fcf5f708218594bd2e03e982dee313"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00056897",
+          "filename": "doc-ae66c0c9cea55d1be0b0.txt",
+          "text_sha256": "b9de91d483f0a65ab783a9b266b5b5a38ff1d93418251283ba0738ce93e8f0b8"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00011986",
+          "filename": "doc-cb6d1978421ce3942fe9.txt",
+          "text_sha256": "c64a98c5742890049c522670c94483a8e32303977502863b684da408d47cf9ee"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00082526",
+          "filename": "doc-f6d4b7bef09ff26a78e7.txt",
+          "text_sha256": "240714789241611ed9bf92c324e60586f3070b1cb10a26f4d35a37bb192f2f10"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00006688",
+        "doc_00006690"
+      ]
+    },
+    {
+      "query_id": "train_001559",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00015097",
+        "doc_00015099",
+        "doc_00069763",
+        "doc_00043697",
+        "doc_00015100",
+        "doc_00055075",
+        "doc_00036431",
+        "doc_00061562",
+        "doc_00051516",
+        "doc_00075840",
+        "doc_00010942",
+        "doc_00015094",
+        "doc_00085227",
+        "doc_00015101",
+        "doc_00027746"
+      ],
+      "candidate_filenames": [
+        "doc-e86252b4fe79f265f8d4.txt",
+        "doc-bf100d3cf9a6e81a638c.txt",
+        "doc-1d2bd6973522ec7fff2d.txt",
+        "doc-38f1e14510300b5cc400.txt",
+        "doc-b8c652696f4fd45e6eaf.txt",
+        "doc-cd747830428c8f8c4b65.txt",
+        "doc-e3f5b85d94f2a6653dc1.txt",
+        "doc-3b521a2c91fe83572c04.txt",
+        "doc-b60ff253acb930015112.txt",
+        "doc-d804ac9c7f09bde3a871.txt",
+        "doc-447bb2f0359e81eb76f5.txt",
+        "doc-220c15841277f452cc72.txt",
+        "doc-e31ea51f811965c70245.txt",
+        "doc-25c8376af0269baa2830.txt",
+        "doc-b3da0f69717ff56aa9f9.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00015097",
+          "filename": "doc-e86252b4fe79f265f8d4.txt",
+          "text_sha256": "b78b9516e5fa5614eaad96d0c5ed5385a5c5dead5767f0ceffb21d19036996b9"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00015099",
+          "filename": "doc-bf100d3cf9a6e81a638c.txt",
+          "text_sha256": "cccfeee0347a99eedbee3198c5d3a396693f3858d371a81e1896da8fa589e963"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00069763",
+          "filename": "doc-1d2bd6973522ec7fff2d.txt",
+          "text_sha256": "fa2bcbe8fe52b77c5164ee8aab61a82974f6f75bf8425e956e46d0ac5edfa6c7"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00043697",
+          "filename": "doc-38f1e14510300b5cc400.txt",
+          "text_sha256": "83ff1ede54ad5f74d5f6d79211ed2d4ec9b363edbd0c81a29fc2d92f269a1df4"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00015100",
+          "filename": "doc-b8c652696f4fd45e6eaf.txt",
+          "text_sha256": "00c9d8ef152cd0ee5d85f6bfed252db3ad08c1005f30be58fd500b22981548a8"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00055075",
+          "filename": "doc-cd747830428c8f8c4b65.txt",
+          "text_sha256": "c400312a598b89a38a70fa3ed7731183ddcc0f88d9f9a4e1667001b645a23678"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00036431",
+          "filename": "doc-e3f5b85d94f2a6653dc1.txt",
+          "text_sha256": "ade4e05b9b52e7233efb67740130bbf5b1f45ee2d7e30df03300a613ca983057"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00061562",
+          "filename": "doc-3b521a2c91fe83572c04.txt",
+          "text_sha256": "a2795a16c40a00fab7156466803ee37e22f224a6db7ba6c4103f028f98dcf07b"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00051516",
+          "filename": "doc-b60ff253acb930015112.txt",
+          "text_sha256": "b22aab2334da1f3436022408ff53b9e4aa12b4ef4aef7bbcb4d10885ca9f9cd4"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00075840",
+          "filename": "doc-d804ac9c7f09bde3a871.txt",
+          "text_sha256": "da11ab0509b8a0b927464e82d21039f09c73b550d0948270b6d45b12a324fad6"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00010942",
+          "filename": "doc-447bb2f0359e81eb76f5.txt",
+          "text_sha256": "7b668ae9e40b784a23dc8c5a939d341534c00ff35d1d21c598f4a6951d8077fa"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00015094",
+          "filename": "doc-220c15841277f452cc72.txt",
+          "text_sha256": "2cee7e9173e98f03490bb8a10c93cecf290ba709988a8707145183ebd09957ee"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00085227",
+          "filename": "doc-e31ea51f811965c70245.txt",
+          "text_sha256": "6089cd64135209c35833eb9c84dd7e3622250a3911190a02eab1b33db1b45733"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00015101",
+          "filename": "doc-25c8376af0269baa2830.txt",
+          "text_sha256": "991e67a960816daae38315405cb5103d8ccc5169fecd79d409198f20cf35dbf7"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00027746",
+          "filename": "doc-b3da0f69717ff56aa9f9.txt",
+          "text_sha256": "7fd5943e6a71d2de85275430dd9905c168d52ea8bc5dd8289fc292a8b74c993c"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00015097",
+        "doc_00015099"
+      ]
+    },
+    {
+      "query_id": "train_000490",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00004833",
+        "doc_00004836",
+        "doc_00004838",
+        "doc_00044479",
+        "doc_00004839",
+        "doc_00003757",
+        "doc_00004841",
+        "doc_00001423",
+        "doc_00001638",
+        "doc_00036625",
+        "doc_00004834",
+        "doc_00004842",
+        "doc_00068584",
+        "doc_00083755",
+        "doc_00027605"
+      ],
+      "candidate_filenames": [
+        "doc-0ce92de504ab05840a7f.txt",
+        "doc-9cd69f08deca16d2d389.txt",
+        "doc-7ff592b91b8065df351a.txt",
+        "doc-fa190e48d7dfe8936f89.txt",
+        "doc-bde8a4d78ac15d7b3b8f.txt",
+        "doc-4dc0dc559535e16b04ef.txt",
+        "doc-3be7262218e05a3ffa64.txt",
+        "doc-c913dfa189798803dfc9.txt",
+        "doc-37c4c43aa510818eb2b2.txt",
+        "doc-753a94babc9f8932cdee.txt",
+        "doc-f04b45c2223878ff8bac.txt",
+        "doc-6d898e8228d782122232.txt",
+        "doc-893f1572441fb22d3e42.txt",
+        "doc-86e8603d68bafcab2582.txt",
+        "doc-b719ca36c9a3c14e98e4.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00004833",
+          "filename": "doc-0ce92de504ab05840a7f.txt",
+          "text_sha256": "a20dda5c7bad3b5f90d6fe0abbb82cc30993b97da8683fddccbc56fbcf1d7873"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00004836",
+          "filename": "doc-9cd69f08deca16d2d389.txt",
+          "text_sha256": "babb0e1203f28a1afad3307aad6b691e17f93c65aeba6ceae9889afc7f043f01"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00004838",
+          "filename": "doc-7ff592b91b8065df351a.txt",
+          "text_sha256": "277fa5d99bffd171cf507e527da77fe8e53b3045553fe7f2b5cfd665154a9d8c"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00044479",
+          "filename": "doc-fa190e48d7dfe8936f89.txt",
+          "text_sha256": "93b342248bcef61024fc27fdfeea66222aa9176f045bf3339f15fe61303b7fbb"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00004839",
+          "filename": "doc-bde8a4d78ac15d7b3b8f.txt",
+          "text_sha256": "fad6db680685d3d222343b00899f531e9501b12612e19d7b8d8ef26d62da88b2"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00003757",
+          "filename": "doc-4dc0dc559535e16b04ef.txt",
+          "text_sha256": "ea490fee4866661f3f6dc60efa606bb689b8d7136e17a7f27e236383907efb77"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00004841",
+          "filename": "doc-3be7262218e05a3ffa64.txt",
+          "text_sha256": "3c39069ebf04ecc97f64ede50cb2320ca08c5cff9f29bdc64cbe0d3f15ab5e90"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00001423",
+          "filename": "doc-c913dfa189798803dfc9.txt",
+          "text_sha256": "94fd50d5e1bf1c94a3802adf60f22255ef22e60d1025d586d6328373e0aaa0af"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00001638",
+          "filename": "doc-37c4c43aa510818eb2b2.txt",
+          "text_sha256": "b84e560d4c4a5ccb9ed8524c3a23268514e7e0fec062edc6f3fd6a38dc4d350a"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00036625",
+          "filename": "doc-753a94babc9f8932cdee.txt",
+          "text_sha256": "6f5f5b3f329f8ad33603a1472ee582f1285d54f3f0a3e0dfdb922fffd53ab2f0"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00004834",
+          "filename": "doc-f04b45c2223878ff8bac.txt",
+          "text_sha256": "1cd908339bb215b249cc2fb7231dfdc6bf9ae4e02ee13919a5aba0d2d77b92bb"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00004842",
+          "filename": "doc-6d898e8228d782122232.txt",
+          "text_sha256": "7c5a385a8983997a7c6f4dcc2d9e01b88c19a6fac6c1cffba13b8d4b4f333080"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00068584",
+          "filename": "doc-893f1572441fb22d3e42.txt",
+          "text_sha256": "e4cf4c8bc2abb1c82a7cd9ab509870c18a0096b713c15a2eea2ec926d71efb9e"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00083755",
+          "filename": "doc-86e8603d68bafcab2582.txt",
+          "text_sha256": "683dcd4e8fe4da4cf1af0663d1c5f6c1ca777f0b1bc9534078afb7787bb96f35"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00027605",
+          "filename": "doc-b719ca36c9a3c14e98e4.txt",
+          "text_sha256": "cc09f3413090730e48af6399a65a776417e6777a1fce744b1fad7e7e7340d387"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00004833",
+        "doc_00004836"
+      ]
+    },
+    {
+      "query_id": "train_001393",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00013507",
+        "doc_00013501",
+        "doc_00046513",
+        "doc_00053777",
+        "doc_00070558",
+        "doc_00005874",
+        "doc_00079149",
+        "doc_00086973",
+        "doc_00046511",
+        "doc_00013950",
+        "doc_00021391",
+        "doc_00046508",
+        "doc_00053782",
+        "doc_00079148",
+        "doc_00085161"
+      ],
+      "candidate_filenames": [
+        "doc-ee36c8d83f40edf53606.txt",
+        "doc-1b444206b93a87f5a738.txt",
+        "doc-1321c9a6ee101e380a2a.txt",
+        "doc-3b3b094b29f134671fd8.txt",
+        "doc-7ee5e3ff5c4812a7f4d5.txt",
+        "doc-052865a249642e2d7083.txt",
+        "doc-eb0265d4c879118bffa2.txt",
+        "doc-432136beba770ada66db.txt",
+        "doc-309f79b11d0c9472a8ef.txt",
+        "doc-b05f212f7ca09b04949e.txt",
+        "doc-0b8c4bb8513a3b63ef46.txt",
+        "doc-99103d5f95f509037b5f.txt",
+        "doc-f59cfeba77bf4bb73f40.txt",
+        "doc-8c0fe4d49de5ba9da9c2.txt",
+        "doc-5d2a6d1769b1a6533586.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00013507",
+          "filename": "doc-ee36c8d83f40edf53606.txt",
+          "text_sha256": "ec05ea5848366f943e92dadd6cb643c69b96d425d9a199b7ed4aa0da18725b0a"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00013501",
+          "filename": "doc-1b444206b93a87f5a738.txt",
+          "text_sha256": "839710a5c98f30648a4cdbae916f9a28b669c0fa9eeb674acaf68e3d22a3037f"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00046513",
+          "filename": "doc-1321c9a6ee101e380a2a.txt",
+          "text_sha256": "23b7e28821e1c75e550c5c15a164836840dcc0ff8f062a1c53c8bbe965b37087"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00053777",
+          "filename": "doc-3b3b094b29f134671fd8.txt",
+          "text_sha256": "0892cf0f506ad410c0bcd85bc4fd1f6f13632f4db4dc163b1e230fb431f0ebbb"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00070558",
+          "filename": "doc-7ee5e3ff5c4812a7f4d5.txt",
+          "text_sha256": "63e16415896812b4f58581cfcabe4cbcbf436b5fd14c9a9d70c3a6a508861120"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00005874",
+          "filename": "doc-052865a249642e2d7083.txt",
+          "text_sha256": "33423d2b5e69ac108f056d56045324e4c8f87de118722438c6ca0c788ca13fb6"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00079149",
+          "filename": "doc-eb0265d4c879118bffa2.txt",
+          "text_sha256": "4c3702d1d6c0805bb20cb707bef9bcebaf8fbf6ee95340a697641ad197c64590"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00086973",
+          "filename": "doc-432136beba770ada66db.txt",
+          "text_sha256": "893259648f14e68e0c0a7acda3ed3dd67795c5a1fa4ad3667c8205bce29686aa"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00046511",
+          "filename": "doc-309f79b11d0c9472a8ef.txt",
+          "text_sha256": "3d2578e6b320808bf6f60b87d2beedc1874cc0d2d0c4d8de72e3d590801846a0"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00013950",
+          "filename": "doc-b05f212f7ca09b04949e.txt",
+          "text_sha256": "a12a932991fd89ce35db2dfed4b7937f85a0aab02f06b6061bb3fc368699ba06"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00021391",
+          "filename": "doc-0b8c4bb8513a3b63ef46.txt",
+          "text_sha256": "914ebc4bfa1752ec7d8e3b85f5fcf41915866b24c3eca8ee4dd5e33a04486b46"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00046508",
+          "filename": "doc-99103d5f95f509037b5f.txt",
+          "text_sha256": "bb3dbc20dfd62908609d6a89494dce89700904bc8f9ae0f275050e46b0cd65a8"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00053782",
+          "filename": "doc-f59cfeba77bf4bb73f40.txt",
+          "text_sha256": "03f37f884783fa74bfaa300f1f8f610671afd494c6081de4404f6dfa3c0e0ca1"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00079148",
+          "filename": "doc-8c0fe4d49de5ba9da9c2.txt",
+          "text_sha256": "4338575fc2bc9d7d9148b852053116ad4ad680029f4e1f307aad4f94b83cdabb"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00085161",
+          "filename": "doc-5d2a6d1769b1a6533586.txt",
+          "text_sha256": "c93aa7180331026942913cabb6df0e61c4653d14ca9c54b4a03c48e68909df51"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00013507",
+        "doc_00013501"
+      ]
+    },
+    {
+      "query_id": "train_000842",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00008231",
+        "doc_00008235",
+        "doc_00008237",
+        "doc_00056378",
+        "doc_00027069",
+        "doc_00008228",
+        "doc_00028963",
+        "doc_00035464",
+        "doc_00022613",
+        "doc_00077909",
+        "doc_00083046",
+        "doc_00012174",
+        "doc_00085699",
+        "doc_00024199",
+        "doc_00008229"
+      ],
+      "candidate_filenames": [
+        "doc-2c60a3d3783238ab638b.txt",
+        "doc-a57221264da5d6c536c4.txt",
+        "doc-fa638e3475ac3a8770e0.txt",
+        "doc-7c8142ae3e88e8116bd6.txt",
+        "doc-9ebba41c9eadfa7ff40e.txt",
+        "doc-1df3d2f7deb6b53282ce.txt",
+        "doc-365eaf838ced2805c782.txt",
+        "doc-f2f3b01ce7f62e77199e.txt",
+        "doc-fdf609b3ec6ea4d4de61.txt",
+        "doc-ebeccd5fc6a7980795cb.txt",
+        "doc-a841609cadad519aaeb8.txt",
+        "doc-e9cb39c87cd036a25334.txt",
+        "doc-0fa78bafd487148c3512.txt",
+        "doc-7d8f24bf46c828eca599.txt",
+        "doc-45915f41740defa3298d.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00008231",
+          "filename": "doc-2c60a3d3783238ab638b.txt",
+          "text_sha256": "10f1d93bf3c0642dd41dfa300b6b6b155d9643ce3cc09e893c755a613a7d0e76"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00008235",
+          "filename": "doc-a57221264da5d6c536c4.txt",
+          "text_sha256": "34c8613aca751c10dcc5017e82c15cf5714b007dee9f8a66f793214e60cab59a"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00008237",
+          "filename": "doc-fa638e3475ac3a8770e0.txt",
+          "text_sha256": "96932f3e18452f7ee22fff3933509c66aa2abfceb568520cde8d66b7e6072f4b"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00056378",
+          "filename": "doc-7c8142ae3e88e8116bd6.txt",
+          "text_sha256": "1700cff386b4b25b92f22a64c15387bf43b5d7eb1c939153ad684aff59ff39fd"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00027069",
+          "filename": "doc-9ebba41c9eadfa7ff40e.txt",
+          "text_sha256": "ee36821dfc1f9c2e15bc80b2c9908b5a78881f35f875b71711a4b4d02b7731b8"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00008228",
+          "filename": "doc-1df3d2f7deb6b53282ce.txt",
+          "text_sha256": "38a12f43df2b86b5670edc4a37338f51928eb4f118189ade40feec5fd4305d47"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00028963",
+          "filename": "doc-365eaf838ced2805c782.txt",
+          "text_sha256": "c0b53668a9ffe0e17e6b1c1e5e6720f2d8dd5481abc09e99d820ab4f42a67793"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00035464",
+          "filename": "doc-f2f3b01ce7f62e77199e.txt",
+          "text_sha256": "17e7a81f2c6765bf8f4a1ca6ccff5965b194ea552f8493038c4fb9df4b3cb437"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00022613",
+          "filename": "doc-fdf609b3ec6ea4d4de61.txt",
+          "text_sha256": "c653daaabf4aa6e81a3c15948be5d94ee0e85c9f59d043c183c34d0005e1f6fd"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00077909",
+          "filename": "doc-ebeccd5fc6a7980795cb.txt",
+          "text_sha256": "f8ae90f57c04c4fa71314e67fd12a41911fca98a812e9d71046b614f32eac2bc"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00083046",
+          "filename": "doc-a841609cadad519aaeb8.txt",
+          "text_sha256": "bf8c7abd7b4ede450353815141bafa4322476376420a759528040d1118af475b"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00012174",
+          "filename": "doc-e9cb39c87cd036a25334.txt",
+          "text_sha256": "98f405093c2ef955e42a9ea5ae03d6c879c3833d1f1f65b5ef337c7012d5ac38"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00085699",
+          "filename": "doc-0fa78bafd487148c3512.txt",
+          "text_sha256": "cb4fe33b3b5808243d854102496fea9c566877ab213269f1345933c7f193de7e"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00024199",
+          "filename": "doc-7d8f24bf46c828eca599.txt",
+          "text_sha256": "02239509d37461dabeb11361a4a88870777e06f3f55907f8295c4191141f32a7"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00008229",
+          "filename": "doc-45915f41740defa3298d.txt",
+          "text_sha256": "419a429495a990abf79d325040d5ed03462fd85bbec11c3171b6b7b23c8223c9"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00008231",
+        "doc_00008235"
+      ]
+    },
+    {
+      "query_id": "train_000985",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00009614",
+        "doc_00009615",
+        "doc_00009616",
+        "doc_00009611",
+        "doc_00009620",
+        "doc_00009613",
+        "doc_00009612",
+        "doc_00009617",
+        "doc_00009619",
+        "doc_00009618",
+        "doc_00051685",
+        "doc_00014047",
+        "doc_00063863",
+        "doc_00004430",
+        "doc_00086555"
+      ],
+      "candidate_filenames": [
+        "doc-0a0dd3d43d92ebd6a68e.txt",
+        "doc-92926398018b8abf79e5.txt",
+        "doc-d46083a4770d39365061.txt",
+        "doc-b6b32b4cba06edc229bf.txt",
+        "doc-023201417c18aa7e9d4a.txt",
+        "doc-2351163592a516659695.txt",
+        "doc-73f33de6d0970f1629e3.txt",
+        "doc-f89bef4bca61942bc4ed.txt",
+        "doc-5dce90c10f89eba3926e.txt",
+        "doc-230f8eaaba35e53d18e4.txt",
+        "doc-7b7b0ae9c8e7d49180bd.txt",
+        "doc-2dcbe544d144745358d7.txt",
+        "doc-c708b0845971c699ed51.txt",
+        "doc-85df3d638037e5156c48.txt",
+        "doc-891ac205f79926de6319.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00009614",
+          "filename": "doc-0a0dd3d43d92ebd6a68e.txt",
+          "text_sha256": "77cc2adc80193244d981deb9720ef1269c25c3941d56ba03c05de632430e2e34"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00009615",
+          "filename": "doc-92926398018b8abf79e5.txt",
+          "text_sha256": "1b000249d724d74b926ff20255e607fc387872dc9a626db16638e8272f7c9436"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00009616",
+          "filename": "doc-d46083a4770d39365061.txt",
+          "text_sha256": "29af47649784e0880a08f3c084b7819a5b2893b82ff697c3454f82e014930890"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00009611",
+          "filename": "doc-b6b32b4cba06edc229bf.txt",
+          "text_sha256": "9404e14c01c811e35ac13b2489d52c5f6a7e101f14d1ef30f442c9602ce30465"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00009620",
+          "filename": "doc-023201417c18aa7e9d4a.txt",
+          "text_sha256": "348320b63628b8a927ba6932cdf7a53ba4e9d915a5983ec3be5bc40c2e03492f"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00009613",
+          "filename": "doc-2351163592a516659695.txt",
+          "text_sha256": "33d0f14d735307d74e7981d27112ca2d4237344aea4d5356219b2ca2fb614bfa"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00009612",
+          "filename": "doc-73f33de6d0970f1629e3.txt",
+          "text_sha256": "bef0b7b2f388247995844fc09e82f47489b43316112850beb8e87920c54076dd"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00009617",
+          "filename": "doc-f89bef4bca61942bc4ed.txt",
+          "text_sha256": "22a156742cdc4eb8d9d96729948f7efef1274fc01bbc0f7b7152e03a002b665f"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00009619",
+          "filename": "doc-5dce90c10f89eba3926e.txt",
+          "text_sha256": "9cb90eeb6451a1d5c1cfef789b4962358178c3cb80301a3a8599523acebcab41"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00009618",
+          "filename": "doc-230f8eaaba35e53d18e4.txt",
+          "text_sha256": "747fd042f28656f41da7486bfed341015d17d199cefe56347e131eedd1b3802b"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00051685",
+          "filename": "doc-7b7b0ae9c8e7d49180bd.txt",
+          "text_sha256": "1cc4169995e2afae8a0a11eea93332a3d25705752971df0420ac5ce4bfe99d3b"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00014047",
+          "filename": "doc-2dcbe544d144745358d7.txt",
+          "text_sha256": "734b07e27b0e86b7667d963b911bfbd2f12b3889405894e474c18d6aee2ce3e9"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00063863",
+          "filename": "doc-c708b0845971c699ed51.txt",
+          "text_sha256": "46110c4cc6cb03be1fae52f7fb53866310fddfdebbe25b3f9ffc221238ffdefb"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00004430",
+          "filename": "doc-85df3d638037e5156c48.txt",
+          "text_sha256": "b914aa605c854f11ff360928b0562cf21f7ad0d60350fcbb9aa8c0d0d6c855c1"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00086555",
+          "filename": "doc-891ac205f79926de6319.txt",
+          "text_sha256": "5d1a8ff5974725e81ca30e98d72a552565ee74f7cd868ad5041eade82c1ced73"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00009614",
+        "doc_00009615"
+      ]
+    },
+    {
+      "query_id": "train_000005",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00000052",
+        "doc_00000055",
+        "doc_00000054",
+        "doc_00004971",
+        "doc_00004965",
+        "doc_00004969",
+        "doc_00000058",
+        "doc_00049364",
+        "doc_00079469",
+        "doc_00073288",
+        "doc_00000053",
+        "doc_00004968",
+        "doc_00004966",
+        "doc_00002437",
+        "doc_00000057"
+      ],
+      "candidate_filenames": [
+        "doc-679e1837d3b00dd39a4f.txt",
+        "doc-43c1370a0bb14608e3db.txt",
+        "doc-41220f57ee88b7ef6ad0.txt",
+        "doc-9527dd05bb2eb42baa24.txt",
+        "doc-65364a920c3f2e47e326.txt",
+        "doc-43e3c19b72732e404a1d.txt",
+        "doc-f7ce327df38a2bb080c4.txt",
+        "doc-37b144bde9a46355363e.txt",
+        "doc-b137e60866b236dfd5b4.txt",
+        "doc-de86346b95dba6a2566b.txt",
+        "doc-0e67d1f6d642a6ee2b9c.txt",
+        "doc-d8ec8e244c477f8dedb3.txt",
+        "doc-e1f5b0cec784ee2708e2.txt",
+        "doc-5fdff34c8c33799c02df.txt",
+        "doc-a987c4c0d1487ded41a4.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00000052",
+          "filename": "doc-679e1837d3b00dd39a4f.txt",
+          "text_sha256": "5601ac6eb770d49c74e64387ad6791f5045c7c67444923cb60169035e208fe7f"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00000055",
+          "filename": "doc-43c1370a0bb14608e3db.txt",
+          "text_sha256": "52a9b43577d466328b7c0465a9e32088d8d84edf883b13100607b1363b53c6cc"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00000054",
+          "filename": "doc-41220f57ee88b7ef6ad0.txt",
+          "text_sha256": "3919df6f02be4bca69c994ac256174d7b969cb8ba14cfb2b0dfae9b3720f4c0a"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00004971",
+          "filename": "doc-9527dd05bb2eb42baa24.txt",
+          "text_sha256": "e1e4366e4accf13e2d11a1143cdbcc468f8f7f28b693687ced153b2cad005fcb"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00004965",
+          "filename": "doc-65364a920c3f2e47e326.txt",
+          "text_sha256": "d63abe4642acb7a53a68a81720f77b9290a4fc11f894e9358a8735739c767df3"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00004969",
+          "filename": "doc-43e3c19b72732e404a1d.txt",
+          "text_sha256": "0312fecc1d9a78a60f23ee8a7e9fcfc861b689a7cb2549bac8aa8b105dbf95ea"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00000058",
+          "filename": "doc-f7ce327df38a2bb080c4.txt",
+          "text_sha256": "a949631fb6c0b370e76db102bacf2cc5ecfe4e5dba8d95dfdfac6f00707b2a26"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00049364",
+          "filename": "doc-37b144bde9a46355363e.txt",
+          "text_sha256": "975ce32745df833f10816dd344a0163497b0b709fe5eee2cac25a0c85410a047"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00079469",
+          "filename": "doc-b137e60866b236dfd5b4.txt",
+          "text_sha256": "4c979e5cbee825c1d5629a05eca414f9068b00467759b5c6fe3daeded29afc65"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00073288",
+          "filename": "doc-de86346b95dba6a2566b.txt",
+          "text_sha256": "01b06affc00444e6ec3f4f9cb3b1286b738abe1ae7dcb36f49e8e4d1b9ae6ac8"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00000053",
+          "filename": "doc-0e67d1f6d642a6ee2b9c.txt",
+          "text_sha256": "c1cbf4ed3f5dc390fe1b97512e0dff699f496dd8bef454b0f7b6578f8e6d4588"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00004968",
+          "filename": "doc-d8ec8e244c477f8dedb3.txt",
+          "text_sha256": "eeee376149d3cfd4f58d31af7a57ea467310e331e6dd6c386363b46036069b48"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00004966",
+          "filename": "doc-e1f5b0cec784ee2708e2.txt",
+          "text_sha256": "2381ce4a6f978e4444c74491ac4aa971e4fd1bd085d4881ae1fbf3eb9845a8ab"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00002437",
+          "filename": "doc-5fdff34c8c33799c02df.txt",
+          "text_sha256": "bf7d353384513a082a1d9dc3b1284c9c878fdc0b48b2cf0c4e1e66a06693e57c"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00000057",
+          "filename": "doc-a987c4c0d1487ded41a4.txt",
+          "text_sha256": "7620a8f472c0da8a6e927f294f28d4e51a8aec865b2e568b32cf03756aba025a"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00000052",
+        "doc_00000055"
+      ]
+    },
+    {
+      "query_id": "train_001876",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00018055",
+        "doc_00018057",
+        "doc_00019087",
+        "doc_00003590",
+        "doc_00011184",
+        "doc_00013946",
+        "doc_00067922",
+        "doc_00011220",
+        "doc_00007158",
+        "doc_00001392",
+        "doc_00060845",
+        "doc_00017762",
+        "doc_00022724",
+        "doc_00005488",
+        "doc_00026520"
+      ],
+      "candidate_filenames": [
+        "doc-b17e3a2e05fe8863c991.txt",
+        "doc-f457e792291c15a4b3a8.txt",
+        "doc-a629c0e07202b44b6e21.txt",
+        "doc-51e68920a00dd1aa882d.txt",
+        "doc-09d29e1c5c25f635f71f.txt",
+        "doc-89a799568776fb702969.txt",
+        "doc-8d2771e0ef4c5df7b602.txt",
+        "doc-f4f6771012c12208128e.txt",
+        "doc-8cae8eb9f0184cb2ad4c.txt",
+        "doc-61c79dbde8833b63648a.txt",
+        "doc-c27a24867bcbcdabf11d.txt",
+        "doc-4c03d395082378df34ef.txt",
+        "doc-b40c628655cb0ea5cb57.txt",
+        "doc-5035928fa7dd4afd793d.txt",
+        "doc-1388dc2594c0e8874a4a.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00018055",
+          "filename": "doc-b17e3a2e05fe8863c991.txt",
+          "text_sha256": "0ec235fa97b090905ca4e67fdbbe255dac81799de3b61ac8d7f713f60fe8ef55"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00018057",
+          "filename": "doc-f457e792291c15a4b3a8.txt",
+          "text_sha256": "52d54b56f819fcbd08c0b2413c96d803ca53f582cb6295d588417168d0288a76"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00019087",
+          "filename": "doc-a629c0e07202b44b6e21.txt",
+          "text_sha256": "3de23f6e5d160e284b95f00bfd61ae69868a5ac3fcd324b0e4df2a2d6d5f9aeb"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00003590",
+          "filename": "doc-51e68920a00dd1aa882d.txt",
+          "text_sha256": "4d0b3b8bbaf7d21febd707236aee3e706c42a25bb0f3c22e0b266546e5002daa"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00011184",
+          "filename": "doc-09d29e1c5c25f635f71f.txt",
+          "text_sha256": "d83dd94852e13de69f0a2c3cafc023c117f900bf1501d324aec29e0644a841e1"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00013946",
+          "filename": "doc-89a799568776fb702969.txt",
+          "text_sha256": "8179172240fd2128e23733f6cbe47e3be30af6723661fdcc382ccb45f7fb1f97"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00067922",
+          "filename": "doc-8d2771e0ef4c5df7b602.txt",
+          "text_sha256": "dbf3d09c0dc5b4858566d3d2adbf830c5156a46d8e4b684664e86f82d56723f3"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00011220",
+          "filename": "doc-f4f6771012c12208128e.txt",
+          "text_sha256": "4e28a67f4b0bb2f681ee172f5cb3e89cbcdfe6b63d85d9812052f451cb3bdb15"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00007158",
+          "filename": "doc-8cae8eb9f0184cb2ad4c.txt",
+          "text_sha256": "27cf5dcc957c89a1e4e856df1bdb9f0c7dc1f846ad6f1c5769fa620b9c3b2f7e"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00001392",
+          "filename": "doc-61c79dbde8833b63648a.txt",
+          "text_sha256": "e60db665d2c2d39076e69b51e91c9dd1ecda9d926fe82a46e8e9cc83259367f4"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00060845",
+          "filename": "doc-c27a24867bcbcdabf11d.txt",
+          "text_sha256": "6181e9d5aa0ac37beb5804a7e1159faf33fb6864675c35b9e9e93517b08fb733"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00017762",
+          "filename": "doc-4c03d395082378df34ef.txt",
+          "text_sha256": "e40b96ab637907b80c0b854b88473c3fd037d7576a1aef9b24da469d36a0fccc"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00022724",
+          "filename": "doc-b40c628655cb0ea5cb57.txt",
+          "text_sha256": "c340f4eee059d93d48aaed4dce101438efd29cd77d042f1a5b5a2567d46bd05d"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00005488",
+          "filename": "doc-5035928fa7dd4afd793d.txt",
+          "text_sha256": "8463f363e2123c20d02b854d114e17952857b436460d835a3894b5ea53f38226"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00026520",
+          "filename": "doc-1388dc2594c0e8874a4a.txt",
+          "text_sha256": "7336229fbf45e3c7aa9683628936dab787208946c586ff1534f2645c7714480d"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00018055",
+        "doc_00018057"
+      ]
+    },
+    {
+      "query_id": "train_001363",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00013222",
+        "doc_00013224",
+        "doc_00028234",
+        "doc_00071018",
+        "doc_00059491",
+        "doc_00028243",
+        "doc_00073600",
+        "doc_00056080",
+        "doc_00013228",
+        "doc_00037731",
+        "doc_00080690",
+        "doc_00024624",
+        "doc_00013220",
+        "doc_00025229",
+        "doc_00028241"
+      ],
+      "candidate_filenames": [
+        "doc-4065f853a2f9cef29a24.txt",
+        "doc-a87851239d2ec745dbc7.txt",
+        "doc-25b44cece89fb2c7967d.txt",
+        "doc-1ba8662619366449c81b.txt",
+        "doc-1b3d43e37ddbf68fe96e.txt",
+        "doc-2da775d319dac8b6d6ad.txt",
+        "doc-db291dc4ac611a4b12ac.txt",
+        "doc-a8b37187e2a8694c36bf.txt",
+        "doc-08bca633a828fc492fca.txt",
+        "doc-2509508ee959ca15c0c2.txt",
+        "doc-02a76e2bddba83539bfc.txt",
+        "doc-100c9f2d77ef22727b94.txt",
+        "doc-acb9639e30741996a954.txt",
+        "doc-a39673d2811d5f06740c.txt",
+        "doc-fc038bcebe95266f454b.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00013222",
+          "filename": "doc-4065f853a2f9cef29a24.txt",
+          "text_sha256": "6fb44113ae76af1cb4010dff1a778789f96add179a87621c31a290d05179a4de"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00013224",
+          "filename": "doc-a87851239d2ec745dbc7.txt",
+          "text_sha256": "3a1e1cacfea6a5dfd2bde29672ef7c699ff972eba292a56d43dd4db0f232cd53"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00028234",
+          "filename": "doc-25b44cece89fb2c7967d.txt",
+          "text_sha256": "c1cb12d8992765938dd1ce84c40775b827e38aebff271968b37a2c096ac5b475"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00071018",
+          "filename": "doc-1ba8662619366449c81b.txt",
+          "text_sha256": "eea95d66582685f8253b09d485685dc5a1bff5df1f616365dd1cae58d71e41e8"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00059491",
+          "filename": "doc-1b3d43e37ddbf68fe96e.txt",
+          "text_sha256": "a88a52289af3bb3e73e7eef451c2a24656fda075756c9156c1f07a0486f9f2a4"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00028243",
+          "filename": "doc-2da775d319dac8b6d6ad.txt",
+          "text_sha256": "ee44d41e68caf3f75112cd8ff29fee427db20b317bc64e0c08f40e2e53c1e15f"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00073600",
+          "filename": "doc-db291dc4ac611a4b12ac.txt",
+          "text_sha256": "c7f1b9269a8c70c28b5e42f129bb0fdfc3abb3f0550ee7ba8f5e5c22560c4b9a"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00056080",
+          "filename": "doc-a8b37187e2a8694c36bf.txt",
+          "text_sha256": "ee6a8f17a1f006f530ee63fc1e88121ee1a11bd515b8f328d8c780c5e5fc2aef"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00013228",
+          "filename": "doc-08bca633a828fc492fca.txt",
+          "text_sha256": "5a1fd3f7e1fb7abe1eabd689dd2599e113d57c314d982352fdefdd2582ce42c7"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00037731",
+          "filename": "doc-2509508ee959ca15c0c2.txt",
+          "text_sha256": "f98ab2aa4147ffbaae6cf202efccd775b55b68b7cf8f360c0f8d5c0fa6aca3f8"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00080690",
+          "filename": "doc-02a76e2bddba83539bfc.txt",
+          "text_sha256": "1a33084deb3c693e7e11d6c0025ed5c069cb4e0bd3d0bf2b7ff3e2f80832720b"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00024624",
+          "filename": "doc-100c9f2d77ef22727b94.txt",
+          "text_sha256": "bfa8947c874e5459527910a2a2f312cff60257f83e6f8b250a07a5d91a159630"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00013220",
+          "filename": "doc-acb9639e30741996a954.txt",
+          "text_sha256": "06dd1b75a2d48851ce7e5c557e8e111f673d549e8d093c67f75a2fcababb9b1d"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00025229",
+          "filename": "doc-a39673d2811d5f06740c.txt",
+          "text_sha256": "6939d5b1bf247e4a2d563176e03d4525272e3618a4ebe43dad4adbe9949a7a14"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00028241",
+          "filename": "doc-fc038bcebe95266f454b.txt",
+          "text_sha256": "b8a4593f2c4c327a3f6214dc1db47b45f47ec336cf31ea2e1302bf62d8c5db32"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00013222",
+        "doc_00013224"
+      ]
+    },
+    {
+      "query_id": "train_000552",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00005429",
+        "doc_00005424",
+        "doc_00005423",
+        "doc_00005425",
+        "doc_00005698",
+        "doc_00033915",
+        "doc_00077964",
+        "doc_00005327",
+        "doc_00026598",
+        "doc_00077450",
+        "doc_00005321",
+        "doc_00015451",
+        "doc_00012011",
+        "doc_00005699",
+        "doc_00028651"
+      ],
+      "candidate_filenames": [
+        "doc-707bf660d8b55d7213b3.txt",
+        "doc-5a0813678df516622461.txt",
+        "doc-8cf117cf65ed5142bb22.txt",
+        "doc-13fab4b933241556626d.txt",
+        "doc-b0f8dea001449f9ed8ff.txt",
+        "doc-7926dbb621b0ffce8891.txt",
+        "doc-8e3b47d73426bb8f21c7.txt",
+        "doc-6c1c503f7c1ed6f1b546.txt",
+        "doc-c1cf82b3a5ebb269320c.txt",
+        "doc-92a61d253b5433af9bc2.txt",
+        "doc-4d2e48b636af0d514363.txt",
+        "doc-d5d2ed38e837ff55909e.txt",
+        "doc-73a2d9e81ed81bf70225.txt",
+        "doc-48a52008677a20051c8b.txt",
+        "doc-23c3b43257f79871c484.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00005429",
+          "filename": "doc-707bf660d8b55d7213b3.txt",
+          "text_sha256": "e4851e5a78b5c00fca2bb96d146c93138925f90caf3e008438a570bee567c3f4"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00005424",
+          "filename": "doc-5a0813678df516622461.txt",
+          "text_sha256": "5624f9cb293b12e3683f00936f2a4607d0086a1bbfe7046613c6a42293a61b19"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00005423",
+          "filename": "doc-8cf117cf65ed5142bb22.txt",
+          "text_sha256": "8eeddc4e471efb77639c56b068f2f736c04ae788ecb5b0b3cc556716183986ca"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00005425",
+          "filename": "doc-13fab4b933241556626d.txt",
+          "text_sha256": "2ea2da10fade434fb0536d35cb60397b0297995463df813e90d1dd447e0fac64"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00005698",
+          "filename": "doc-b0f8dea001449f9ed8ff.txt",
+          "text_sha256": "26f0c08442c4d199ced240d02ed2c5c4fd5a1c34fa3d07e32a1f84b629f036aa"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00033915",
+          "filename": "doc-7926dbb621b0ffce8891.txt",
+          "text_sha256": "da380772dc143f0745c2b653a9e8f5ca1b54ca46f8f34946797ef02b535fb064"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00077964",
+          "filename": "doc-8e3b47d73426bb8f21c7.txt",
+          "text_sha256": "a1e60f0cf72b1bed23092ae58c9596e34c23a1c7a27b99ba081a47f1802722aa"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00005327",
+          "filename": "doc-6c1c503f7c1ed6f1b546.txt",
+          "text_sha256": "a00e3cf4fcca5619db931c0c52d7abb737a4db29b3f46bcad40c6a19df385490"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00026598",
+          "filename": "doc-c1cf82b3a5ebb269320c.txt",
+          "text_sha256": "483a52c1be1c25e0933c6641ecc8dd836012bf2a5075be3ed0da604db0ed2f38"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00077450",
+          "filename": "doc-92a61d253b5433af9bc2.txt",
+          "text_sha256": "e01e48d9bc5a1ef292b4ca890ca0e1dd4e1ca418c411b062c32a769fa2e90575"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00005321",
+          "filename": "doc-4d2e48b636af0d514363.txt",
+          "text_sha256": "b2b6dff92ea307c0af239f3c7e3b24d9090e52aa2901aaeab5c0483d82d95330"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00015451",
+          "filename": "doc-d5d2ed38e837ff55909e.txt",
+          "text_sha256": "7d135a04d6a6f01e9f3e1d9bbaf699126db8187f6b296dfc5b712de264b665cf"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00012011",
+          "filename": "doc-73a2d9e81ed81bf70225.txt",
+          "text_sha256": "7b048a6436927e8097fdb1f847e2e5ceb38bfe7f0bad908667fe7f7ef46814bf"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00005699",
+          "filename": "doc-48a52008677a20051c8b.txt",
+          "text_sha256": "236b3da651fc9c18adab5cc43f6b8c90d5b72293ab5c92ad22ee943ad34abfb1"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00028651",
+          "filename": "doc-23c3b43257f79871c484.txt",
+          "text_sha256": "7902772d1840a1985c13c5ad542a2952c5adbb66c7256eb4406c5278188230c2"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00005429",
+        "doc_00005424"
+      ]
+    },
+    {
+      "query_id": "train_000446",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00004397",
+        "doc_00004401",
+        "doc_00006493",
+        "doc_00014271",
+        "doc_00001314",
+        "doc_00016930",
+        "doc_00004403",
+        "doc_00057459",
+        "doc_00000410",
+        "doc_00014276",
+        "doc_00007075",
+        "doc_00004404",
+        "doc_00011309",
+        "doc_00052730",
+        "doc_00004405"
+      ],
+      "candidate_filenames": [
+        "doc-85714839c920da98c4bb.txt",
+        "doc-342c5ceb436e79da0f4a.txt",
+        "doc-9e6c8ebca86b91917411.txt",
+        "doc-ded7d6d6474f329fc9e8.txt",
+        "doc-01da5f5d28ecac3ec4d5.txt",
+        "doc-9501cd879d145aca481a.txt",
+        "doc-6be185336ee42c1da913.txt",
+        "doc-a3ec4dfc071874f2f730.txt",
+        "doc-2669134f086a10e171bc.txt",
+        "doc-e98a154a4b11d9640340.txt",
+        "doc-c9060ef594188fe4d578.txt",
+        "doc-d050794e3455de093ecb.txt",
+        "doc-40eed39dcd14c99eade5.txt",
+        "doc-b399cdbd261e772fd2d9.txt",
+        "doc-d92d3fc0b1978e326c6e.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00004397",
+          "filename": "doc-85714839c920da98c4bb.txt",
+          "text_sha256": "c6fb16504adedb0c931d4951d1ccb7795708aa9b07024ec0c4e5879d2b6d03b9"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00004401",
+          "filename": "doc-342c5ceb436e79da0f4a.txt",
+          "text_sha256": "2baa2f1bae5a8ab96293f5099e30aee230a15d2245ea203a5fbafdbca6ab5f5d"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00006493",
+          "filename": "doc-9e6c8ebca86b91917411.txt",
+          "text_sha256": "bde742ad8aab74c5c78ae07f57c6ff6d8340174c113795f375c4660d291aa222"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00014271",
+          "filename": "doc-ded7d6d6474f329fc9e8.txt",
+          "text_sha256": "98919361f46ed826516f2c4db8f3f4ea0f4191c9619e00ce64820b83a5b9f4d4"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00001314",
+          "filename": "doc-01da5f5d28ecac3ec4d5.txt",
+          "text_sha256": "1c46668d9c390c72f82f14eeef919ac2dd1e146b3e4c1fadc0504899c74887cf"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00016930",
+          "filename": "doc-9501cd879d145aca481a.txt",
+          "text_sha256": "dc1159cffac02272587240e67e2a546c2d1b1366fd6a898a556d2986b19e3f67"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00004403",
+          "filename": "doc-6be185336ee42c1da913.txt",
+          "text_sha256": "f0ca0d8432bbfbe72f6605d47c676b2b9af96a7a5831407daa434a78c39ea9d8"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00057459",
+          "filename": "doc-a3ec4dfc071874f2f730.txt",
+          "text_sha256": "59e39dfd59c91744d66416c9015a3aba512998b1145c3548fda26e0586e65c0d"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00000410",
+          "filename": "doc-2669134f086a10e171bc.txt",
+          "text_sha256": "46e6f2574bf3741c4e6e33225118c892049993717084e14ab9f4ec3c0eabe84d"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00014276",
+          "filename": "doc-e98a154a4b11d9640340.txt",
+          "text_sha256": "d6945b75c3885864f3e0ba0bddf1e50921cc89b55b25c5e85c9cd09af4864adb"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00007075",
+          "filename": "doc-c9060ef594188fe4d578.txt",
+          "text_sha256": "83b3da22219e1483b639587111170bfe212825bcc0260e73a51aa1533214dcdd"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00004404",
+          "filename": "doc-d050794e3455de093ecb.txt",
+          "text_sha256": "9cadc7403adae1bb4b1d785a3bd7ce3b088297152d3688cd4938c79bee394220"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00011309",
+          "filename": "doc-40eed39dcd14c99eade5.txt",
+          "text_sha256": "494ef246b64e3ce218f7e4eed4970cc615424f6909fb862b35ae477a2a31e333"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00052730",
+          "filename": "doc-b399cdbd261e772fd2d9.txt",
+          "text_sha256": "a714a7f597c6cb4353aba93bac86f7554176766cfd014eacef054d16dd354d88"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00004405",
+          "filename": "doc-d92d3fc0b1978e326c6e.txt",
+          "text_sha256": "13a878781bb3f247b1ff118101ed6ea3426558c2c71548e8604dee373593e850"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00004397",
+        "doc_00004401"
+      ]
+    },
+    {
+      "query_id": "train_000126",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00001256",
+        "doc_00001255",
+        "doc_00001258",
+        "doc_00067337",
+        "doc_00016763",
+        "doc_00001254",
+        "doc_00026763",
+        "doc_00011480",
+        "doc_00001299",
+        "doc_00022408",
+        "doc_00003517",
+        "doc_00010400",
+        "doc_00067338",
+        "doc_00016761",
+        "doc_00023725"
+      ],
+      "candidate_filenames": [
+        "doc-7307c1dadcbec0654e03.txt",
+        "doc-0bc8b31f2b52d972986f.txt",
+        "doc-f389fdc8cdb78d60bf33.txt",
+        "doc-35423d103bb0104eca51.txt",
+        "doc-b5f5d644ff2063bcf0a9.txt",
+        "doc-80a89b7db5e7d95ce6bf.txt",
+        "doc-7796a0b303c3ed7ac077.txt",
+        "doc-afd00e3db4f61337f1e5.txt",
+        "doc-0947c0f2cf5207436390.txt",
+        "doc-5ccc922d6c260370c2eb.txt",
+        "doc-74a1f8d9458f7dd64b03.txt",
+        "doc-fb8d81bf1085a685bcd3.txt",
+        "doc-92b49272da2c94f97e7d.txt",
+        "doc-87ed928bf1a786613cc8.txt",
+        "doc-78451d77244c5dba0d95.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00001256",
+          "filename": "doc-7307c1dadcbec0654e03.txt",
+          "text_sha256": "45106525f5033b6244d2e3aef719cfb3b3ec1ff6ac11b06d7821abbcd6f010a9"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00001255",
+          "filename": "doc-0bc8b31f2b52d972986f.txt",
+          "text_sha256": "07895a3b991ab2250a98d47319d1a4759afb983bceb3420f29f3a4ff3aef671f"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00001258",
+          "filename": "doc-f389fdc8cdb78d60bf33.txt",
+          "text_sha256": "681ab7f69fa6951c40e151b6d65bd5c548649cd40884886e63d1260aa80a1dc6"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00067337",
+          "filename": "doc-35423d103bb0104eca51.txt",
+          "text_sha256": "cbb1410b3d8e1ee9a42a869511a528579f8a78f89f05cab6e7ff3832ee32552b"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00016763",
+          "filename": "doc-b5f5d644ff2063bcf0a9.txt",
+          "text_sha256": "e4ff7bda6de0b12ede67e8cd72bc9ec42652cb847631981b0645b737174c723d"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00001254",
+          "filename": "doc-80a89b7db5e7d95ce6bf.txt",
+          "text_sha256": "662aeaee3279bf7ce720ec45c3b3827d51014ce6ccbda6e9780be3e7d8e9acb0"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00026763",
+          "filename": "doc-7796a0b303c3ed7ac077.txt",
+          "text_sha256": "14ed9446fcde5295dc7b94e54234e80a9efb64597e5a203303c49a23cb5d5680"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00011480",
+          "filename": "doc-afd00e3db4f61337f1e5.txt",
+          "text_sha256": "91565ffdf00a09adaaab10cd899653b9215c04afcc89ac120d892a3028b6c823"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00001299",
+          "filename": "doc-0947c0f2cf5207436390.txt",
+          "text_sha256": "3b704a07e636199320da0e9644fe757f063afaad39a32dadc3e6f3cc33b9f2eb"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00022408",
+          "filename": "doc-5ccc922d6c260370c2eb.txt",
+          "text_sha256": "ea7733f5472cc4f0b36a29c3c063c60e67b2b1e112590f22cd6295e97ba91926"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00003517",
+          "filename": "doc-74a1f8d9458f7dd64b03.txt",
+          "text_sha256": "eef3a78961c223262bde50b400d04ae2a2f4f7921855adc651b807d072908131"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00010400",
+          "filename": "doc-fb8d81bf1085a685bcd3.txt",
+          "text_sha256": "ec8a309c17e3dcd1d1074e7dda20edab24986de896eadc4c554b83af8505f59e"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00067338",
+          "filename": "doc-92b49272da2c94f97e7d.txt",
+          "text_sha256": "e9c161aa6b858e6935510cc04172740b397a587915b41e531042e7889bf696f9"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00016761",
+          "filename": "doc-87ed928bf1a786613cc8.txt",
+          "text_sha256": "b7515abc290c235c8cd2bd161a77afb722a8b5b77a6cac69dff60d493ca4c6ae"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00023725",
+          "filename": "doc-78451d77244c5dba0d95.txt",
+          "text_sha256": "8dafbfdeebf5ed967802852fe1c293386f6bb7e940c821a3729beeea77ff7323"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00001256",
+        "doc_00001255"
+      ]
+    },
+    {
+      "query_id": "train_001189",
+      "candidate_count": 15,
+      "candidate_doc_ids": [
+        "doc_00011583",
+        "doc_00011591",
+        "doc_00064914",
+        "doc_00011585",
+        "doc_00011589",
+        "doc_00011588",
+        "doc_00011592",
+        "doc_00086244",
+        "doc_00043459",
+        "doc_00008951",
+        "doc_00024582",
+        "doc_00011586",
+        "doc_00011584",
+        "doc_00057251",
+        "doc_00045506"
+      ],
+      "candidate_filenames": [
+        "doc-191eeca3302b8521bf68.txt",
+        "doc-b9184f0cfb9b5ba0cb48.txt",
+        "doc-df51a376dd20a95ec273.txt",
+        "doc-1a1a121f0860e455001f.txt",
+        "doc-e264e48a8d4921932236.txt",
+        "doc-c7272b024d1d151728b2.txt",
+        "doc-d27973b8203afdefe77c.txt",
+        "doc-9333d2f9ca4b5309132d.txt",
+        "doc-68ebc7e309946cafde9c.txt",
+        "doc-f3274dda4ee6f52a47ef.txt",
+        "doc-877b801d00c91c1d11fc.txt",
+        "doc-d144f6ab6cfb7da8cc81.txt",
+        "doc-95b29362a6db0ee830e0.txt",
+        "doc-f19ff790cff5a8395062.txt",
+        "doc-c17c93b054be7f5baaa0.txt"
+      ],
+      "candidates": [
+        {
+          "position": 0,
+          "doc_id": "doc_00011583",
+          "filename": "doc-191eeca3302b8521bf68.txt",
+          "text_sha256": "3407af02dd5e6d9e2360d83c07ab63852eecbe69b4798e9d75f23db537b927be"
+        },
+        {
+          "position": 1,
+          "doc_id": "doc_00011591",
+          "filename": "doc-b9184f0cfb9b5ba0cb48.txt",
+          "text_sha256": "28adcf60ff75ceabef900bc1e0b80a9ad6f6b7aeb3700112f1d79c949652da66"
+        },
+        {
+          "position": 2,
+          "doc_id": "doc_00064914",
+          "filename": "doc-df51a376dd20a95ec273.txt",
+          "text_sha256": "3964ec81c930270a76593c57561a55cc4839fbfb2e95e1c875db9b2a179bc200"
+        },
+        {
+          "position": 3,
+          "doc_id": "doc_00011585",
+          "filename": "doc-1a1a121f0860e455001f.txt",
+          "text_sha256": "204b2c31caf441873911c974ffd3432584c4ef06f1a58f538b0e69b0c8b9aff2"
+        },
+        {
+          "position": 4,
+          "doc_id": "doc_00011589",
+          "filename": "doc-e264e48a8d4921932236.txt",
+          "text_sha256": "51b1d7f0eac6851fe43379a24f5e1088e8e4828fa1888ff32f2719c3387a7abe"
+        },
+        {
+          "position": 5,
+          "doc_id": "doc_00011588",
+          "filename": "doc-c7272b024d1d151728b2.txt",
+          "text_sha256": "d846527dc50bafc8a9c141271b8de62c24d73c20335f6ab54aa5b603456e6ba9"
+        },
+        {
+          "position": 6,
+          "doc_id": "doc_00011592",
+          "filename": "doc-d27973b8203afdefe77c.txt",
+          "text_sha256": "9cf4877f05c911c440b0e8fbb212cc2d7344c690b6f76216c3457487c70aaf09"
+        },
+        {
+          "position": 7,
+          "doc_id": "doc_00086244",
+          "filename": "doc-9333d2f9ca4b5309132d.txt",
+          "text_sha256": "142016c11a67478cc207292571e2c7996187e6ab36a90b736f3003fafecbdace"
+        },
+        {
+          "position": 8,
+          "doc_id": "doc_00043459",
+          "filename": "doc-68ebc7e309946cafde9c.txt",
+          "text_sha256": "95ed10aa5c0df6e39d07a16987c5c7346b600175e7dc7d22450b251e7ed1770b"
+        },
+        {
+          "position": 9,
+          "doc_id": "doc_00008951",
+          "filename": "doc-f3274dda4ee6f52a47ef.txt",
+          "text_sha256": "e7d051350bcfb364150106481489aeacdd88a62208053e8a18d93b7b8cf94271"
+        },
+        {
+          "position": 10,
+          "doc_id": "doc_00024582",
+          "filename": "doc-877b801d00c91c1d11fc.txt",
+          "text_sha256": "8cdd8a74652aa78329e51610bbed54c4ae3df208bb3556db9416bb6b5981dd2b"
+        },
+        {
+          "position": 11,
+          "doc_id": "doc_00011586",
+          "filename": "doc-d144f6ab6cfb7da8cc81.txt",
+          "text_sha256": "5798f572a7577507e3bdbae48d6b8b8a054e618170ceabdb582ace02b91b45fb"
+        },
+        {
+          "position": 12,
+          "doc_id": "doc_00011584",
+          "filename": "doc-95b29362a6db0ee830e0.txt",
+          "text_sha256": "a93f9425871b408288df73855ab9e004f6d75c443d148fc5a339d7bd791f002f"
+        },
+        {
+          "position": 13,
+          "doc_id": "doc_00057251",
+          "filename": "doc-f19ff790cff5a8395062.txt",
+          "text_sha256": "1a39aaa539ec4981258a5749f37eeca6bd9a9367793bd55f67bc3779cbe2bd49"
+        },
+        {
+          "position": 14,
+          "doc_id": "doc_00045506",
+          "filename": "doc-c17c93b054be7f5baaa0.txt",
+          "text_sha256": "55acd6ac56bc3a64dbe32fc7c6456b2d95ec6c88cabd76b15bdad9f6bbafaefa"
+        }
+      ],
+      "relevant_doc_ids": [
+        "doc_00011583",
+        "doc_00011591"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "doc_00000052",
+      "filename": "doc-679e1837d3b00dd39a4f.txt",
+      "text_sha256": "5601ac6eb770d49c74e64387ad6791f5045c7c67444923cb60169035e208fe7f",
+      "byte_length": 305
+    },
+    {
+      "doc_id": "doc_00000053",
+      "filename": "doc-0e67d1f6d642a6ee2b9c.txt",
+      "text_sha256": "c1cbf4ed3f5dc390fe1b97512e0dff699f496dd8bef454b0f7b6578f8e6d4588",
+      "byte_length": 689
+    },
+    {
+      "doc_id": "doc_00000054",
+      "filename": "doc-41220f57ee88b7ef6ad0.txt",
+      "text_sha256": "3919df6f02be4bca69c994ac256174d7b969cb8ba14cfb2b0dfae9b3720f4c0a",
+      "byte_length": 422
+    },
+    {
+      "doc_id": "doc_00000055",
+      "filename": "doc-43c1370a0bb14608e3db.txt",
+      "text_sha256": "52a9b43577d466328b7c0465a9e32088d8d84edf883b13100607b1363b53c6cc",
+      "byte_length": 321
+    },
+    {
+      "doc_id": "doc_00000057",
+      "filename": "doc-a987c4c0d1487ded41a4.txt",
+      "text_sha256": "7620a8f472c0da8a6e927f294f28d4e51a8aec865b2e568b32cf03756aba025a",
+      "byte_length": 1129
+    },
+    {
+      "doc_id": "doc_00000058",
+      "filename": "doc-f7ce327df38a2bb080c4.txt",
+      "text_sha256": "a949631fb6c0b370e76db102bacf2cc5ecfe4e5dba8d95dfdfac6f00707b2a26",
+      "byte_length": 611
+    },
+    {
+      "doc_id": "doc_00000081",
+      "filename": "doc-a6f33bd4f52477cebb82.txt",
+      "text_sha256": "43b0ce66ef70bdbe710ae60d8fc786aae7b4b8dd0d9ed86ca096b62eca23d5a1",
+      "byte_length": 534
+    },
+    {
+      "doc_id": "doc_00000410",
+      "filename": "doc-2669134f086a10e171bc.txt",
+      "text_sha256": "46e6f2574bf3741c4e6e33225118c892049993717084e14ab9f4ec3c0eabe84d",
+      "byte_length": 625
+    },
+    {
+      "doc_id": "doc_00001254",
+      "filename": "doc-80a89b7db5e7d95ce6bf.txt",
+      "text_sha256": "662aeaee3279bf7ce720ec45c3b3827d51014ce6ccbda6e9780be3e7d8e9acb0",
+      "byte_length": 357
+    },
+    {
+      "doc_id": "doc_00001255",
+      "filename": "doc-0bc8b31f2b52d972986f.txt",
+      "text_sha256": "07895a3b991ab2250a98d47319d1a4759afb983bceb3420f29f3a4ff3aef671f",
+      "byte_length": 642
+    },
+    {
+      "doc_id": "doc_00001256",
+      "filename": "doc-7307c1dadcbec0654e03.txt",
+      "text_sha256": "45106525f5033b6244d2e3aef719cfb3b3ec1ff6ac11b06d7821abbcd6f010a9",
+      "byte_length": 401
+    },
+    {
+      "doc_id": "doc_00001258",
+      "filename": "doc-f389fdc8cdb78d60bf33.txt",
+      "text_sha256": "681ab7f69fa6951c40e151b6d65bd5c548649cd40884886e63d1260aa80a1dc6",
+      "byte_length": 304
+    },
+    {
+      "doc_id": "doc_00001299",
+      "filename": "doc-0947c0f2cf5207436390.txt",
+      "text_sha256": "3b704a07e636199320da0e9644fe757f063afaad39a32dadc3e6f3cc33b9f2eb",
+      "byte_length": 269
+    },
+    {
+      "doc_id": "doc_00001314",
+      "filename": "doc-01da5f5d28ecac3ec4d5.txt",
+      "text_sha256": "1c46668d9c390c72f82f14eeef919ac2dd1e146b3e4c1fadc0504899c74887cf",
+      "byte_length": 568
+    },
+    {
+      "doc_id": "doc_00001392",
+      "filename": "doc-61c79dbde8833b63648a.txt",
+      "text_sha256": "e60db665d2c2d39076e69b51e91c9dd1ecda9d926fe82a46e8e9cc83259367f4",
+      "byte_length": 412
+    },
+    {
+      "doc_id": "doc_00001423",
+      "filename": "doc-c913dfa189798803dfc9.txt",
+      "text_sha256": "94fd50d5e1bf1c94a3802adf60f22255ef22e60d1025d586d6328373e0aaa0af",
+      "byte_length": 669
+    },
+    {
+      "doc_id": "doc_00001638",
+      "filename": "doc-37c4c43aa510818eb2b2.txt",
+      "text_sha256": "b84e560d4c4a5ccb9ed8524c3a23268514e7e0fec062edc6f3fd6a38dc4d350a",
+      "byte_length": 400
+    },
+    {
+      "doc_id": "doc_00001658",
+      "filename": "doc-b039c8e7bc74a36bf91f.txt",
+      "text_sha256": "6f2adee4542076db62b8629055dff5ad9ce4677f1110bc216e7dfed60c39f8a9",
+      "byte_length": 531
+    },
+    {
+      "doc_id": "doc_00001741",
+      "filename": "doc-ba8606e4f8d5dcbe4644.txt",
+      "text_sha256": "39ddc178bd17c0b8a767cd1ede93f070eaf7179c056f2ad4e0cb360fc4fbee10",
+      "byte_length": 1434
+    },
+    {
+      "doc_id": "doc_00001747",
+      "filename": "doc-acdb88fe9c6ea1eb738c.txt",
+      "text_sha256": "0559c1e89ae338dd87f78fbc73039b9d93b7abc9c88b462731bfdc9e8aa965c8",
+      "byte_length": 1203
+    },
+    {
+      "doc_id": "doc_00002437",
+      "filename": "doc-5fdff34c8c33799c02df.txt",
+      "text_sha256": "bf7d353384513a082a1d9dc3b1284c9c878fdc0b48b2cf0c4e1e66a06693e57c",
+      "byte_length": 391
+    },
+    {
+      "doc_id": "doc_00003517",
+      "filename": "doc-74a1f8d9458f7dd64b03.txt",
+      "text_sha256": "eef3a78961c223262bde50b400d04ae2a2f4f7921855adc651b807d072908131",
+      "byte_length": 345
+    },
+    {
+      "doc_id": "doc_00003590",
+      "filename": "doc-51e68920a00dd1aa882d.txt",
+      "text_sha256": "4d0b3b8bbaf7d21febd707236aee3e706c42a25bb0f3c22e0b266546e5002daa",
+      "byte_length": 794
+    },
+    {
+      "doc_id": "doc_00003757",
+      "filename": "doc-4dc0dc559535e16b04ef.txt",
+      "text_sha256": "ea490fee4866661f3f6dc60efa606bb689b8d7136e17a7f27e236383907efb77",
+      "byte_length": 884
+    },
+    {
+      "doc_id": "doc_00004397",
+      "filename": "doc-85714839c920da98c4bb.txt",
+      "text_sha256": "c6fb16504adedb0c931d4951d1ccb7795708aa9b07024ec0c4e5879d2b6d03b9",
+      "byte_length": 458
+    },
+    {
+      "doc_id": "doc_00004401",
+      "filename": "doc-342c5ceb436e79da0f4a.txt",
+      "text_sha256": "2baa2f1bae5a8ab96293f5099e30aee230a15d2245ea203a5fbafdbca6ab5f5d",
+      "byte_length": 128
+    },
+    {
+      "doc_id": "doc_00004403",
+      "filename": "doc-6be185336ee42c1da913.txt",
+      "text_sha256": "f0ca0d8432bbfbe72f6605d47c676b2b9af96a7a5831407daa434a78c39ea9d8",
+      "byte_length": 271
+    },
+    {
+      "doc_id": "doc_00004404",
+      "filename": "doc-d050794e3455de093ecb.txt",
+      "text_sha256": "9cadc7403adae1bb4b1d785a3bd7ce3b088297152d3688cd4938c79bee394220",
+      "byte_length": 219
+    },
+    {
+      "doc_id": "doc_00004405",
+      "filename": "doc-d92d3fc0b1978e326c6e.txt",
+      "text_sha256": "13a878781bb3f247b1ff118101ed6ea3426558c2c71548e8604dee373593e850",
+      "byte_length": 483
+    },
+    {
+      "doc_id": "doc_00004430",
+      "filename": "doc-85df3d638037e5156c48.txt",
+      "text_sha256": "b914aa605c854f11ff360928b0562cf21f7ad0d60350fcbb9aa8c0d0d6c855c1",
+      "byte_length": 728
+    },
+    {
+      "doc_id": "doc_00004833",
+      "filename": "doc-0ce92de504ab05840a7f.txt",
+      "text_sha256": "a20dda5c7bad3b5f90d6fe0abbb82cc30993b97da8683fddccbc56fbcf1d7873",
+      "byte_length": 423
+    },
+    {
+      "doc_id": "doc_00004834",
+      "filename": "doc-f04b45c2223878ff8bac.txt",
+      "text_sha256": "1cd908339bb215b249cc2fb7231dfdc6bf9ae4e02ee13919a5aba0d2d77b92bb",
+      "byte_length": 654
+    },
+    {
+      "doc_id": "doc_00004836",
+      "filename": "doc-9cd69f08deca16d2d389.txt",
+      "text_sha256": "babb0e1203f28a1afad3307aad6b691e17f93c65aeba6ceae9889afc7f043f01",
+      "byte_length": 597
+    },
+    {
+      "doc_id": "doc_00004838",
+      "filename": "doc-7ff592b91b8065df351a.txt",
+      "text_sha256": "277fa5d99bffd171cf507e527da77fe8e53b3045553fe7f2b5cfd665154a9d8c",
+      "byte_length": 570
+    },
+    {
+      "doc_id": "doc_00004839",
+      "filename": "doc-bde8a4d78ac15d7b3b8f.txt",
+      "text_sha256": "fad6db680685d3d222343b00899f531e9501b12612e19d7b8d8ef26d62da88b2",
+      "byte_length": 598
+    },
+    {
+      "doc_id": "doc_00004841",
+      "filename": "doc-3be7262218e05a3ffa64.txt",
+      "text_sha256": "3c39069ebf04ecc97f64ede50cb2320ca08c5cff9f29bdc64cbe0d3f15ab5e90",
+      "byte_length": 385
+    },
+    {
+      "doc_id": "doc_00004842",
+      "filename": "doc-6d898e8228d782122232.txt",
+      "text_sha256": "7c5a385a8983997a7c6f4dcc2d9e01b88c19a6fac6c1cffba13b8d4b4f333080",
+      "byte_length": 328
+    },
+    {
+      "doc_id": "doc_00004965",
+      "filename": "doc-65364a920c3f2e47e326.txt",
+      "text_sha256": "d63abe4642acb7a53a68a81720f77b9290a4fc11f894e9358a8735739c767df3",
+      "byte_length": 343
+    },
+    {
+      "doc_id": "doc_00004966",
+      "filename": "doc-e1f5b0cec784ee2708e2.txt",
+      "text_sha256": "2381ce4a6f978e4444c74491ac4aa971e4fd1bd085d4881ae1fbf3eb9845a8ab",
+      "byte_length": 753
+    },
+    {
+      "doc_id": "doc_00004968",
+      "filename": "doc-d8ec8e244c477f8dedb3.txt",
+      "text_sha256": "eeee376149d3cfd4f58d31af7a57ea467310e331e6dd6c386363b46036069b48",
+      "byte_length": 382
+    },
+    {
+      "doc_id": "doc_00004969",
+      "filename": "doc-43e3c19b72732e404a1d.txt",
+      "text_sha256": "0312fecc1d9a78a60f23ee8a7e9fcfc861b689a7cb2549bac8aa8b105dbf95ea",
+      "byte_length": 480
+    },
+    {
+      "doc_id": "doc_00004971",
+      "filename": "doc-9527dd05bb2eb42baa24.txt",
+      "text_sha256": "e1e4366e4accf13e2d11a1143cdbcc468f8f7f28b693687ced153b2cad005fcb",
+      "byte_length": 613
+    },
+    {
+      "doc_id": "doc_00005321",
+      "filename": "doc-4d2e48b636af0d514363.txt",
+      "text_sha256": "b2b6dff92ea307c0af239f3c7e3b24d9090e52aa2901aaeab5c0483d82d95330",
+      "byte_length": 639
+    },
+    {
+      "doc_id": "doc_00005327",
+      "filename": "doc-6c1c503f7c1ed6f1b546.txt",
+      "text_sha256": "a00e3cf4fcca5619db931c0c52d7abb737a4db29b3f46bcad40c6a19df385490",
+      "byte_length": 1006
+    },
+    {
+      "doc_id": "doc_00005373",
+      "filename": "doc-6c0323554cc45533776f.txt",
+      "text_sha256": "73d911746ffec844d66af37500031d1a7344a92e88580f691d360a6e02c54ec9",
+      "byte_length": 295
+    },
+    {
+      "doc_id": "doc_00005374",
+      "filename": "doc-97c1b3305025b3b2a7ee.txt",
+      "text_sha256": "93197528c9c5577ef175eeb104e635d92ba135d5b029a27432cd044d875a1884",
+      "byte_length": 257
+    },
+    {
+      "doc_id": "doc_00005376",
+      "filename": "doc-f770e237266d03dc0733.txt",
+      "text_sha256": "675500f1639f3b802731e3803038908d0ca00392c6fab1a2a947e4fbb3f03944",
+      "byte_length": 208
+    },
+    {
+      "doc_id": "doc_00005377",
+      "filename": "doc-f7b128dc649ec02f5b76.txt",
+      "text_sha256": "5e41353e8c30d3f811c7084e3f459993bdcab6a79358b482595881d5f7f205c4",
+      "byte_length": 1154
+    },
+    {
+      "doc_id": "doc_00005381",
+      "filename": "doc-c4ea1982a230896b587b.txt",
+      "text_sha256": "6045055ed77fe7bc0a58f04c50501f83bef3eee0c3bd123c538a617be3087ae8",
+      "byte_length": 531
+    },
+    {
+      "doc_id": "doc_00005423",
+      "filename": "doc-8cf117cf65ed5142bb22.txt",
+      "text_sha256": "8eeddc4e471efb77639c56b068f2f736c04ae788ecb5b0b3cc556716183986ca",
+      "byte_length": 274
+    },
+    {
+      "doc_id": "doc_00005424",
+      "filename": "doc-5a0813678df516622461.txt",
+      "text_sha256": "5624f9cb293b12e3683f00936f2a4607d0086a1bbfe7046613c6a42293a61b19",
+      "byte_length": 570
+    },
+    {
+      "doc_id": "doc_00005425",
+      "filename": "doc-13fab4b933241556626d.txt",
+      "text_sha256": "2ea2da10fade434fb0536d35cb60397b0297995463df813e90d1dd447e0fac64",
+      "byte_length": 480
+    },
+    {
+      "doc_id": "doc_00005429",
+      "filename": "doc-707bf660d8b55d7213b3.txt",
+      "text_sha256": "e4851e5a78b5c00fca2bb96d146c93138925f90caf3e008438a570bee567c3f4",
+      "byte_length": 466
+    },
+    {
+      "doc_id": "doc_00005488",
+      "filename": "doc-5035928fa7dd4afd793d.txt",
+      "text_sha256": "8463f363e2123c20d02b854d114e17952857b436460d835a3894b5ea53f38226",
+      "byte_length": 1044
+    },
+    {
+      "doc_id": "doc_00005698",
+      "filename": "doc-b0f8dea001449f9ed8ff.txt",
+      "text_sha256": "26f0c08442c4d199ced240d02ed2c5c4fd5a1c34fa3d07e32a1f84b629f036aa",
+      "byte_length": 678
+    },
+    {
+      "doc_id": "doc_00005699",
+      "filename": "doc-48a52008677a20051c8b.txt",
+      "text_sha256": "236b3da651fc9c18adab5cc43f6b8c90d5b72293ab5c92ad22ee943ad34abfb1",
+      "byte_length": 623
+    },
+    {
+      "doc_id": "doc_00005874",
+      "filename": "doc-052865a249642e2d7083.txt",
+      "text_sha256": "33423d2b5e69ac108f056d56045324e4c8f87de118722438c6ca0c788ca13fb6",
+      "byte_length": 355
+    },
+    {
+      "doc_id": "doc_00006493",
+      "filename": "doc-9e6c8ebca86b91917411.txt",
+      "text_sha256": "bde742ad8aab74c5c78ae07f57c6ff6d8340174c113795f375c4660d291aa222",
+      "byte_length": 528
+    },
+    {
+      "doc_id": "doc_00006685",
+      "filename": "doc-81cfc8d77cd9813fc656.txt",
+      "text_sha256": "91ea6c1dfe7d8b4167e0284669222e8e760fbaf89f7101374d202a5a4ecc2c03",
+      "byte_length": 439
+    },
+    {
+      "doc_id": "doc_00006686",
+      "filename": "doc-b5f9e7fcc238de6f157d.txt",
+      "text_sha256": "1485fc33f42404df96a01be1078712faa5dd7815c5c5a3b630d824cb04b17cdb",
+      "byte_length": 586
+    },
+    {
+      "doc_id": "doc_00006688",
+      "filename": "doc-3e482befd04fbe957469.txt",
+      "text_sha256": "d2be80d3dd1e41ea77c3a778df8167d113612a76a5755e96a684c1535fca2c5b",
+      "byte_length": 318
+    },
+    {
+      "doc_id": "doc_00006690",
+      "filename": "doc-d883447958b01be5c332.txt",
+      "text_sha256": "c9b7a9a3477481f9a6c3b6518080b52ed2f40c0be55e4219b6d5786af955e83a",
+      "byte_length": 354
+    },
+    {
+      "doc_id": "doc_00006692",
+      "filename": "doc-f2b7565a7a2d6de85ccc.txt",
+      "text_sha256": "7dc5ab7c061c7520567c812304967f3b773a6dd61938a5747c817450a4353c4f",
+      "byte_length": 353
+    },
+    {
+      "doc_id": "doc_00006693",
+      "filename": "doc-0fb24d7ef9ecc6ba257f.txt",
+      "text_sha256": "094f438c2964ff224ca030e4850ef90128eb1c66608362a4984115ae509b4d2d",
+      "byte_length": 743
+    },
+    {
+      "doc_id": "doc_00007075",
+      "filename": "doc-c9060ef594188fe4d578.txt",
+      "text_sha256": "83b3da22219e1483b639587111170bfe212825bcc0260e73a51aa1533214dcdd",
+      "byte_length": 283
+    },
+    {
+      "doc_id": "doc_00007087",
+      "filename": "doc-218f337b4046e07112b4.txt",
+      "text_sha256": "344e29a348a5027af57c1619cdad2f6955ff4bb8c29d29a002807a276fcad8a4",
+      "byte_length": 360
+    },
+    {
+      "doc_id": "doc_00007158",
+      "filename": "doc-8cae8eb9f0184cb2ad4c.txt",
+      "text_sha256": "27cf5dcc957c89a1e4e856df1bdb9f0c7dc1f846ad6f1c5769fa620b9c3b2f7e",
+      "byte_length": 1224
+    },
+    {
+      "doc_id": "doc_00007276",
+      "filename": "doc-40b44f5e7878ba3c887b.txt",
+      "text_sha256": "46e8e7e2ef105b40de7e07bcda361ed814c314bfaaed908296432df64978a246",
+      "byte_length": 503
+    },
+    {
+      "doc_id": "doc_00007277",
+      "filename": "doc-880425881f0c368b5098.txt",
+      "text_sha256": "8641bf8e12961ac56aab565e5f24d0372d9e2393bad19d84ed7c60a9830a2e0d",
+      "byte_length": 416
+    },
+    {
+      "doc_id": "doc_00007278",
+      "filename": "doc-1500df794b13143dd3a0.txt",
+      "text_sha256": "c0e0b4a9e790b3b4f4be9d3c02aa4b58c9b9041228a2af26d8803c56ac72d929",
+      "byte_length": 825
+    },
+    {
+      "doc_id": "doc_00007280",
+      "filename": "doc-a7735f5c48439b88031d.txt",
+      "text_sha256": "b06c92c1ad34e5cea165cc3e4529b769dfdf2d15c36139fb53ad5a399082d0de",
+      "byte_length": 584
+    },
+    {
+      "doc_id": "doc_00007281",
+      "filename": "doc-2740a8851e7ea8127d32.txt",
+      "text_sha256": "2d54fb4558e395c09273fc2c5761e403af72d441b908e3862138079b778f36fd",
+      "byte_length": 361
+    },
+    {
+      "doc_id": "doc_00007282",
+      "filename": "doc-da2e5acf42772f313446.txt",
+      "text_sha256": "dce24af6979bec5ae333ea2f62cb1579196358c79d59373b3cfa848dbafd12bd",
+      "byte_length": 420
+    },
+    {
+      "doc_id": "doc_00007283",
+      "filename": "doc-7ec1310d90f78bd7228d.txt",
+      "text_sha256": "3505adc8038f20c35c025977617b359f7cddf6446708ab9848519ecc484e3cfe",
+      "byte_length": 639
+    },
+    {
+      "doc_id": "doc_00007284",
+      "filename": "doc-736278629ea544575036.txt",
+      "text_sha256": "79343e32322cd0511f1e1850574629b3ff1fcdde45fb5546a450a40ae4a64de0",
+      "byte_length": 742
+    },
+    {
+      "doc_id": "doc_00007285",
+      "filename": "doc-1e1d77f6228b3ac3946c.txt",
+      "text_sha256": "8a2bd3d8ef2607d13855ce52fe196f61e7c2a02004a023d1ff32414946a2053c",
+      "byte_length": 680
+    },
+    {
+      "doc_id": "doc_00007833",
+      "filename": "doc-1583e0943177dc6b5426.txt",
+      "text_sha256": "add9da79cd43ad68636ca75a176b44135594c244879f104ea20db5f23724209f",
+      "byte_length": 1533
+    },
+    {
+      "doc_id": "doc_00008228",
+      "filename": "doc-1df3d2f7deb6b53282ce.txt",
+      "text_sha256": "38a12f43df2b86b5670edc4a37338f51928eb4f118189ade40feec5fd4305d47",
+      "byte_length": 549
+    },
+    {
+      "doc_id": "doc_00008229",
+      "filename": "doc-45915f41740defa3298d.txt",
+      "text_sha256": "419a429495a990abf79d325040d5ed03462fd85bbec11c3171b6b7b23c8223c9",
+      "byte_length": 258
+    },
+    {
+      "doc_id": "doc_00008231",
+      "filename": "doc-2c60a3d3783238ab638b.txt",
+      "text_sha256": "10f1d93bf3c0642dd41dfa300b6b6b155d9643ce3cc09e893c755a613a7d0e76",
+      "byte_length": 417
+    },
+    {
+      "doc_id": "doc_00008235",
+      "filename": "doc-a57221264da5d6c536c4.txt",
+      "text_sha256": "34c8613aca751c10dcc5017e82c15cf5714b007dee9f8a66f793214e60cab59a",
+      "byte_length": 624
+    },
+    {
+      "doc_id": "doc_00008237",
+      "filename": "doc-fa638e3475ac3a8770e0.txt",
+      "text_sha256": "96932f3e18452f7ee22fff3933509c66aa2abfceb568520cde8d66b7e6072f4b",
+      "byte_length": 388
+    },
+    {
+      "doc_id": "doc_00008951",
+      "filename": "doc-f3274dda4ee6f52a47ef.txt",
+      "text_sha256": "e7d051350bcfb364150106481489aeacdd88a62208053e8a18d93b7b8cf94271",
+      "byte_length": 784
+    },
+    {
+      "doc_id": "doc_00009611",
+      "filename": "doc-b6b32b4cba06edc229bf.txt",
+      "text_sha256": "9404e14c01c811e35ac13b2489d52c5f6a7e101f14d1ef30f442c9602ce30465",
+      "byte_length": 696
+    },
+    {
+      "doc_id": "doc_00009612",
+      "filename": "doc-73f33de6d0970f1629e3.txt",
+      "text_sha256": "bef0b7b2f388247995844fc09e82f47489b43316112850beb8e87920c54076dd",
+      "byte_length": 359
+    },
+    {
+      "doc_id": "doc_00009613",
+      "filename": "doc-2351163592a516659695.txt",
+      "text_sha256": "33d0f14d735307d74e7981d27112ca2d4237344aea4d5356219b2ca2fb614bfa",
+      "byte_length": 728
+    },
+    {
+      "doc_id": "doc_00009614",
+      "filename": "doc-0a0dd3d43d92ebd6a68e.txt",
+      "text_sha256": "77cc2adc80193244d981deb9720ef1269c25c3941d56ba03c05de632430e2e34",
+      "byte_length": 320
+    },
+    {
+      "doc_id": "doc_00009615",
+      "filename": "doc-92926398018b8abf79e5.txt",
+      "text_sha256": "1b000249d724d74b926ff20255e607fc387872dc9a626db16638e8272f7c9436",
+      "byte_length": 457
+    },
+    {
+      "doc_id": "doc_00009616",
+      "filename": "doc-d46083a4770d39365061.txt",
+      "text_sha256": "29af47649784e0880a08f3c084b7819a5b2893b82ff697c3454f82e014930890",
+      "byte_length": 517
+    },
+    {
+      "doc_id": "doc_00009617",
+      "filename": "doc-f89bef4bca61942bc4ed.txt",
+      "text_sha256": "22a156742cdc4eb8d9d96729948f7efef1274fc01bbc0f7b7152e03a002b665f",
+      "byte_length": 382
+    },
+    {
+      "doc_id": "doc_00009618",
+      "filename": "doc-230f8eaaba35e53d18e4.txt",
+      "text_sha256": "747fd042f28656f41da7486bfed341015d17d199cefe56347e131eedd1b3802b",
+      "byte_length": 621
+    },
+    {
+      "doc_id": "doc_00009619",
+      "filename": "doc-5dce90c10f89eba3926e.txt",
+      "text_sha256": "9cb90eeb6451a1d5c1cfef789b4962358178c3cb80301a3a8599523acebcab41",
+      "byte_length": 418
+    },
+    {
+      "doc_id": "doc_00009620",
+      "filename": "doc-023201417c18aa7e9d4a.txt",
+      "text_sha256": "348320b63628b8a927ba6932cdf7a53ba4e9d915a5983ec3be5bc40c2e03492f",
+      "byte_length": 301
+    },
+    {
+      "doc_id": "doc_00009838",
+      "filename": "doc-7e51b7062e3e9ebbb8b7.txt",
+      "text_sha256": "e8e69e318d3887ca2cec0070a28639c03ea4708470904c523ee7687dc6f4a004",
+      "byte_length": 509
+    },
+    {
+      "doc_id": "doc_00009839",
+      "filename": "doc-df4a3d1fb4883978422b.txt",
+      "text_sha256": "4a9b30a1c82cdcc490de63bb7d7ab127980ec5bde13d524c7560617c64f93fd8",
+      "byte_length": 341
+    },
+    {
+      "doc_id": "doc_00009843",
+      "filename": "doc-adff8147e5e17885cf9f.txt",
+      "text_sha256": "08b5a25008c3a0e0b64ff1a7c844fc312dc6a881eed7f0d4878bc4a151c172ff",
+      "byte_length": 380
+    },
+    {
+      "doc_id": "doc_00009847",
+      "filename": "doc-e66524d0ecc9a720dc0c.txt",
+      "text_sha256": "db909bf1549cb5af7f1dcbf2dc2b699cba659109ed15378639c6386840f5f5ee",
+      "byte_length": 573
+    },
+    {
+      "doc_id": "doc_00010400",
+      "filename": "doc-fb8d81bf1085a685bcd3.txt",
+      "text_sha256": "ec8a309c17e3dcd1d1074e7dda20edab24986de896eadc4c554b83af8505f59e",
+      "byte_length": 612
+    },
+    {
+      "doc_id": "doc_00010675",
+      "filename": "doc-c27a4784672d9a922c19.txt",
+      "text_sha256": "b26d4dadd825a00f45b0fef0327b170c5179b54ad8cea3c517ada3c18ecd3bf1",
+      "byte_length": 697
+    },
+    {
+      "doc_id": "doc_00010676",
+      "filename": "doc-b20e98ad684a87af8d19.txt",
+      "text_sha256": "7b43c58810f724813b425c7952c82e2c2edf080e0bf81d1e256c352bc9d7a96f",
+      "byte_length": 251
+    },
+    {
+      "doc_id": "doc_00010677",
+      "filename": "doc-be34704e74697071a1b1.txt",
+      "text_sha256": "5168af4603a43b23d55d154c50ac6d2d6bba90cc9d1bb436777cef19a9976801",
+      "byte_length": 262
+    },
+    {
+      "doc_id": "doc_00010678",
+      "filename": "doc-a5d3fe57a99d70c96f80.txt",
+      "text_sha256": "c628ba31da3ba515c2659e7b925a46e38c0c3c7de546735a7594d04eb75e2cdb",
+      "byte_length": 480
+    },
+    {
+      "doc_id": "doc_00010679",
+      "filename": "doc-26dd2b2786f2a9e2bff4.txt",
+      "text_sha256": "218d43a524855f82b7c775bde3133bf98e94aa7ec7946c13729e7653d38aa8e6",
+      "byte_length": 773
+    },
+    {
+      "doc_id": "doc_00010680",
+      "filename": "doc-2a7498fa6298b1cd5510.txt",
+      "text_sha256": "2ccb9c0a96e08f13ec22c9bbab77cff42a32dd992d7f9d4af17c6684c27c3260",
+      "byte_length": 194
+    },
+    {
+      "doc_id": "doc_00010682",
+      "filename": "doc-c1515350b8eec3dabc17.txt",
+      "text_sha256": "063bf6a14cac3a2acd9f9ba221f93f0b945fb4927e9921fbbc45a531785a4b9c",
+      "byte_length": 273
+    },
+    {
+      "doc_id": "doc_00010942",
+      "filename": "doc-447bb2f0359e81eb76f5.txt",
+      "text_sha256": "7b668ae9e40b784a23dc8c5a939d341534c00ff35d1d21c598f4a6951d8077fa",
+      "byte_length": 467
+    },
+    {
+      "doc_id": "doc_00011078",
+      "filename": "doc-db0e23f5d8947d52adab.txt",
+      "text_sha256": "7c7db1929b46f67baea0ad569bfd4087500d2b16ca4dc0a9f134d6046453157c",
+      "byte_length": 258
+    },
+    {
+      "doc_id": "doc_00011079",
+      "filename": "doc-a6b53a0d99b939ba1701.txt",
+      "text_sha256": "8f390719cf151f1eddca0603700456a55bca1e7ed2ac6fe8887d0729f7e38894",
+      "byte_length": 487
+    },
+    {
+      "doc_id": "doc_00011184",
+      "filename": "doc-09d29e1c5c25f635f71f.txt",
+      "text_sha256": "d83dd94852e13de69f0a2c3cafc023c117f900bf1501d324aec29e0644a841e1",
+      "byte_length": 798
+    },
+    {
+      "doc_id": "doc_00011220",
+      "filename": "doc-f4f6771012c12208128e.txt",
+      "text_sha256": "4e28a67f4b0bb2f681ee172f5cb3e89cbcdfe6b63d85d9812052f451cb3bdb15",
+      "byte_length": 891
+    },
+    {
+      "doc_id": "doc_00011309",
+      "filename": "doc-40eed39dcd14c99eade5.txt",
+      "text_sha256": "494ef246b64e3ce218f7e4eed4970cc615424f6909fb862b35ae477a2a31e333",
+      "byte_length": 373
+    },
+    {
+      "doc_id": "doc_00011480",
+      "filename": "doc-afd00e3db4f61337f1e5.txt",
+      "text_sha256": "91565ffdf00a09adaaab10cd899653b9215c04afcc89ac120d892a3028b6c823",
+      "byte_length": 663
+    },
+    {
+      "doc_id": "doc_00011583",
+      "filename": "doc-191eeca3302b8521bf68.txt",
+      "text_sha256": "3407af02dd5e6d9e2360d83c07ab63852eecbe69b4798e9d75f23db537b927be",
+      "byte_length": 302
+    },
+    {
+      "doc_id": "doc_00011584",
+      "filename": "doc-95b29362a6db0ee830e0.txt",
+      "text_sha256": "a93f9425871b408288df73855ab9e004f6d75c443d148fc5a339d7bd791f002f",
+      "byte_length": 576
+    },
+    {
+      "doc_id": "doc_00011585",
+      "filename": "doc-1a1a121f0860e455001f.txt",
+      "text_sha256": "204b2c31caf441873911c974ffd3432584c4ef06f1a58f538b0e69b0c8b9aff2",
+      "byte_length": 803
+    },
+    {
+      "doc_id": "doc_00011586",
+      "filename": "doc-d144f6ab6cfb7da8cc81.txt",
+      "text_sha256": "5798f572a7577507e3bdbae48d6b8b8a054e618170ceabdb582ace02b91b45fb",
+      "byte_length": 1060
+    },
+    {
+      "doc_id": "doc_00011588",
+      "filename": "doc-c7272b024d1d151728b2.txt",
+      "text_sha256": "d846527dc50bafc8a9c141271b8de62c24d73c20335f6ab54aa5b603456e6ba9",
+      "byte_length": 774
+    },
+    {
+      "doc_id": "doc_00011589",
+      "filename": "doc-e264e48a8d4921932236.txt",
+      "text_sha256": "51b1d7f0eac6851fe43379a24f5e1088e8e4828fa1888ff32f2719c3387a7abe",
+      "byte_length": 563
+    },
+    {
+      "doc_id": "doc_00011591",
+      "filename": "doc-b9184f0cfb9b5ba0cb48.txt",
+      "text_sha256": "28adcf60ff75ceabef900bc1e0b80a9ad6f6b7aeb3700112f1d79c949652da66",
+      "byte_length": 782
+    },
+    {
+      "doc_id": "doc_00011592",
+      "filename": "doc-d27973b8203afdefe77c.txt",
+      "text_sha256": "9cf4877f05c911c440b0e8fbb212cc2d7344c690b6f76216c3457487c70aaf09",
+      "byte_length": 815
+    },
+    {
+      "doc_id": "doc_00011986",
+      "filename": "doc-cb6d1978421ce3942fe9.txt",
+      "text_sha256": "c64a98c5742890049c522670c94483a8e32303977502863b684da408d47cf9ee",
+      "byte_length": 474
+    },
+    {
+      "doc_id": "doc_00012011",
+      "filename": "doc-73a2d9e81ed81bf70225.txt",
+      "text_sha256": "7b048a6436927e8097fdb1f847e2e5ceb38bfe7f0bad908667fe7f7ef46814bf",
+      "byte_length": 582
+    },
+    {
+      "doc_id": "doc_00012174",
+      "filename": "doc-e9cb39c87cd036a25334.txt",
+      "text_sha256": "98f405093c2ef955e42a9ea5ae03d6c879c3833d1f1f65b5ef337c7012d5ac38",
+      "byte_length": 466
+    },
+    {
+      "doc_id": "doc_00013144",
+      "filename": "doc-229ab39a3f11accd3b40.txt",
+      "text_sha256": "e648be4546712b1d093b913365b021471207d0b746edbc878a414c6a0f5ad396",
+      "byte_length": 410
+    },
+    {
+      "doc_id": "doc_00013220",
+      "filename": "doc-acb9639e30741996a954.txt",
+      "text_sha256": "06dd1b75a2d48851ce7e5c557e8e111f673d549e8d093c67f75a2fcababb9b1d",
+      "byte_length": 391
+    },
+    {
+      "doc_id": "doc_00013222",
+      "filename": "doc-4065f853a2f9cef29a24.txt",
+      "text_sha256": "6fb44113ae76af1cb4010dff1a778789f96add179a87621c31a290d05179a4de",
+      "byte_length": 394
+    },
+    {
+      "doc_id": "doc_00013224",
+      "filename": "doc-a87851239d2ec745dbc7.txt",
+      "text_sha256": "3a1e1cacfea6a5dfd2bde29672ef7c699ff972eba292a56d43dd4db0f232cd53",
+      "byte_length": 496
+    },
+    {
+      "doc_id": "doc_00013228",
+      "filename": "doc-08bca633a828fc492fca.txt",
+      "text_sha256": "5a1fd3f7e1fb7abe1eabd689dd2599e113d57c314d982352fdefdd2582ce42c7",
+      "byte_length": 343
+    },
+    {
+      "doc_id": "doc_00013501",
+      "filename": "doc-1b444206b93a87f5a738.txt",
+      "text_sha256": "839710a5c98f30648a4cdbae916f9a28b669c0fa9eeb674acaf68e3d22a3037f",
+      "byte_length": 228
+    },
+    {
+      "doc_id": "doc_00013507",
+      "filename": "doc-ee36c8d83f40edf53606.txt",
+      "text_sha256": "ec05ea5848366f943e92dadd6cb643c69b96d425d9a199b7ed4aa0da18725b0a",
+      "byte_length": 544
+    },
+    {
+      "doc_id": "doc_00013550",
+      "filename": "doc-93bc4935611bc8962422.txt",
+      "text_sha256": "ce44e908b8f6ffecc0a3f5c8db4993513dec804cca459dcc34b35be18eeea9b1",
+      "byte_length": 367
+    },
+    {
+      "doc_id": "doc_00013637",
+      "filename": "doc-77419ec84d733af65fe9.txt",
+      "text_sha256": "3afffb375d276778a0555fd54e899c17a61220a8f9e30c3a9693c3d8464f3af6",
+      "byte_length": 603
+    },
+    {
+      "doc_id": "doc_00013901",
+      "filename": "doc-23b5fed023f176814742.txt",
+      "text_sha256": "97f92da837aab0b57f97b2e1da5334434506cb69a64fb58d39184b3bcd407948",
+      "byte_length": 528
+    },
+    {
+      "doc_id": "doc_00013902",
+      "filename": "doc-4ab864ad02cad486f8d5.txt",
+      "text_sha256": "8cf3da34db272575a7b60b1c09cd380eaa339084521aa28f379c993d9e83d1c7",
+      "byte_length": 1032
+    },
+    {
+      "doc_id": "doc_00013903",
+      "filename": "doc-d0f3438416e64d5ff8d6.txt",
+      "text_sha256": "201560d34e440124497ed7b5233f949cd4e41a24f08aca0754b0c5a898cfb194",
+      "byte_length": 756
+    },
+    {
+      "doc_id": "doc_00013904",
+      "filename": "doc-fd073412c6cff0662ee7.txt",
+      "text_sha256": "536928a2018379d169ce8a4ca4380e77ff05545f8b64ad602719d8bcab5132f1",
+      "byte_length": 853
+    },
+    {
+      "doc_id": "doc_00013905",
+      "filename": "doc-54197595cfa812435569.txt",
+      "text_sha256": "e453c8fa6369aa8fadd1285981958e3083b9c30931d508abb1292282a469599a",
+      "byte_length": 707
+    },
+    {
+      "doc_id": "doc_00013906",
+      "filename": "doc-e85c5f07799400958b2c.txt",
+      "text_sha256": "2b241c1f702f62ab1936b9a96a3d485606ef45babe5878d69f5f70bdba54e98e",
+      "byte_length": 523
+    },
+    {
+      "doc_id": "doc_00013907",
+      "filename": "doc-7d1254ff6d901fefd7f3.txt",
+      "text_sha256": "873a2f3d7eb25b5601598232ce03f4fded69c332daf23e3be14aa9919b4a3d48",
+      "byte_length": 684
+    },
+    {
+      "doc_id": "doc_00013908",
+      "filename": "doc-679e39ec94f4c5decf46.txt",
+      "text_sha256": "4c0daf4f797980eea8607d3a596140d7d89334a97ca40cdf902a55ecae7359c6",
+      "byte_length": 319
+    },
+    {
+      "doc_id": "doc_00013909",
+      "filename": "doc-c2ca735a3ab37ce26e40.txt",
+      "text_sha256": "5918102dcdda2756928fbf2b596678cadba073158784175bf2a2aedf2ef3372b",
+      "byte_length": 1092
+    },
+    {
+      "doc_id": "doc_00013910",
+      "filename": "doc-8dd2dcd824ec8e88c89d.txt",
+      "text_sha256": "fd5e6173935875e3006fba41e06f02872f60aafa5c15f69c3a6819df23c99848",
+      "byte_length": 548
+    },
+    {
+      "doc_id": "doc_00013946",
+      "filename": "doc-89a799568776fb702969.txt",
+      "text_sha256": "8179172240fd2128e23733f6cbe47e3be30af6723661fdcc382ccb45f7fb1f97",
+      "byte_length": 915
+    },
+    {
+      "doc_id": "doc_00013950",
+      "filename": "doc-b05f212f7ca09b04949e.txt",
+      "text_sha256": "a12a932991fd89ce35db2dfed4b7937f85a0aab02f06b6061bb3fc368699ba06",
+      "byte_length": 475
+    },
+    {
+      "doc_id": "doc_00014047",
+      "filename": "doc-2dcbe544d144745358d7.txt",
+      "text_sha256": "734b07e27b0e86b7667d963b911bfbd2f12b3889405894e474c18d6aee2ce3e9",
+      "byte_length": 252
+    },
+    {
+      "doc_id": "doc_00014271",
+      "filename": "doc-ded7d6d6474f329fc9e8.txt",
+      "text_sha256": "98919361f46ed826516f2c4db8f3f4ea0f4191c9619e00ce64820b83a5b9f4d4",
+      "byte_length": 452
+    },
+    {
+      "doc_id": "doc_00014276",
+      "filename": "doc-e98a154a4b11d9640340.txt",
+      "text_sha256": "d6945b75c3885864f3e0ba0bddf1e50921cc89b55b25c5e85c9cd09af4864adb",
+      "byte_length": 846
+    },
+    {
+      "doc_id": "doc_00014823",
+      "filename": "doc-3d62fc0c945990632dc0.txt",
+      "text_sha256": "73ba44ffb615e63f21b6374d2b090c177530634cc0aaa36dc489e97054eedc65",
+      "byte_length": 303
+    },
+    {
+      "doc_id": "doc_00015094",
+      "filename": "doc-220c15841277f452cc72.txt",
+      "text_sha256": "2cee7e9173e98f03490bb8a10c93cecf290ba709988a8707145183ebd09957ee",
+      "byte_length": 329
+    },
+    {
+      "doc_id": "doc_00015097",
+      "filename": "doc-e86252b4fe79f265f8d4.txt",
+      "text_sha256": "b78b9516e5fa5614eaad96d0c5ed5385a5c5dead5767f0ceffb21d19036996b9",
+      "byte_length": 454
+    },
+    {
+      "doc_id": "doc_00015099",
+      "filename": "doc-bf100d3cf9a6e81a638c.txt",
+      "text_sha256": "cccfeee0347a99eedbee3198c5d3a396693f3858d371a81e1896da8fa589e963",
+      "byte_length": 587
+    },
+    {
+      "doc_id": "doc_00015100",
+      "filename": "doc-b8c652696f4fd45e6eaf.txt",
+      "text_sha256": "00c9d8ef152cd0ee5d85f6bfed252db3ad08c1005f30be58fd500b22981548a8",
+      "byte_length": 235
+    },
+    {
+      "doc_id": "doc_00015101",
+      "filename": "doc-25c8376af0269baa2830.txt",
+      "text_sha256": "991e67a960816daae38315405cb5103d8ccc5169fecd79d409198f20cf35dbf7",
+      "byte_length": 395
+    },
+    {
+      "doc_id": "doc_00015451",
+      "filename": "doc-d5d2ed38e837ff55909e.txt",
+      "text_sha256": "7d135a04d6a6f01e9f3e1d9bbaf699126db8187f6b296dfc5b712de264b665cf",
+      "byte_length": 832
+    },
+    {
+      "doc_id": "doc_00016761",
+      "filename": "doc-87ed928bf1a786613cc8.txt",
+      "text_sha256": "b7515abc290c235c8cd2bd161a77afb722a8b5b77a6cac69dff60d493ca4c6ae",
+      "byte_length": 389
+    },
+    {
+      "doc_id": "doc_00016763",
+      "filename": "doc-b5f5d644ff2063bcf0a9.txt",
+      "text_sha256": "e4ff7bda6de0b12ede67e8cd72bc9ec42652cb847631981b0645b737174c723d",
+      "byte_length": 551
+    },
+    {
+      "doc_id": "doc_00016930",
+      "filename": "doc-9501cd879d145aca481a.txt",
+      "text_sha256": "dc1159cffac02272587240e67e2a546c2d1b1366fd6a898a556d2986b19e3f67",
+      "byte_length": 326
+    },
+    {
+      "doc_id": "doc_00017738",
+      "filename": "doc-830b637f8c64c4fc2d55.txt",
+      "text_sha256": "2bd0484a5582f8441a8ea2bf148266ea8dbfd0544865fddb3db447688819d89d",
+      "byte_length": 763
+    },
+    {
+      "doc_id": "doc_00017739",
+      "filename": "doc-528fcda3c1d33abd4ad9.txt",
+      "text_sha256": "79f79008113b3b01d895a6516310d12d74385efc0979a9fe2b18a0bbe2abda7e",
+      "byte_length": 449
+    },
+    {
+      "doc_id": "doc_00017742",
+      "filename": "doc-258894676572906dc04e.txt",
+      "text_sha256": "8dd0137d4124479bc56ded09fe1ac51b4b4b08b61211624f6e9a367aa9af005c",
+      "byte_length": 184
+    },
+    {
+      "doc_id": "doc_00017744",
+      "filename": "doc-d3b228db25f6b859abc2.txt",
+      "text_sha256": "adce9d1dcb6e6fe490ad91336d7dd66ec32dc6f5f6184dfcfe5f57f4a8335b99",
+      "byte_length": 227
+    },
+    {
+      "doc_id": "doc_00017745",
+      "filename": "doc-3135e8748c3ddf4e17bd.txt",
+      "text_sha256": "3eedcd2b050f2e2b4c1a196be14d7b8155613ffb6e2757ad86b505e33ece2641",
+      "byte_length": 309
+    },
+    {
+      "doc_id": "doc_00017762",
+      "filename": "doc-4c03d395082378df34ef.txt",
+      "text_sha256": "e40b96ab637907b80c0b854b88473c3fd037d7576a1aef9b24da469d36a0fccc",
+      "byte_length": 947
+    },
+    {
+      "doc_id": "doc_00018055",
+      "filename": "doc-b17e3a2e05fe8863c991.txt",
+      "text_sha256": "0ec235fa97b090905ca4e67fdbbe255dac81799de3b61ac8d7f713f60fe8ef55",
+      "byte_length": 587
+    },
+    {
+      "doc_id": "doc_00018057",
+      "filename": "doc-f457e792291c15a4b3a8.txt",
+      "text_sha256": "52d54b56f819fcbd08c0b2413c96d803ca53f582cb6295d588417168d0288a76",
+      "byte_length": 628
+    },
+    {
+      "doc_id": "doc_00019087",
+      "filename": "doc-a629c0e07202b44b6e21.txt",
+      "text_sha256": "3de23f6e5d160e284b95f00bfd61ae69868a5ac3fcd324b0e4df2a2d6d5f9aeb",
+      "byte_length": 804
+    },
+    {
+      "doc_id": "doc_00020763",
+      "filename": "doc-a3be843370c68a9912ba.txt",
+      "text_sha256": "4026615ee0a43290b650c93c2e4fbed36b729d4e04fc7a4cb3aa431e1403eeb8",
+      "byte_length": 813
+    },
+    {
+      "doc_id": "doc_00021391",
+      "filename": "doc-0b8c4bb8513a3b63ef46.txt",
+      "text_sha256": "914ebc4bfa1752ec7d8e3b85f5fcf41915866b24c3eca8ee4dd5e33a04486b46",
+      "byte_length": 639
+    },
+    {
+      "doc_id": "doc_00022408",
+      "filename": "doc-5ccc922d6c260370c2eb.txt",
+      "text_sha256": "ea7733f5472cc4f0b36a29c3c063c60e67b2b1e112590f22cd6295e97ba91926",
+      "byte_length": 172
+    },
+    {
+      "doc_id": "doc_00022613",
+      "filename": "doc-fdf609b3ec6ea4d4de61.txt",
+      "text_sha256": "c653daaabf4aa6e81a3c15948be5d94ee0e85c9f59d043c183c34d0005e1f6fd",
+      "byte_length": 299
+    },
+    {
+      "doc_id": "doc_00022724",
+      "filename": "doc-b40c628655cb0ea5cb57.txt",
+      "text_sha256": "c340f4eee059d93d48aaed4dce101438efd29cd77d042f1a5b5a2567d46bd05d",
+      "byte_length": 781
+    },
+    {
+      "doc_id": "doc_00023437",
+      "filename": "doc-97d006f6e7645b81fcdf.txt",
+      "text_sha256": "c71de046f30aea9389b48d4a44ba64e8e0f3f253e17146dfe415349706f61b33",
+      "byte_length": 791
+    },
+    {
+      "doc_id": "doc_00023725",
+      "filename": "doc-78451d77244c5dba0d95.txt",
+      "text_sha256": "8dafbfdeebf5ed967802852fe1c293386f6bb7e940c821a3729beeea77ff7323",
+      "byte_length": 254
+    },
+    {
+      "doc_id": "doc_00024199",
+      "filename": "doc-7d8f24bf46c828eca599.txt",
+      "text_sha256": "02239509d37461dabeb11361a4a88870777e06f3f55907f8295c4191141f32a7",
+      "byte_length": 550
+    },
+    {
+      "doc_id": "doc_00024582",
+      "filename": "doc-877b801d00c91c1d11fc.txt",
+      "text_sha256": "8cdd8a74652aa78329e51610bbed54c4ae3df208bb3556db9416bb6b5981dd2b",
+      "byte_length": 614
+    },
+    {
+      "doc_id": "doc_00024624",
+      "filename": "doc-100c9f2d77ef22727b94.txt",
+      "text_sha256": "bfa8947c874e5459527910a2a2f312cff60257f83e6f8b250a07a5d91a159630",
+      "byte_length": 450
+    },
+    {
+      "doc_id": "doc_00024774",
+      "filename": "doc-68ff1e786ba5ae19a38e.txt",
+      "text_sha256": "4d903e8edb19f76adacaa6dc85de4e6f158b234b2dc145492e4306aca311729d",
+      "byte_length": 400
+    },
+    {
+      "doc_id": "doc_00024775",
+      "filename": "doc-80721f1f7434bfa2f2cc.txt",
+      "text_sha256": "998c6ec4b700608fcfa40739b2de3e35e8f2b5d83cb0930b516c5d9a70359b34",
+      "byte_length": 345
+    },
+    {
+      "doc_id": "doc_00024777",
+      "filename": "doc-45f2f9261ab2d6d96358.txt",
+      "text_sha256": "0a4ed18cb3a5267c4cb98efc950d3a49964434747219cf29bbe5bd71b7bb6d19",
+      "byte_length": 908
+    },
+    {
+      "doc_id": "doc_00025229",
+      "filename": "doc-a39673d2811d5f06740c.txt",
+      "text_sha256": "6939d5b1bf247e4a2d563176e03d4525272e3618a4ebe43dad4adbe9949a7a14",
+      "byte_length": 659
+    },
+    {
+      "doc_id": "doc_00026520",
+      "filename": "doc-1388dc2594c0e8874a4a.txt",
+      "text_sha256": "7336229fbf45e3c7aa9683628936dab787208946c586ff1534f2645c7714480d",
+      "byte_length": 720
+    },
+    {
+      "doc_id": "doc_00026598",
+      "filename": "doc-c1cf82b3a5ebb269320c.txt",
+      "text_sha256": "483a52c1be1c25e0933c6641ecc8dd836012bf2a5075be3ed0da604db0ed2f38",
+      "byte_length": 450
+    },
+    {
+      "doc_id": "doc_00026763",
+      "filename": "doc-7796a0b303c3ed7ac077.txt",
+      "text_sha256": "14ed9446fcde5295dc7b94e54234e80a9efb64597e5a203303c49a23cb5d5680",
+      "byte_length": 301
+    },
+    {
+      "doc_id": "doc_00027069",
+      "filename": "doc-9ebba41c9eadfa7ff40e.txt",
+      "text_sha256": "ee36821dfc1f9c2e15bc80b2c9908b5a78881f35f875b71711a4b4d02b7731b8",
+      "byte_length": 801
+    },
+    {
+      "doc_id": "doc_00027605",
+      "filename": "doc-b719ca36c9a3c14e98e4.txt",
+      "text_sha256": "cc09f3413090730e48af6399a65a776417e6777a1fce744b1fad7e7e7340d387",
+      "byte_length": 628
+    },
+    {
+      "doc_id": "doc_00027746",
+      "filename": "doc-b3da0f69717ff56aa9f9.txt",
+      "text_sha256": "7fd5943e6a71d2de85275430dd9905c168d52ea8bc5dd8289fc292a8b74c993c",
+      "byte_length": 579
+    },
+    {
+      "doc_id": "doc_00028234",
+      "filename": "doc-25b44cece89fb2c7967d.txt",
+      "text_sha256": "c1cb12d8992765938dd1ce84c40775b827e38aebff271968b37a2c096ac5b475",
+      "byte_length": 904
+    },
+    {
+      "doc_id": "doc_00028241",
+      "filename": "doc-fc038bcebe95266f454b.txt",
+      "text_sha256": "b8a4593f2c4c327a3f6214dc1db47b45f47ec336cf31ea2e1302bf62d8c5db32",
+      "byte_length": 431
+    },
+    {
+      "doc_id": "doc_00028243",
+      "filename": "doc-2da775d319dac8b6d6ad.txt",
+      "text_sha256": "ee44d41e68caf3f75112cd8ff29fee427db20b317bc64e0c08f40e2e53c1e15f",
+      "byte_length": 756
+    },
+    {
+      "doc_id": "doc_00028370",
+      "filename": "doc-6a742f89940c7290ae48.txt",
+      "text_sha256": "91c21e176d1c228c44484bcf19667c3b719dc6993eb114810564be0658ba2ea5",
+      "byte_length": 671
+    },
+    {
+      "doc_id": "doc_00028651",
+      "filename": "doc-23c3b43257f79871c484.txt",
+      "text_sha256": "7902772d1840a1985c13c5ad542a2952c5adbb66c7256eb4406c5278188230c2",
+      "byte_length": 1007
+    },
+    {
+      "doc_id": "doc_00028963",
+      "filename": "doc-365eaf838ced2805c782.txt",
+      "text_sha256": "c0b53668a9ffe0e17e6b1c1e5e6720f2d8dd5481abc09e99d820ab4f42a67793",
+      "byte_length": 529
+    },
+    {
+      "doc_id": "doc_00030970",
+      "filename": "doc-57c3b7dfc4c242e10a7c.txt",
+      "text_sha256": "7ff68600611f6f76458f699c87a491c9c488afcc59aee23cf1ad8248898659ac",
+      "byte_length": 844
+    },
+    {
+      "doc_id": "doc_00032120",
+      "filename": "doc-ca00ae6f4a69371c814a.txt",
+      "text_sha256": "9a787c4979d7544b1037a0a59fa20a4a33ebeec890eca485092482362bf4d160",
+      "byte_length": 823
+    },
+    {
+      "doc_id": "doc_00033109",
+      "filename": "doc-23494742a3ca00ebad28.txt",
+      "text_sha256": "1446b4709ca71f9a310162ae91cd4aa7845467323c0ea51a42d159ca22882f96",
+      "byte_length": 263
+    },
+    {
+      "doc_id": "doc_00033399",
+      "filename": "doc-28ecbba796694f51e352.txt",
+      "text_sha256": "fc6bc98b4bba1e1e37fd088b296d979a5b0d696507c3ca651950af0df54b3986",
+      "byte_length": 139
+    },
+    {
+      "doc_id": "doc_00033601",
+      "filename": "doc-e550344c780f51752e63.txt",
+      "text_sha256": "1169ca9b0c760f5f1a2cf2e8f2f8b83ce2750bbd74251156d64c85c4bd917296",
+      "byte_length": 812
+    },
+    {
+      "doc_id": "doc_00033915",
+      "filename": "doc-7926dbb621b0ffce8891.txt",
+      "text_sha256": "da380772dc143f0745c2b653a9e8f5ca1b54ca46f8f34946797ef02b535fb064",
+      "byte_length": 639
+    },
+    {
+      "doc_id": "doc_00034580",
+      "filename": "doc-1f0a01fd682754cce064.txt",
+      "text_sha256": "4d49e11401e951c9ab1d4792c3550b7bf3ec9a241c49348a9d89e5e54c470830",
+      "byte_length": 340
+    },
+    {
+      "doc_id": "doc_00035229",
+      "filename": "doc-a1672977c15fa23390b0.txt",
+      "text_sha256": "9b55e1868f54eacd3e88ed8beb7b488fe849fea3eb44452e396580e9b89f6d01",
+      "byte_length": 204
+    },
+    {
+      "doc_id": "doc_00035464",
+      "filename": "doc-f2f3b01ce7f62e77199e.txt",
+      "text_sha256": "17e7a81f2c6765bf8f4a1ca6ccff5965b194ea552f8493038c4fb9df4b3cb437",
+      "byte_length": 588
+    },
+    {
+      "doc_id": "doc_00036431",
+      "filename": "doc-e3f5b85d94f2a6653dc1.txt",
+      "text_sha256": "ade4e05b9b52e7233efb67740130bbf5b1f45ee2d7e30df03300a613ca983057",
+      "byte_length": 419
+    },
+    {
+      "doc_id": "doc_00036625",
+      "filename": "doc-753a94babc9f8932cdee.txt",
+      "text_sha256": "6f5f5b3f329f8ad33603a1472ee582f1285d54f3f0a3e0dfdb922fffd53ab2f0",
+      "byte_length": 325
+    },
+    {
+      "doc_id": "doc_00037222",
+      "filename": "doc-7eecfa29039c43397fda.txt",
+      "text_sha256": "b209cbdecbd57ca0d7085270b519f01a7273f3d8501823f96c8c6a958eb8b748",
+      "byte_length": 466
+    },
+    {
+      "doc_id": "doc_00037433",
+      "filename": "doc-901833148197198a4907.txt",
+      "text_sha256": "8406a4ee40081291c7b69ac0a15574ad8cc1c99385310c3efb7df482e4f36559",
+      "byte_length": 695
+    },
+    {
+      "doc_id": "doc_00037526",
+      "filename": "doc-99d527a578bfd9963b0a.txt",
+      "text_sha256": "6b4dc54d3184b61359df5dd01f80e9e1d25de45e3aa30c4e550c3f4bee1c0016",
+      "byte_length": 343
+    },
+    {
+      "doc_id": "doc_00037731",
+      "filename": "doc-2509508ee959ca15c0c2.txt",
+      "text_sha256": "f98ab2aa4147ffbaae6cf202efccd775b55b68b7cf8f360c0f8d5c0fa6aca3f8",
+      "byte_length": 482
+    },
+    {
+      "doc_id": "doc_00038348",
+      "filename": "doc-5582fc90dcff8e007818.txt",
+      "text_sha256": "874d1eecea73be73934952f966716ea8826688785fb609375df2318080fdaef4",
+      "byte_length": 656
+    },
+    {
+      "doc_id": "doc_00038441",
+      "filename": "doc-a3812325a3698a568886.txt",
+      "text_sha256": "f64bf15c40788742c69c43f203cbf326f61167241522c301ee1e7629eb442a30",
+      "byte_length": 569
+    },
+    {
+      "doc_id": "doc_00041574",
+      "filename": "doc-f25825579c231bb0e432.txt",
+      "text_sha256": "1caf8a6cf3e8a44dfe0a704b9b1d13c271849e8b90bad0cab71c4fe688e95e22",
+      "byte_length": 577
+    },
+    {
+      "doc_id": "doc_00041882",
+      "filename": "doc-b2be52e1cef08bd04314.txt",
+      "text_sha256": "504dfd0ac6c8c0872a303a34ae7a0325e0c15bfb895e6a1579ec58875588b09c",
+      "byte_length": 941
+    },
+    {
+      "doc_id": "doc_00042985",
+      "filename": "doc-ac1af599e6c71895b0f6.txt",
+      "text_sha256": "43fbf54b870bc54abe5313e3fd1e23a9dcada5678ef3726d9f33e479b0b3423f",
+      "byte_length": 189
+    },
+    {
+      "doc_id": "doc_00043436",
+      "filename": "doc-33ff73a360438dc12198.txt",
+      "text_sha256": "72f1a40be88e6b9b74d3239f441b2ad29b37abd156e31de79ce481ad690688cc",
+      "byte_length": 744
+    },
+    {
+      "doc_id": "doc_00043459",
+      "filename": "doc-68ebc7e309946cafde9c.txt",
+      "text_sha256": "95ed10aa5c0df6e39d07a16987c5c7346b600175e7dc7d22450b251e7ed1770b",
+      "byte_length": 547
+    },
+    {
+      "doc_id": "doc_00043697",
+      "filename": "doc-38f1e14510300b5cc400.txt",
+      "text_sha256": "83ff1ede54ad5f74d5f6d79211ed2d4ec9b363edbd0c81a29fc2d92f269a1df4",
+      "byte_length": 592
+    },
+    {
+      "doc_id": "doc_00043807",
+      "filename": "doc-cab2c26c3be6abbb798e.txt",
+      "text_sha256": "4200eaccc891660509de84270467cf51f87e19db71670b778ce071356b8d39ae",
+      "byte_length": 364
+    },
+    {
+      "doc_id": "doc_00044420",
+      "filename": "doc-f82ad4225bdcc23a0936.txt",
+      "text_sha256": "07ae646af8355a2cacbe21418938e85529e64bbac87346fb5dcd7aee9a14007b",
+      "byte_length": 415
+    },
+    {
+      "doc_id": "doc_00044479",
+      "filename": "doc-fa190e48d7dfe8936f89.txt",
+      "text_sha256": "93b342248bcef61024fc27fdfeea66222aa9176f045bf3339f15fe61303b7fbb",
+      "byte_length": 304
+    },
+    {
+      "doc_id": "doc_00045219",
+      "filename": "doc-b2ef2f9919174aadd8dd.txt",
+      "text_sha256": "4fc0bec30b57c44bb41d2d0d11a06a48b531da6bf1f7959f29c524e1f7e535f2",
+      "byte_length": 262
+    },
+    {
+      "doc_id": "doc_00045506",
+      "filename": "doc-c17c93b054be7f5baaa0.txt",
+      "text_sha256": "55acd6ac56bc3a64dbe32fc7c6456b2d95ec6c88cabd76b15bdad9f6bbafaefa",
+      "byte_length": 1047
+    },
+    {
+      "doc_id": "doc_00045962",
+      "filename": "doc-35a981ef91097a81bee5.txt",
+      "text_sha256": "eb25e82c5fb453dd447e1c6e8d24a42fa9e568d746ea55c783583a37292acbce",
+      "byte_length": 391
+    },
+    {
+      "doc_id": "doc_00046508",
+      "filename": "doc-99103d5f95f509037b5f.txt",
+      "text_sha256": "bb3dbc20dfd62908609d6a89494dce89700904bc8f9ae0f275050e46b0cd65a8",
+      "byte_length": 1128
+    },
+    {
+      "doc_id": "doc_00046511",
+      "filename": "doc-309f79b11d0c9472a8ef.txt",
+      "text_sha256": "3d2578e6b320808bf6f60b87d2beedc1874cc0d2d0c4d8de72e3d590801846a0",
+      "byte_length": 990
+    },
+    {
+      "doc_id": "doc_00046513",
+      "filename": "doc-1321c9a6ee101e380a2a.txt",
+      "text_sha256": "23b7e28821e1c75e550c5c15a164836840dcc0ff8f062a1c53c8bbe965b37087",
+      "byte_length": 989
+    },
+    {
+      "doc_id": "doc_00047479",
+      "filename": "doc-beb29a8e635938f7d197.txt",
+      "text_sha256": "1c49263c2a391de9542c8f750b439299db8fdc3bb7f4f89d44814f80b9450dd0",
+      "byte_length": 167
+    },
+    {
+      "doc_id": "doc_00048218",
+      "filename": "doc-8eb3fea6556e4df849db.txt",
+      "text_sha256": "1ca5daf159144d2628846088d02fa8b30ec675b5c06c0fbed93c415b30034c96",
+      "byte_length": 381
+    },
+    {
+      "doc_id": "doc_00048424",
+      "filename": "doc-c244cbcde040ded97eff.txt",
+      "text_sha256": "2ff3f2be86226395fb14cb1306c40178dc8995e99e784f34bbbd7a741a8d70a9",
+      "byte_length": 564
+    },
+    {
+      "doc_id": "doc_00049346",
+      "filename": "doc-d8164599f26ee54ae447.txt",
+      "text_sha256": "8c541749c18113239ff358c44899d98500a5ed8830dc64865f4f6cb973583f7f",
+      "byte_length": 666
+    },
+    {
+      "doc_id": "doc_00049364",
+      "filename": "doc-37b144bde9a46355363e.txt",
+      "text_sha256": "975ce32745df833f10816dd344a0163497b0b709fe5eee2cac25a0c85410a047",
+      "byte_length": 253
+    },
+    {
+      "doc_id": "doc_00049538",
+      "filename": "doc-3a9c79a5bb28ecc93854.txt",
+      "text_sha256": "11f03a75619e8858190b4086b02b237d2705ccbdd5c86b7e79f345b5b5aecedb",
+      "byte_length": 624
+    },
+    {
+      "doc_id": "doc_00049564",
+      "filename": "doc-151a9453474f6dce1e2a.txt",
+      "text_sha256": "9260bcaf6ad10941e56fe55d5441f93f6d26b2df90f77a295c6ecb5b7942ac54",
+      "byte_length": 693
+    },
+    {
+      "doc_id": "doc_00050801",
+      "filename": "doc-c4fb439d27ff92385c3d.txt",
+      "text_sha256": "d860fd234c3e8ec7411e9bc87196860625ed35474213cc36fb887f77220102ee",
+      "byte_length": 496
+    },
+    {
+      "doc_id": "doc_00051516",
+      "filename": "doc-b60ff253acb930015112.txt",
+      "text_sha256": "b22aab2334da1f3436022408ff53b9e4aa12b4ef4aef7bbcb4d10885ca9f9cd4",
+      "byte_length": 169
+    },
+    {
+      "doc_id": "doc_00051685",
+      "filename": "doc-7b7b0ae9c8e7d49180bd.txt",
+      "text_sha256": "1cc4169995e2afae8a0a11eea93332a3d25705752971df0420ac5ce4bfe99d3b",
+      "byte_length": 296
+    },
+    {
+      "doc_id": "doc_00052730",
+      "filename": "doc-b399cdbd261e772fd2d9.txt",
+      "text_sha256": "a714a7f597c6cb4353aba93bac86f7554176766cfd014eacef054d16dd354d88",
+      "byte_length": 420
+    },
+    {
+      "doc_id": "doc_00053777",
+      "filename": "doc-3b3b094b29f134671fd8.txt",
+      "text_sha256": "0892cf0f506ad410c0bcd85bc4fd1f6f13632f4db4dc163b1e230fb431f0ebbb",
+      "byte_length": 998
+    },
+    {
+      "doc_id": "doc_00053782",
+      "filename": "doc-f59cfeba77bf4bb73f40.txt",
+      "text_sha256": "03f37f884783fa74bfaa300f1f8f610671afd494c6081de4404f6dfa3c0e0ca1",
+      "byte_length": 1209
+    },
+    {
+      "doc_id": "doc_00054661",
+      "filename": "doc-1b4be776546d69236fa3.txt",
+      "text_sha256": "1ee5312b9c57a1c7b3c3f49a669387c285f72b28ca9bdb071dc23ce36f3dd7cd",
+      "byte_length": 635
+    },
+    {
+      "doc_id": "doc_00054732",
+      "filename": "doc-ed8a04034942a40fca6e.txt",
+      "text_sha256": "a9bb88bbd84fe81c7c1f05cf45c465608a37dc2f9098d0753768cc834143b9bb",
+      "byte_length": 509
+    },
+    {
+      "doc_id": "doc_00055075",
+      "filename": "doc-cd747830428c8f8c4b65.txt",
+      "text_sha256": "c400312a598b89a38a70fa3ed7731183ddcc0f88d9f9a4e1667001b645a23678",
+      "byte_length": 343
+    },
+    {
+      "doc_id": "doc_00055873",
+      "filename": "doc-2aa527e9d4dd1d96f088.txt",
+      "text_sha256": "d0848971d88039ab8954b0c7e8fe103ed8a7eed3a96c43e3ba24b09c45639b8e",
+      "byte_length": 411
+    },
+    {
+      "doc_id": "doc_00056080",
+      "filename": "doc-a8b37187e2a8694c36bf.txt",
+      "text_sha256": "ee6a8f17a1f006f530ee63fc1e88121ee1a11bd515b8f328d8c780c5e5fc2aef",
+      "byte_length": 669
+    },
+    {
+      "doc_id": "doc_00056235",
+      "filename": "doc-65b06283856b26ad9e95.txt",
+      "text_sha256": "236910f911b5f6085eb3f4e708c9b66ad8e63d7c64afff4ca8e94764e9a8f700",
+      "byte_length": 270
+    },
+    {
+      "doc_id": "doc_00056378",
+      "filename": "doc-7c8142ae3e88e8116bd6.txt",
+      "text_sha256": "1700cff386b4b25b92f22a64c15387bf43b5d7eb1c939153ad684aff59ff39fd",
+      "byte_length": 503
+    },
+    {
+      "doc_id": "doc_00056897",
+      "filename": "doc-ae66c0c9cea55d1be0b0.txt",
+      "text_sha256": "b9de91d483f0a65ab783a9b266b5b5a38ff1d93418251283ba0738ce93e8f0b8",
+      "byte_length": 238
+    },
+    {
+      "doc_id": "doc_00057188",
+      "filename": "doc-6f1898a316c847002fb8.txt",
+      "text_sha256": "bdbb779b7d4e1f59a3efcaa73bbee6345ad653f026e7d7e7b37b6d61ebb61c76",
+      "byte_length": 385
+    },
+    {
+      "doc_id": "doc_00057251",
+      "filename": "doc-f19ff790cff5a8395062.txt",
+      "text_sha256": "1a39aaa539ec4981258a5749f37eeca6bd9a9367793bd55f67bc3779cbe2bd49",
+      "byte_length": 460
+    },
+    {
+      "doc_id": "doc_00057459",
+      "filename": "doc-a3ec4dfc071874f2f730.txt",
+      "text_sha256": "59e39dfd59c91744d66416c9015a3aba512998b1145c3548fda26e0586e65c0d",
+      "byte_length": 349
+    },
+    {
+      "doc_id": "doc_00057646",
+      "filename": "doc-617361e591d12eb23bf5.txt",
+      "text_sha256": "1490b282f14414bc40c99149a7dccf6c313744c2a775ae5a967b5a0eb9d4982b",
+      "byte_length": 832
+    },
+    {
+      "doc_id": "doc_00059491",
+      "filename": "doc-1b3d43e37ddbf68fe96e.txt",
+      "text_sha256": "a88a52289af3bb3e73e7eef451c2a24656fda075756c9156c1f07a0486f9f2a4",
+      "byte_length": 537
+    },
+    {
+      "doc_id": "doc_00060845",
+      "filename": "doc-c27a24867bcbcdabf11d.txt",
+      "text_sha256": "6181e9d5aa0ac37beb5804a7e1159faf33fb6864675c35b9e9e93517b08fb733",
+      "byte_length": 866
+    },
+    {
+      "doc_id": "doc_00061562",
+      "filename": "doc-3b521a2c91fe83572c04.txt",
+      "text_sha256": "a2795a16c40a00fab7156466803ee37e22f224a6db7ba6c4103f028f98dcf07b",
+      "byte_length": 628
+    },
+    {
+      "doc_id": "doc_00063279",
+      "filename": "doc-832a83092017c03a5a07.txt",
+      "text_sha256": "cd74f455fdd8caa8338d3560c9b5cc4bc42a53d125383044d19f7561a0cf5dfd",
+      "byte_length": 664
+    },
+    {
+      "doc_id": "doc_00063863",
+      "filename": "doc-c708b0845971c699ed51.txt",
+      "text_sha256": "46110c4cc6cb03be1fae52f7fb53866310fddfdebbe25b3f9ffc221238ffdefb",
+      "byte_length": 552
+    },
+    {
+      "doc_id": "doc_00064914",
+      "filename": "doc-df51a376dd20a95ec273.txt",
+      "text_sha256": "3964ec81c930270a76593c57561a55cc4839fbfb2e95e1c875db9b2a179bc200",
+      "byte_length": 441
+    },
+    {
+      "doc_id": "doc_00065392",
+      "filename": "doc-a40937fdd65966742495.txt",
+      "text_sha256": "8f415a052e61a0bda588563326f80096724aec420bac8f2fee97877c1d39cc34",
+      "byte_length": 503
+    },
+    {
+      "doc_id": "doc_00066064",
+      "filename": "doc-aeddcb3d314ee42aca52.txt",
+      "text_sha256": "f8b9a8b60c06d6bd36ac49cbdb71ddc4a9fcf5f708218594bd2e03e982dee313",
+      "byte_length": 660
+    },
+    {
+      "doc_id": "doc_00066344",
+      "filename": "doc-1e8072acb2d19c0ccbb3.txt",
+      "text_sha256": "9c789833384906774a7de3f295d7cc94ba9ba7fee41edecb3ad2041267bb0bd6",
+      "byte_length": 401
+    },
+    {
+      "doc_id": "doc_00066744",
+      "filename": "doc-be62adb66d6db67d80e1.txt",
+      "text_sha256": "9e75a5d07bb3f4e7c4ea57937d48eb2e4d7c1005f6b04bc90df4f7249994fb56",
+      "byte_length": 582
+    },
+    {
+      "doc_id": "doc_00066833",
+      "filename": "doc-2f08671739e25b4d1b23.txt",
+      "text_sha256": "3a05534d0b36d2c083df0f83ae507a3be873c1d0341665c68754b25140e83deb",
+      "byte_length": 255
+    },
+    {
+      "doc_id": "doc_00067337",
+      "filename": "doc-35423d103bb0104eca51.txt",
+      "text_sha256": "cbb1410b3d8e1ee9a42a869511a528579f8a78f89f05cab6e7ff3832ee32552b",
+      "byte_length": 462
+    },
+    {
+      "doc_id": "doc_00067338",
+      "filename": "doc-92b49272da2c94f97e7d.txt",
+      "text_sha256": "e9c161aa6b858e6935510cc04172740b397a587915b41e531042e7889bf696f9",
+      "byte_length": 343
+    },
+    {
+      "doc_id": "doc_00067922",
+      "filename": "doc-8d2771e0ef4c5df7b602.txt",
+      "text_sha256": "dbf3d09c0dc5b4858566d3d2adbf830c5156a46d8e4b684664e86f82d56723f3",
+      "byte_length": 1130
+    },
+    {
+      "doc_id": "doc_00068584",
+      "filename": "doc-893f1572441fb22d3e42.txt",
+      "text_sha256": "e4cf4c8bc2abb1c82a7cd9ab509870c18a0096b713c15a2eea2ec926d71efb9e",
+      "byte_length": 275
+    },
+    {
+      "doc_id": "doc_00069763",
+      "filename": "doc-1d2bd6973522ec7fff2d.txt",
+      "text_sha256": "fa2bcbe8fe52b77c5164ee8aab61a82974f6f75bf8425e956e46d0ac5edfa6c7",
+      "byte_length": 543
+    },
+    {
+      "doc_id": "doc_00070558",
+      "filename": "doc-7ee5e3ff5c4812a7f4d5.txt",
+      "text_sha256": "63e16415896812b4f58581cfcabe4cbcbf436b5fd14c9a9d70c3a6a508861120",
+      "byte_length": 256
+    },
+    {
+      "doc_id": "doc_00071018",
+      "filename": "doc-1ba8662619366449c81b.txt",
+      "text_sha256": "eea95d66582685f8253b09d485685dc5a1bff5df1f616365dd1cae58d71e41e8",
+      "byte_length": 297
+    },
+    {
+      "doc_id": "doc_00071549",
+      "filename": "doc-1c9021e75036993f3714.txt",
+      "text_sha256": "52a0ec431d3bb28fb44e18d850e46d957602357b516dc8e1120ededf0635f471",
+      "byte_length": 286
+    },
+    {
+      "doc_id": "doc_00072487",
+      "filename": "doc-8eb912bc6e82c5508563.txt",
+      "text_sha256": "e6c40ff867df15ff745e952bd6d59175077b2d84fb8fa95de00198deff7d98de",
+      "byte_length": 338
+    },
+    {
+      "doc_id": "doc_00072679",
+      "filename": "doc-3e0befca480ed00a9512.txt",
+      "text_sha256": "6d42dbd4cb00fcba27d7669a6fd82104e8ac0951b59ce9485a66c2d25c7e44e9",
+      "byte_length": 150
+    },
+    {
+      "doc_id": "doc_00073288",
+      "filename": "doc-de86346b95dba6a2566b.txt",
+      "text_sha256": "01b06affc00444e6ec3f4f9cb3b1286b738abe1ae7dcb36f49e8e4d1b9ae6ac8",
+      "byte_length": 613
+    },
+    {
+      "doc_id": "doc_00073600",
+      "filename": "doc-db291dc4ac611a4b12ac.txt",
+      "text_sha256": "c7f1b9269a8c70c28b5e42f129bb0fdfc3abb3f0550ee7ba8f5e5c22560c4b9a",
+      "byte_length": 429
+    },
+    {
+      "doc_id": "doc_00075098",
+      "filename": "doc-fca6b642a1c70899d444.txt",
+      "text_sha256": "76089bbbf8ba06d5e9a97a11a49d59aba5af75d7355340c9e40b5056ca0f4642",
+      "byte_length": 540
+    },
+    {
+      "doc_id": "doc_00075269",
+      "filename": "doc-f80368a5070ef1e0f2c8.txt",
+      "text_sha256": "4a5ad99a12e39d233486d805a884db0089d420149e0a8699fa20e0b3d65dedca",
+      "byte_length": 604
+    },
+    {
+      "doc_id": "doc_00075329",
+      "filename": "doc-f6945d952d0985078dd7.txt",
+      "text_sha256": "911994485ead3c856f0312486890f9f39284b54ad6b2cdfa66aad27904bd53b2",
+      "byte_length": 462
+    },
+    {
+      "doc_id": "doc_00075840",
+      "filename": "doc-d804ac9c7f09bde3a871.txt",
+      "text_sha256": "da11ab0509b8a0b927464e82d21039f09c73b550d0948270b6d45b12a324fad6",
+      "byte_length": 462
+    },
+    {
+      "doc_id": "doc_00076172",
+      "filename": "doc-2f96ea18e24216aa2430.txt",
+      "text_sha256": "7de9420b56d6c5f300ec25f3bf0100eb7e81f7706391ac8f5bbafc916aff056a",
+      "byte_length": 571
+    },
+    {
+      "doc_id": "doc_00077450",
+      "filename": "doc-92a61d253b5433af9bc2.txt",
+      "text_sha256": "e01e48d9bc5a1ef292b4ca890ca0e1dd4e1ca418c411b062c32a769fa2e90575",
+      "byte_length": 803
+    },
+    {
+      "doc_id": "doc_00077909",
+      "filename": "doc-ebeccd5fc6a7980795cb.txt",
+      "text_sha256": "f8ae90f57c04c4fa71314e67fd12a41911fca98a812e9d71046b614f32eac2bc",
+      "byte_length": 264
+    },
+    {
+      "doc_id": "doc_00077964",
+      "filename": "doc-8e3b47d73426bb8f21c7.txt",
+      "text_sha256": "a1e60f0cf72b1bed23092ae58c9596e34c23a1c7a27b99ba081a47f1802722aa",
+      "byte_length": 699
+    },
+    {
+      "doc_id": "doc_00079148",
+      "filename": "doc-8c0fe4d49de5ba9da9c2.txt",
+      "text_sha256": "4338575fc2bc9d7d9148b852053116ad4ad680029f4e1f307aad4f94b83cdabb",
+      "byte_length": 387
+    },
+    {
+      "doc_id": "doc_00079149",
+      "filename": "doc-eb0265d4c879118bffa2.txt",
+      "text_sha256": "4c3702d1d6c0805bb20cb707bef9bcebaf8fbf6ee95340a697641ad197c64590",
+      "byte_length": 576
+    },
+    {
+      "doc_id": "doc_00079469",
+      "filename": "doc-b137e60866b236dfd5b4.txt",
+      "text_sha256": "4c979e5cbee825c1d5629a05eca414f9068b00467759b5c6fe3daeded29afc65",
+      "byte_length": 273
+    },
+    {
+      "doc_id": "doc_00080690",
+      "filename": "doc-02a76e2bddba83539bfc.txt",
+      "text_sha256": "1a33084deb3c693e7e11d6c0025ed5c069cb4e0bd3d0bf2b7ff3e2f80832720b",
+      "byte_length": 300
+    },
+    {
+      "doc_id": "doc_00081077",
+      "filename": "doc-d0da9a3dea71d8f86c2f.txt",
+      "text_sha256": "68e3603ee5216e8fb04df65da5a6c809553b906e1d48b9a0900f43433b406dc4",
+      "byte_length": 401
+    },
+    {
+      "doc_id": "doc_00082526",
+      "filename": "doc-f6d4b7bef09ff26a78e7.txt",
+      "text_sha256": "240714789241611ed9bf92c324e60586f3070b1cb10a26f4d35a37bb192f2f10",
+      "byte_length": 517
+    },
+    {
+      "doc_id": "doc_00083046",
+      "filename": "doc-a841609cadad519aaeb8.txt",
+      "text_sha256": "bf8c7abd7b4ede450353815141bafa4322476376420a759528040d1118af475b",
+      "byte_length": 386
+    },
+    {
+      "doc_id": "doc_00083755",
+      "filename": "doc-86e8603d68bafcab2582.txt",
+      "text_sha256": "683dcd4e8fe4da4cf1af0663d1c5f6c1ca777f0b1bc9534078afb7787bb96f35",
+      "byte_length": 638
+    },
+    {
+      "doc_id": "doc_00084201",
+      "filename": "doc-bda0e8e9fdb7ef56b7ea.txt",
+      "text_sha256": "32ce583a46410b6b823e51ee9a1bd61f8abc0611cc4850fb5da3eeff0a000473",
+      "byte_length": 304
+    },
+    {
+      "doc_id": "doc_00084643",
+      "filename": "doc-e9e7d04fb0c7fe32e7ca.txt",
+      "text_sha256": "369c8453127f92cc9978bfe61a8b063a4d254fcb6a062d19c8b0de7b0463f379",
+      "byte_length": 497
+    },
+    {
+      "doc_id": "doc_00085161",
+      "filename": "doc-5d2a6d1769b1a6533586.txt",
+      "text_sha256": "c93aa7180331026942913cabb6df0e61c4653d14ca9c54b4a03c48e68909df51",
+      "byte_length": 506
+    },
+    {
+      "doc_id": "doc_00085227",
+      "filename": "doc-e31ea51f811965c70245.txt",
+      "text_sha256": "6089cd64135209c35833eb9c84dd7e3622250a3911190a02eab1b33db1b45733",
+      "byte_length": 425
+    },
+    {
+      "doc_id": "doc_00085329",
+      "filename": "doc-ffe7bc22d61028a78f19.txt",
+      "text_sha256": "c9b67cdb94d40af313aa42d9598cd748b6308c5420654eeef8b3a46ce8fb6b8d",
+      "byte_length": 446
+    },
+    {
+      "doc_id": "doc_00085699",
+      "filename": "doc-0fa78bafd487148c3512.txt",
+      "text_sha256": "cb4fe33b3b5808243d854102496fea9c566877ab213269f1345933c7f193de7e",
+      "byte_length": 519
+    },
+    {
+      "doc_id": "doc_00085828",
+      "filename": "doc-d02a3174c32476d38e41.txt",
+      "text_sha256": "65e9a04404dcae0580d2ac639d9a68197a9de5a877359654cd5230d1a5888c2d",
+      "byte_length": 576
+    },
+    {
+      "doc_id": "doc_00086244",
+      "filename": "doc-9333d2f9ca4b5309132d.txt",
+      "text_sha256": "142016c11a67478cc207292571e2c7996187e6ab36a90b736f3003fafecbdace",
+      "byte_length": 629
+    },
+    {
+      "doc_id": "doc_00086265",
+      "filename": "doc-9a5818c992ba4347bf12.txt",
+      "text_sha256": "9df2b6e501711f4b361aa590f42302cf0e1a01a2ab13b6c0d11f9310f4962008",
+      "byte_length": 1352
+    },
+    {
+      "doc_id": "doc_00086555",
+      "filename": "doc-891ac205f79926de6319.txt",
+      "text_sha256": "5d1a8ff5974725e81ca30e98d72a552565ee74f7cd868ad5041eade82c1ced73",
+      "byte_length": 353
+    },
+    {
+      "doc_id": "doc_00086639",
+      "filename": "doc-271afedddb2cb06cd9a1.txt",
+      "text_sha256": "bc3294f337b52e1759d0cc7127d9f8a76e2c30404247323f0d938acfa25e82b7",
+      "byte_length": 230
+    },
+    {
+      "doc_id": "doc_00086973",
+      "filename": "doc-432136beba770ada66db.txt",
+      "text_sha256": "893259648f14e68e0c0a7acda3ed3dd67795c5a1fa4ad3667c8205bce29686aa",
+      "byte_length": 338
+    }
+  ]
+}

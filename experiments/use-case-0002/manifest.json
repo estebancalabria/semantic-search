@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "case_id": "use-case-0002",
+  "stage": "constructed",
+  "dataset": {
+    "name": "NFCorpus",
+    "original_url": "https://www.cl.uni-heidelberg.de/statnlpgroup/nfcorpus/",
+    "original_version": "v1",
+    "original_archive_md5": "49c061fbadc52ba4d35d0e42e2d742fd",
+    "distribution": "BEIR",
+    "distribution_url": "https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/nfcorpus.zip",
+    "distribution_md5": "a89dba18a62ef92f7d323ec890a0d38d",
+    "split": "test",
+    "archive_sha256": "efe5be03f8c5b86a5870102d0599d227c8c6e2484328e68c6522560385671b0b",
+    "format": "BEIR corpus.jsonl, queries.jsonl and qrels/test.tsv"
+  },
+  "provenance": {
+    "citation": "Boteva, V.; Gholipour, D.; Sokolov, A.; Riezler, S. (2016), ECIR",
+    "domain": "medical information retrieval"
+  },
+  "license": {
+    "source_terms": "Free for academic purposes; other uses of NutritionFacts.org data require consulting its terms and contacting the author.",
+    "general_redistribution_license": "not_declared",
+    "beir_software_license_applies_to_dataset": false,
+    "status": "academic_use_verified_redistribution_pending",
+    "redistribution_within_repository": "blocked_pending_permission"
+  },
+  "selection": {
+    "query_count": 10,
+    "query_seed": "semantic-search/plan-0011/use-case-0002/v1",
+    "distractor_count": 20,
+    "distractor_seed": "semantic-search/plan-0011/use-case-0002/v1|distractors",
+    "query_algorithm": "SHA-256(seed + \"|\" + original_query_id), ascending digest, then original_query_id",
+    "distractor_pool": "documents with no explicit judgment for any selected query",
+    "selection_based_on_results": false,
+    "include": "all documents with a positive qrel for selected queries plus 20 unjudged distractors",
+    "selected_ids_sha256": "b092a0fa1a6d5646987c9c6d720e572e82559abfdccc1011fc6df91c5d2411e2",
+    "selected_query_ids": [
+      "PLAIN-320",
+      "PLAIN-2740",
+      "PLAIN-2560",
+      "PLAIN-2167",
+      "PLAIN-977",
+      "PLAIN-3322",
+      "PLAIN-2600",
+      "PLAIN-12",
+      "PLAIN-671",
+      "PLAIN-2530"
+    ],
+    "selection_file": "selection.json",
+    "selection_file_sha256": "4d524d623c1c55ab5ba55997f18c3e4e9900f679bba0144644ea1e3e96927e09"
+  },
+  "contracts": {
+    "query_fields": ["query_id", "text", "source_split", "source_record_id"],
+    "qrel_fields": ["query_id", "doc_id", "relevance", "original_relevance", "label", "source_relation"],
+    "document_text": "BEIR text field; title remains metadata unless the selected materializer explicitly records the original BEIR title+text composition",
+    "relevance": "any positive original qrel is relevant; zero or negative explicit qrels are not_relevant; absent pairs are unjudged"
+  },
+  "materialization": {
+    "status": "constructed-outside-repository",
+    "repository_contents": "selection metadata, identifiers and hashes only",
+    "corpus_redistribution": "blocked_pending_permission",
+    "temporary_storage": "required"
+  },
+  "construction": {
+    "selected_query_count": 10,
+    "selected_relevant_document_count": 272,
+    "selected_distractor_count": 20,
+    "unique_document_count": 292,
+    "qrel_count": 309,
+    "queries_sha256": "ff145cb77a3041ee57422416a1514301c3d3228812265a7ead44e4a5fc286ff4",
+    "qrels_sha256": "9eb5277f877e548d5a0d3650c33636f1ad41c871584ab68b0ebeeb81adbd02d0"
+  },
+  "pending": [
+    "Confirm whether selected NFCorpus abstracts may be redistributed; texts remain outside Git."
+  ]
+}
